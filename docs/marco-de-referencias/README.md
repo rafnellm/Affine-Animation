@@ -2,6 +2,10 @@
 
 Este marco de la Fase 03 conserva el razonamiento detrás de cada recurso audiovisual, las decisiones humanas y la especificación que Claude Code podrá implementar cuando se autorice. La inicialización documenta el flujo de trabajo. La producción y las aprobaciones creativas siguen pendientes.
 
+## Integración de los lotes 01–03
+
+Empieza por el [Lote 03 consolidado](lotes/lote-03/AFFINE_Marco_Referencial_Lote_03.md). Conserva el texto de los [lotes 01](lotes/lote-01/AFFINE_Marco_Referencial_Lote_01.md) y [02](lotes/lote-02/AFFINE_Marco_Referencial_Lote_02.md). El [índice maestro](00-indice-maestro.md) conecta las once especificaciones con sus referencias, decisiones y fuentes. Consulta la [matriz](03-matriz-de-integracion.md) y el [registro de evidencias](registro-de-evidencias.md) antes de proponer implementación. Las rutas de medios de los manifiestos corresponden a la copia privada. Abre `biblioteca-local.html` en la extracción del ZIP para revisar los videos, imágenes e informes HTML.
+
 ## Navegación
 
 1. [Índice maestro](00-indice-maestro.md)
