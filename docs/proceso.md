@@ -9,7 +9,7 @@ Registro vivo del proyecto, de la estrategia a la publicación. Sirve como caso 
 | 3 | Funciones del trailer | Hecho (28-nov) | [funciones.md](funciones.md) | SIG-157 |
 | 4 | Investigación de AFFiNE | Hecho (28-nov) | [affine-investigacion.md](affine-investigacion.md) | — |
 | 4b | Efectos y animaciones sí o sí | En revisión | [efectos.md](efectos.md) | — |
-| 5 | Verificar UI y capturar referencias | Siguiente | `referencias/` | Backlog |
+| 5 | Verificar UI y capturar referencias | En revisión (30-nov): validación funcional hecha con el editor oficial v0.27.4; faltan capturas A1–A5 en la app publicada | [validacion-funcional/](validacion-funcional/README.md) | Backlog |
 | 6 | Prueba del despliegue (11–20 s, 16:9 y 9:16) | Pendiente | Video de prueba | Backlog |
 | 7 | Animación del trailer 45 s | Pendiente | Trailer 16:9 | Backlog |
 | 8 | Clips de 15 s, cortes y versión ES | Pendiente | Paquete de cortes | Backlog |

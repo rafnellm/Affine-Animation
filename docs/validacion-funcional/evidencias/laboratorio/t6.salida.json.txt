@@ -1,0 +1,9 @@
+{
+ "createTableBtn": 1,
+ "dbRows": [
+  "Product",
+  "Marketing",
+  "Demo",
+  "Launch day"
+ ]
+}

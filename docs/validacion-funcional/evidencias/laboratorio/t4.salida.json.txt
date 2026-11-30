@@ -1,0 +1,15 @@
+{
+ "displayBtn": 1,
+ "displayLabel": "Display in Page",
+ "modeAfterClick": "both",
+ "pageTextAfter": "Goal: help small support teams reply faster together.\n​\nRisks: support load on launch day",
+ "slashItems": [],
+ "kanbanOption": 0,
+ "dbViews": [
+  "table:Table View"
+ ],
+ "dbColumns": [],
+ "p2SeesText": false,
+ "p1SeesTabB": false,
+ "remoteSelectionEls": 1
+}
