@@ -129,6 +129,8 @@ IDs de evidencia en el [registro](registro-evidencias.md). Metáfora = recurso c
 
 ## Capturas mínimas pendientes en la app publicada
 
+Protocolo detallado para A2 y el resto de pruebas de IA: [protocolo-validacion-affine-ai.md](protocolo-validacion-affine-ai.md).
+
 Solo lo que el entorno no pudo cubrir. Anotar versión, plataforma y plan; usar cuentas con nombres ficticios.
 
 | # | Grabar en AFFiNE (web o escritorio, v0.27.x) | Cierra |

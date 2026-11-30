@@ -47,3 +47,5 @@ Agrupa referencias por video y enlaza cada registro a su ruta canónica. Las rev
 - [Lote 01](lotes/lote-01/AFFINE_Marco_Referencial_Lote_01.md) · [Lote 02](lotes/lote-02/AFFINE_Marco_Referencial_Lote_02.md)
 - [Registro de evidencias](registro-de-evidencias.md) · [Decisiones](02-registro-de-decisiones.md) · [Matriz](03-matriz-de-integracion.md)
 - [Verificación de integración](verificacion-integracion.md) · [Fuentes externas candidatas](enlaces-de-referencia.md)
+
+- [Validación funcional (30-nov-2026)](../validacion-funcional/README.md): qué hace AFFiNE de verdad en cada beat; evidencia para las SPEC pendientes de validación funcional.

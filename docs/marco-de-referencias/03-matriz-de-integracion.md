@@ -22,3 +22,17 @@ Los beats y rangos proceden del [guion](../guion.md) y las acciones candidatas d
 | Física editorial | 007–008 | Probar propósito y legibilidad antes de considerar su incorporación. |
 
 Consulta el [índice](00-indice-maestro.md), el [registro DEC](02-registro-de-decisiones.md) y la propuesta transversal del [Lote 03](lotes/lote-03/AFFINE_Marco_Referencial_Lote_03.md). El máster de 45 s y el despliegue siguen como baseline. La excepción de partículas semánticas requiere revisar alcance y tratamiento frente a la restricción de partículas decorativas. La selección del personaje no aprueba diseño ni ubicación. Las propuestas de IA y transformación de UI dependen de comprobación funcional.
+
+## Validación funcional (30-nov-2026)
+
+Resultado de la comprobación de las "acciones reales de producto a verificar" de la tabla anterior. Fuente: [validacion-funcional](../validacion-funcional/README.md). No cambia el estado de ninguna DEC ni SPEC; aporta la evidencia para que dirección decida.
+
+| Escena/beat | Funcionalidad (matriz) | Estado | Hallazgo que afecta a la escena | SPEC cuyo texto depende de esta validación |
+|---|---|---|---|---|
+| Gancho, 0–4 s | — (metáfora editorial) | No aplica | La "atracción" de fragmentos no es una función del producto | SPEC-008 (ubicación aún por decidir) |
+| Documento, 4–11 s | [F8 Colaboración](../validacion-funcional/matriz-validacion-funcional.md#f8--colaboración-representable) | Verificado (motor) · app por código | Edición simultánea y cursor remoto reales; nombre en cursor en la app; Free admite 3 miembros | SPEC-005 |
+| Despliegue, 11–20 s | [F1](../validacion-funcional/matriz-validacion-funcional.md#f1--transición-page--edgeless), [F2](../validacion-funcional/matriz-validacion-funcional.md#f2--persistencia-del-contenido-entre-representaciones) | Verificado | Mismo documento como **una** nota; sin animación nativa; división en tarjetas solo con Slicer experimental | SPEC-002, SPEC-003 |
+| Pizarra, 20–29 s | [F3](../validacion-funcional/matriz-validacion-funcional.md#f3--creación-organización-y-conexión-de-notas-en-el-lienzo), [F4](../validacion-funcional/matriz-validacion-funcional.md#f4--construcción-de-mapas-mentales-sin-ia) | Verificado | Notas, conectores, formas y mapa nativo reales; elementos de lienzo en `<canvas>` | SPEC-005, SPEC-009 (construcción manual real del mapa como alternativa) |
+| IA, 29–35 s | [F5](../validacion-funcional/matriz-validacion-funcional.md#f5--generación-y-organización-de-información-con-affine-ai), [F6](../validacion-funcional/matriz-validacion-funcional.md#f6--interacción-del-usuario-con-la-ia) | Parcialmente verificado | "Ask AI" → "Brainstorm ideas with mind map" → "Insert below"; requiere AFFiNE Cloud; pendiente del [protocolo](../validacion-funcional/protocolo-validacion-affine-ai.md) | SPEC-004, SPEC-009, SPEC-010, SPEC-011 (personaje: editorial) |
+| Kanban, 35–40 s | [F7](../validacion-funcional/matriz-validacion-funcional.md#f7--bases-de-datos-tablas-y-vistas-kanban) | Verificado | No existe mapa → tabla; puente real "Create Table"; Kanban crea Status Todo / In Progress / Done | — |
+| Cierre, 40–45 s | — | Ver [discrepancias §4](../validacion-funcional/discrepancias-guion.md#4-afirmaciones-de-texto-que-conviene-corregir-antes-de-aprobar) | "Open source": el backend tiene licencia Enterprise Edition | — |

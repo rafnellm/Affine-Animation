@@ -36,6 +36,7 @@ Extraído de las preguntas abiertas de [guion.md](../guion.md) y [funciones.md](
 | [discrepancias-guion.md](discrepancias-guion.md) | Auditoría escena por escena (conservar / ajustar / riesgo / metáfora) y recomendaciones priorizadas P1–P3 |
 | [registro-evidencias.md](registro-evidencias.md) | 15 capturas (EV-01…15), 14 referencias de código (CT-01…14), entorno y pasos para reproducir |
 | [evidencias/](evidencias/) | Capturas PNG (2×) y scripts y salidas del laboratorio |
+| [protocolo-validacion-affine-ai.md](protocolo-validacion-affine-ai.md) | Protocolo manual para verificar AFFiNE AI en la app publicada (cierra F5, F6 y la captura A2) |
 
 ## Método y límites
 
