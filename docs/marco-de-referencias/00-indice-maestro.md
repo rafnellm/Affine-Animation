@@ -16,6 +16,7 @@
 | REF-009 | Linear Agent | [Candidata](https://youtu.be/mRql2VJ99gM) | V01 (grabación de 43,43 s) | Progressive Mind Map Assembly | Captura aportada, fuente original pendiente | SPEC-009 / DEC-008 | [Ficha](referencias/linear-agent/REF-009_progressive-mind-map-assembly.md) |
 | REF-010 | Notion Agents | [Candidata](https://youtu.be/R1cF4T4lgI4) | V03 (grabación de 83,83 s), interacción IA | AI Interaction Storytelling | Captura aportada, fuente original pendiente | SPEC-010 / DEC-009 | [Ficha](referencias/notion-agents/REF-010_ai-interaction-storytelling.md) |
 | REF-011 | Notion Agents | [Candidata](https://youtu.be/R1cF4T4lgI4) | V03 (misma grabación), tramos de personaje | Character Motion System | Captura aportada, fuente original pendiente | SPEC-011 / DEC-010 | [Ficha](referencias/notion-agents/REF-011_character-motion-system.md) |
+| REF-012 | Atelier Cologne — FutureDeluxe × AKQA | [Caso](https://futuredeluxe.com/work/atelier) · [BTS](https://vimeo.com/796299839) | Pendiente | Sistema escultórico modular, materialidad y profundidad | Casos y evidencia estática. Video y audio pendientes de inspección | SPEC-012 / DEC-011 | [Ficha](referencias/atelier-cologne/REF-012_semantic-sculptural-transformation.md) |
 
 ## Especificaciones
 
@@ -33,6 +34,7 @@
 | SPEC-009 | lote-02 | Progressive Mind Map Assembly | Por definir | Recurso seleccionado. Tratamiento pendiente | PENDIENTE DE VALIDACIÓN FUNCIONAL | 1.0 | [Ficha](especificaciones/lote-02/SPEC-009_progressive-mind-map-assembly.md) |
 | SPEC-010 | lote-02 | AI Interaction Storytelling | Por definir | Recurso seleccionado. Tratamiento pendiente | PENDIENTE DE VALIDACIÓN FUNCIONAL | 1.0 | [Ficha](especificaciones/lote-02/SPEC-010_ai-interaction-storytelling.md) |
 | SPEC-011 | lote-02 | Character Motion System | Por definir | Recurso seleccionado. Diseño pendiente | NO INICIADA | 1.0 | [Ficha](especificaciones/lote-02/SPEC-011_character-motion-system.md) |
+| SPEC-012 | lote-04 | Semantic Sculptural Transformation | Por definir | Selección de REF aprobada. Tratamiento y ubicación pendientes | NO INICIADA | 1.0 | [Ficha](especificaciones/lote-04/SPEC-012_semantic-sculptural-transformation.md) |
 
 ## Revisiones
 
@@ -49,3 +51,4 @@ Agrupa referencias por video y enlaza cada registro a su ruta canónica. Las rev
 - [Verificación de integración](verificacion-integracion.md) · [Fuentes externas candidatas](enlaces-de-referencia.md)
 
 - [Validación funcional (30-nov-2026)](../validacion-funcional/README.md): qué hace AFFiNE de verdad en cada beat; evidencia para las SPEC pendientes de validación funcional.
+- [Lote 04 — Cross-Industry Cinematic Reference](lotes/lote-04/README.md)

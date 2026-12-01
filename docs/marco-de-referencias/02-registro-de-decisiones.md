@@ -10,6 +10,7 @@
 | [DEC-008](#dec-008) | Seleccionar el principio de construcción progresiva de relaciones | 1.0 | APROBADA solo la selección. Tratamiento EN DISCUSIÓN | SPEC-009 | [Lote 02 / L02-D02](lotes/lote-02/AFFINE_Marco_Referencial_Lote_02.md) |
 | [DEC-009](#dec-009) | Seleccionar el lenguaje de interacción y comunicación de IA | 1.0 | APROBADA solo la selección. Tratamiento EN DISCUSIÓN | SPEC-010 | [Lote 02 / L02-D03](lotes/lote-02/AFFINE_Marco_Referencial_Lote_02.md) |
 | [DEC-010](#dec-010) | Seleccionar el principio narrativo de personajes | 1.0 | APROBADA solo la selección. Diseño EN DISCUSIÓN | SPEC-011 | [Lote 02 / L02-D04](lotes/lote-02/AFFINE_Marco_Referencial_Lote_02.md) |
+| [DEC-011](#dec-011) | Seleccionar Atelier Cologne para estudiar la traducción de conceptos intangibles en esculturas modulares | 1.0 | APROBADA solo la selección | [REF-012](referencias/atelier-cologne/REF-012_semantic-sculptural-transformation.md) / [SPEC-012](especificaciones/lote-04/SPEC-012_semantic-sculptural-transformation.md) | [Selección de dirección, §9](lotes/lote-04/AFFINE_REF-012_Atelier_Cologne_FutureDeluxe.md#9-decisión-y-relaciones) |
 
 ## Historial cronológico
 
@@ -26,6 +27,7 @@
 | [DEC-008](#dec-008) | 2026-11-29 (fecha documental) | Rafnell | Seleccionar el principio de construcción progresiva de relaciones | [Lote 02 / L02-D02](lotes/lote-02/AFFINE_Marco_Referencial_Lote_02.md) | APROBADA solo la selección. Tratamiento EN DISCUSIÓN | SPEC-009 | — |
 | [DEC-009](#dec-009) | 2026-11-29 (fecha documental) | Rafnell | Seleccionar el lenguaje de interacción y comunicación de IA | [Lote 02 / L02-D03](lotes/lote-02/AFFINE_Marco_Referencial_Lote_02.md) | APROBADA solo la selección. Tratamiento EN DISCUSIÓN | SPEC-010 | — |
 | [DEC-010](#dec-010) | 2026-11-29 (fecha documental) | Rafnell | Seleccionar el principio narrativo de personajes | [Lote 02 / L02-D04](lotes/lote-02/AFFINE_Marco_Referencial_Lote_02.md) | APROBADA solo la selección. Diseño EN DISCUSIÓN | SPEC-011 | — |
+| [DEC-011](#dec-011) | 2026-11-30 (fecha documental) | Rafnell / selección creativa | Registrar Atelier Cologne como única referencia seleccionada de esta investigación interdisciplinaria | [Lote 04](lotes/lote-04/README.md) | APROBADA solo la selección. Tratamiento y ubicación pendientes | [REF-012](referencias/atelier-cologne/REF-012_semantic-sculptural-transformation.md) / [SPEC-012](especificaciones/lote-04/SPEC-012_semantic-sculptural-transformation.md) | — |
 
 Usa la [plantilla de decisión](plantillas/decision.md) para ampliar cada entrada. Registra una decisión atómica por ID, fecha, versión y alcance. Incluye rechazos, ajustes, revocaciones y cambios. Mantén la decisión anterior y enlaza en ambos sentidos cuando se sustituya. Si una decisión se revoca sin reemplazo, conserva la revocación explícita y su efecto en la vigencia. Ante un conflicto, documenta fuentes y detalle para revisión humana.
 
@@ -112,3 +114,7 @@ Antes de marcar `APROBADA`, verifica la instrucción, quién aprobó, la versió
 - Registro (versión documental 1.0): Seleccionar el principio narrativo de personajes.
 - Estado: APROBADA solo la selección. Diseño EN DISCUSIÓN. Sustituciones: ninguna registrada. Aprobación de Martín: sin constancia.
 - Consulta el [índice](00-indice-maestro.md) para acceder a las SPEC y REF relacionadas.
+
+### DEC-011
+
+Rafnell aprueba la selección de Atelier Cologne y el estudio del principio escultórico modular, la atmósfera y la profundidad para AFFiNE. El tratamiento, la escena, los tiempos, la excepción 3D localizada y la producción siguen pendientes. La decisión no sustituye las selecciones anteriores. [Análisis y alcance de la selección](lotes/lote-04/AFFINE_REF-012_Atelier_Cologne_FutureDeluxe.md#9-decisión-y-relaciones).

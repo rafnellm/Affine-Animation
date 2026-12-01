@@ -36,3 +36,16 @@ Resultado de la comprobación de las "acciones reales de producto a verificar" d
 | IA, 29–35 s | [F5](../validacion-funcional/matriz-validacion-funcional.md#f5--generación-y-organización-de-información-con-affine-ai), [F6](../validacion-funcional/matriz-validacion-funcional.md#f6--interacción-del-usuario-con-la-ia) | Parcialmente verificado | "Ask AI" → "Brainstorm ideas with mind map" → "Insert below"; requiere AFFiNE Cloud; pendiente del [protocolo](../validacion-funcional/protocolo-validacion-affine-ai.md) | SPEC-004, SPEC-009, SPEC-010, SPEC-011 (personaje: editorial) |
 | Kanban, 35–40 s | [F7](../validacion-funcional/matriz-validacion-funcional.md#f7--bases-de-datos-tablas-y-vistas-kanban) | Verificado | No existe mapa → tabla; puente real "Create Table"; Kanban crea Status Todo / In Progress / Done | — |
 | Cierre, 40–45 s | — | Ver [discrepancias §4](../validacion-funcional/discrepancias-guion.md#4-afirmaciones-de-texto-que-conviene-corregir-antes-de-aprobar) | "Open source": el backend tiene licencia Enterprise Edition | — |
+
+## Lote 04 — Propuesta de integración de REF-012
+
+[REF-012](referencias/atelier-cologne/REF-012_semantic-sculptural-transformation.md) · [SPEC-012 y relaciones con las once SPEC vigentes](especificaciones/lote-04/SPEC-012_semantic-sculptural-transformation.md) · [DEC-011](02-registro-de-decisiones.md#dec-011) · [Lote 04](lotes/lote-04/README.md). Selección de referencia aprobada. Tratamiento y ubicación pendientes. Las opciones corresponden al [Master Script V4 citado en el adjunto](lotes/lote-04/AFFINE_REF-012_Atelier_Cologne_FutureDeluxe.md#5-integración-con-master-script-v4-propuesta-no-aprobación) y deben contrastarse con el guion vigente antes de asignar un beat.
+
+| Ubicación candidata | Aporte y condiciones |
+|---|---|
+| Breaking Boundaries → Enter AFFiNE | Puente de fragmentación a estructura. La representación es editorial y conserva la identidad de las unidades. |
+| The Infinite Unfold | Luz, planos y profundidad en el despliegue. La [validación funcional](../validacion-funcional/matriz-validacion-funcional.md) gobierna el comportamiento de Page → Edgeless. |
+| Intelligence | Opción recomendada para explorar. El interludio debe dejar tiempo para la acción y el resultado reales. F5/F6 siguen parcialmente verificados. Un mapa manual verificado es alternativa si la IA no se confirma. |
+| The Flow o pieza complementaria | Motivo mínimo sujeto a legibilidad, duración y aprobación. |
+
+La excepción para un plano 3D localizado sigue pendiente. Se propone comparar 2.5D con 3D de igual duración antes de decidir.
