@@ -44,3 +44,30 @@ Hay que tomarlo como referencia **del negocio, no solo del estilo**.
 | Lo que vende | "Parece un gran lanzamiento" | **"Hacen comprensible un producto complejo"** |
 
 **Recomendación:** mantener la pieza de 45 s como pieza insignia, **y** sacar de ella un corte de 15–20 s en 16:9 y 9:16, que es el formato que el ICP compra y que la competencia ya enseña.
+
+---
+
+## Ganchos con misterio: qué ver (añadido 25-dic)
+
+**Principios de un gancho con misterio, al estilo Linear:**
+1. **Ocultar antes que mostrar:** un fragmento, un detalle o una luz antes del contexto.
+2. **Oscuridad y una sola fuente de luz.**
+3. **El sonido antes que la imagen.**
+4. **Una pregunta sin responder.**
+5. **Revelar la escala:** de un punto al universo, o del detalle al sistema.
+
+| Referencia | Estado | Gancho que se ve (o que hay que mirar) |
+|---|---|---|
+| **Base44 · Studio Arva** | Visto | Un **punto de luz naranja** en la oscuridad crece, se vuelve círculo y luego símbolo (0–2 s). Una línea de horizonte revela el teléfono. Misterio: un punto que se vuelve marca |
+| **Stripe · Studio Arva** | Visto | La **pregunta interior** *"Wait… Did it go through?"* antes de ver el producto |
+| **Linear Insights** | Lote 02 | Título sobre un **campo oscuro de puntos**. Primero el concepto y luego el objeto. Cambio de escala de universo a detalle (0–8 s) |
+| **Parallel Index** | Lote 01 | Campo de puntos, escala y **un ancla** (0–9,5 s). De la densidad a un solo punto que importa |
+| **Linear Releases** | Solo fotogramas fijos | **Sin evidencia de movimiento.** Hay que ver los primeros 5 s: cómo entra la primera luz y el primer marco |
+| **Notion 3.0** | Lote 02 | Su apertura no está analizada como gancho (marca y documento enmarcado, 0–8 s). Interesa más por el personaje |
+| **Launchscene** (launchscene.app) | Galería de vídeos de lanzamiento | Bloqueada aquí por Cloudflare. **Recomendado para el equipo:** recorrer sus vídeos y apuntar solo los 3 primeros segundos de cada uno |
+
+**Cómo ver ganchos (para el equipo):** mirad solo los primeros 3 s de cada vídeo, con sonido, y anotad:
+- qué se oculta;
+- qué se oye primero;
+- cuál es la pregunta;
+- cuándo se revela la marca o el producto.
