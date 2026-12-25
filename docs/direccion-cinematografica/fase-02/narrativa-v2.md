@@ -1,5 +1,7 @@
 # Fase 02 · Narrativa v2 · "Dos formas de pensar, un solo lugar"
 
+> **Sustituida por [narrativa-v3.md](narrativa-v3.md)** (25-dic-2026), que parte de la idea original del equipo. Se conserva como antecedente: su premisa de "dos formas de trabajar" pasa a ser la recompensa de la v3.
+
 **Fecha:** 25-dic-2026. **Estado:** propuesta. Sustituye a [narrativa-consolidada.md](narrativa-consolidada.md) (v1).
 **Por qué hay una v2:** el equipo dijo que la v1 no era una narrativa, y tenía razón.
 - La v1 era una secuencia de funciones (doc, lienzo, mapa, Kanban) con una idea que viajaba. Le faltaban personajes, un conflicto y un giro.
