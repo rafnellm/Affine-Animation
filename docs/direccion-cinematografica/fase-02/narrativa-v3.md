@@ -64,12 +64,12 @@ Duración recomendada: **60 s de pieza principal** y un **corte de 30 s**, más 
 
 | Acto | Tiempo (60 s) | Qué pasa | Texto (EN) | Sonido |
 |---|---|---|---|---|
-| **I · El escritorio** | 0–4 s | Una mesa, una laptop, luz de mañana. En la pantalla, muchas ventanas. La cámara avanza | *Every idea starts somewhere.* | Sala en calma, un pájaro, el zumbido de la laptop |
-| **II · Las apps** | 4–12 s | Atravesamos la pantalla. **Los agentes abren cada uno su app** con un gesto propio: Doc abre el editor, Draw la pizarra, Task el tablero, Chat el chat. En el dock, discreto, un icono de AFFiNE que nadie toca | *Then it starts to scatter.* | Cada app entra con el sonido de su agente |
-| **III · El tira y afloja** | 12–24 s | Aparece la idea: una nota "Launch v2.0". **Cada agente la quiere en su app** y tira de ella. La nota se estira entre ventanas, se copia, se desordena ("launch date?" en una, "Dec 12" en otra). Las apps chocan, se tapan, parpadean avisos. Se acelera | — | Cacofonía: los cuatro sonidos a la vez, avisos, tensión que sube |
-| **IV · El tirón** | 24–30 s | La nota, estirada al límite, **se suelta y sale disparada hacia el dock: hacia AFFiNE.** Silencio. Primero AFFiNE jala las apps, que se pliegan y viajan hacia él, y después a los agentes, que salen volando sorprendidos detrás. Todo entra en AFFiNE | — | **Silencio absoluto** al soltarse la nota. Después una succión grave que crece y un golpe al entrar |
-| **V · AFFiNE** | 30–52 s | La ventana de AFFiNE se abre y ilumina el espacio (estilo B: escenario oscuro, UI clara). La nota "Launch v2.0" es ahora un documento. Los agentes, ya calmados, **trabajan juntos y cada uno a su manera**: | | Música que resuelve. Los sonidos de los agentes, ahora a tempo y juntos |
-| ↳ Write | 30–35 s | Doc escribe en **Page**: Product, Marketing, Demo, Launch day | *Write.* | Teclas a tempo |
+| **I · El gancho** | 0–3 s | Negro. **Ping.** Aparece en tipografía cinética: ***Launch v2.0 — 72 hours.*** Un snap-zoom de medio segundo sobre una laptop en la oscuridad (lo único que queda del escritorio) y atravesamos la pantalla | *Launch v2.0 — 72 hours.* | Un aviso seco, un latido grave y un tic-tac que empieza |
+| **II · El reparto** | 3–10 s | **Presentación de personajes estilo tráiler**, un golpe de música por agente: **Doc** abre de golpe el editor (congelado de 0,3 s con su etiqueta), **Draw** la pizarra, **Task** el tablero, **Chat** el chat. Cada uno entra con un gesto que define su carácter. En el dock, discreto, el icono de AFFiNE que nadie toca | *(etiquetas: Doc · Draw · Task · Chat)* | Cuatro golpes en cuatro tiempos, cada uno con el sonido de su agente |
+| **III · El tira y afloja** | 10–22 s | Aparece la idea: una nota "Launch v2.0". **Cada agente la quiere en su app** y tira de ella. La nota se estira entre ventanas, se copia, se desordena ("launch date?" en una, "Dec 12" en otra). Las apps chocan, se tapan, parpadean avisos. Se acelera | — | Cacofonía: los cuatro sonidos a la vez, avisos, tensión que sube |
+| **IV · El tirón** | 22–28 s | La nota, estirada al límite, **se suelta y sale disparada hacia el dock: hacia AFFiNE.** Silencio. Primero AFFiNE jala las apps, que se pliegan y viajan hacia él, y después a los agentes, que salen volando sorprendidos detrás. Todo entra en AFFiNE | — | **Silencio absoluto** al soltarse la nota. Después una succión grave que crece y un golpe al entrar |
+| **V · AFFiNE** | 28–52 s | La ventana de AFFiNE se abre y ilumina el espacio (estilo B: escenario oscuro, UI clara). La nota "Launch v2.0" es ahora un documento. Los agentes, ya calmados, **trabajan juntos y cada uno a su manera**: | | Música que resuelve. Los sonidos de los agentes, ahora a tempo y juntos |
+| ↳ Write | 28–35 s | Doc escribe en **Page**: Product, Marketing, Demo, Launch day | *Write.* | Teclas a tempo |
 | ↳ Draw | 35–42 s | **El giro:** el documento se abre al lienzo (**Edgeless**). Draw dibuja alrededor y une "launch date?" con "Dec 12". Alterna Page ↔ Edgeless en el mismo sitio: **dos interfaces, un lugar** | *Draw.* | Golpe y acorde que se abre |
 | ↳ Plan | 42–47 s | Las notas se vuelven mapa mental "Launch v2.0" con 4 ramas (IA si A2; si no, manual) | *Plan.* | Cada rama es una nota |
 | ↳ Ship | 47–52 s | Task convierte las ramas en Kanban y las tarjetas van a Done hasta "Launch day · Dec 12" | *Ship.* | Melodía de confirmación |
@@ -83,6 +83,34 @@ Duración recomendada: **60 s de pieza principal** y un **corte de 30 s**, más 
 - IV en 4 s;
 - V en 20 s (Write y Draw juntos, Plan, Ship);
 - VI en 5 s.
+
+## 4.1 Ajuste de la apertura (25-dic, tras la revisión del equipo)
+
+**Diagnóstico:** el inicio laptop → agentes era vago para un tráiler de startups.
+
+- **No hay gancho:** los primeros 4 s son un plano de situación lento (mesa, luz, laptop), y es justo cuando se decide si alguien sigue mirando.
+- **No hay nada en juego:** no sabemos qué está en riesgo ni por qué importa.
+- **La laptop es un tópico** de vídeo SaaS.
+- **Los agentes aparecen sin presentación:** no se sabe quiénes son ni qué quieren.
+
+**Opciones estudiadas:**
+
+| Opción | Apertura | A favor | En contra |
+|---|---|---|---|
+| **A. Cuenta atrás** (recomendada) | *Launch v2.0 — 72 hours.* y un tic-tac. Snap-zoom a la laptop y presentación de los agentes, un golpe por agente | **Hay algo en juego que todo founder conoce:** un lanzamiento con fecha. Ritmo de tráiler. Los personajes quedan presentados | La cuenta atrás tiene que volver al final para cerrar el arco (ver abajo) |
+| B. En plena acción | El primer fotograma es el tira y afloja: una nota estirándose entre ventanas. Después se presenta el reparto | El gancho más fuerte en el primer segundo | Se entiende menos quiénes son antes de verlos pelear |
+| C. Tormenta de avisos | Negro, avisos que se multiplican hasta iluminar la pantalla, y de los avisos salen los agentes | Muy sonoro e inmersivo | Más genérico. El ruido llega antes que los personajes |
+
+**Recomendación: A, tomando de B el primer fotograma.** La nota "Launch v2.0" ya se ve, un instante, tensa entre dos ventanas, justo antes del corte al título.
+
+**Lo que cambia en el resto para cerrar el arco:**
+
+- **El tira y afloja (acto III)** ocupa 10–22 s. El reloj avanza en una esquina (*71h… 48h… 20h…*). La tensión sube con el tiempo.
+- **El tirón (acto IV)** ocupa 22–28 s. El reloj se congela con el silencio.
+- **Ship (acto V):** cuando "Launch day · Dec 12" llega a Done, el reloj marca **00:00 y no pasa nada malo: se lanza a tiempo.** Es la resolución de lo que estaba en juego.
+- **Remate (nuevo, tras el símbolo, 1–2 s):** Chat, el agente más nervioso, abre una última burbuja: *"We shipped."* Y se queda quieto, en calma. Es un cierre con humor, propio de los tráileres.
+
+Con esto el producto llega a los **28 s**, antes que en la versión anterior (30 s).
 
 ## 5. Las tres imágenes que venden
 
