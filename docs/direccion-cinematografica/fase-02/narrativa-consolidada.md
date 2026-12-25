@@ -1,5 +1,7 @@
 # Fase 02 · Narrativa consolidada
 
+> **Sustituida por [narrativa-v2.md](narrativa-v2.md)** (25-dic-2026). El equipo la descartó porque no funcionaba como narrativa. Se conserva como antecedente.
+
 **Fecha:** 25-dic-2026. **Estado:** propuesta para aprobación. Es el primer entregable de la Fase 02 y va antes del storyboard y de los styleframes.
 **Se apoya en las decisiones aprobadas hoy** ([registro](registro-aprobaciones-2026-12-25.md)):
 - D1: fusión con objeto conductor.
