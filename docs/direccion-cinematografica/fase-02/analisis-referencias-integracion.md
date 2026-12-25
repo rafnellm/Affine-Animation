@@ -11,11 +11,12 @@
 | Linear Agent | youtu.be/mRql2VJ99gM | No | Lote 02 §3: grabación de 43 s, desglose por segundos |
 | Linear Insights | launchscene.app | No | Lote 02 §2: grabación de 34 s y 2 fotogramas |
 | Notion 3.0 Agents | youtu.be/R1cF4T4lgI4 | No | Lote 02 §4–5: grabación de 84 s, desglose por segundos |
-| Atelier Cologne · FutureDeluxe | futuredeluxe.com/work/atelier · vimeo.com/796299839 (making of) | No | Lote 04: 5 imágenes fijas y textos del caso. **No hay ningún análisis de movimiento** |
+| Atelier Cologne · FutureDeluxe | futuredeluxe.com/work/atelier · vimeo.com/796299839 (making of) | **Web: sí (8 imágenes fijas).** Vimeo: no, pide iniciar sesión | Lote 04 + **imágenes vistas directamente** (§1.6). Movimiento sin analizar |
 | Microsoft Loop, FigJam, Bloom, Parallel | — | No | Lote 01 (grabaciones locales) |
-| **Lovable 2.0, Figma Config 2024, Dropbox Logo, Stripe / Studio Arva** | — | No | **Sin análisis. No digo nada de ellas** |
+| **Stripe / Studio Arva** | studio-arva.com/work/stripe | **Sí: vídeo de 10 s descargado de la web del estudio** | **Análisis propio fotograma a fotograma** (§1.6) |
+| **Lovable 2.0, Figma Config 2024, Dropbox Logo** | YouTube / Vimeo | No | **Sin análisis. No digo nada de ellas** |
 
-**Límite importante:** este entorno bloquea YouTube, Vimeo y las webs de los estudios, así que **no he visto ningún vídeo**. Lo que sigue se basa en los análisis por segundos que el equipo hizo sobre las grabaciones privadas. Cito tiempos de esas grabaciones locales, no de los originales. Donde el análisis no acredita algo (por ejemplo, un morph continuo), no lo doy por hecho.
+**Límite importante:** con la red ya abierta, YouTube sigue sin poder descargarse (sirve los vídeos desde servidores que no se pueden autorizar uno a uno) y Vimeo pide iniciar sesión. **Solo he visto directamente el vídeo de Stripe y las imágenes de Atelier.** Lo que sigue se basa en los análisis por segundos que el equipo hizo sobre las grabaciones privadas. Cito tiempos de esas grabaciones locales, no de los originales. Donde el análisis no acredita algo (por ejemplo, un morph continuo), no lo doy por hecho.
 
 ---
 
@@ -85,6 +86,35 @@
 
 **Mecanismo:** *módulos con identidad persistente que se recombinan*. La misma unidad de información se reconoce antes y después de cambiar de forma.
 
+### 1.6 Evidencia vista directamente (25-dic, tras abrir la red)
+
+**Stripe · Studio Arva.**
+- Vídeo de 10 s (800 × 450) descargado de la propia web del estudio (`studio-arva.com/he/media/stripe.mp4`).
+- Lo he analizado fotograma a fotograma, a 2 fps.
+- Es un **concepto no encargado por Stripe**, igual que nuestro proyecto, y el estudio dice que está hecho en código.
+
+| Tiempo | Qué se ve | Mecanismo |
+|---|---|---|
+| 0–1,5 s | *"Wait…"*: las letras se asientan una a una sobre un escenario azul marino, con fichas de divisas flotando en profundidad y desenfocadas | **La tensión es el pensamiento del usuario**, escrito en tipografía cinética |
+| 1,5–3,5 s | *"Did it go through?"*: entra palabra a palabra con cambio de color (blanco → violeta) | La pregunta del usuario es el gancho |
+| 3,5–4 s | El texto **se inclina hacia el fondo** con desenfoque de movimiento y, en el mismo gesto, entra un teléfono inclinado | **El texto entrega el plano al producto** sin corte |
+| 4–6 s | Teléfono frontal. El importe cambia **en el sitio**: $28.80 → €26.50 → ¥4,280. Teléfonos desenfocados en los bordes | **Una función se muestra como un cambio de dato in situ**, sin explicarla |
+| 6–7,5 s | Toque en "Pay": onda de toque y *spinner*. No hay cursor | Interacción mínima y clara |
+| 7,5–8,5 s | "Payment successful" ✓ | Resolución de la pregunta inicial |
+| 8,5–10 s | La cámara se aleja: una fila de teléfonos en arco y *"Get paid"* | **La resolución escala** (de uno a muchos) y cierra con el mensaje |
+
+**Lección clave:** en 10 s cuenta una emoción completa, de ansiedad a alivio, con una pregunta, una respuesta y una consecuencia. Es **la misma forma que nuestra premisa**, de caos a calma.
+
+**Atelier · FutureDeluxe.** 8 fotogramas fijos de la web del estudio. El vídeo de Vimeo pide iniciar sesión.
+
+| Observación | Mecanismo |
+|---|---|
+| Un solo objeto protagonista, suspendido y centrado, con mucho espacio vacío | Jerarquía absoluta: un ancla por plano |
+| **Fragmentos de madera suspendidos formando un racimo con silueta legible** | **El caos puede ser bello y legible** si los fragmentos forman una silueta |
+| **Volúmenes brillantes fundiéndose entre sí** | Fusión de formas (técnica: SDF con unión suave, ficha E5) |
+| Fondos en degradado pastel (gris, malva, lavanda), reflejo suave en el suelo, a veces un horizonte | **Calma visual**: atmósfera limpia que da escala sin competir |
+| Una luz principal suave; materiales distintos (humo, tela, madera, piel brillante) | Variedad de material dentro de una luz coherente |
+
 ---
 
 ## 2. Mecanismos transversales
@@ -144,6 +174,16 @@ El tema claro de AFFiNE sigue siendo la base.
 | **P10 · Causalidad de la IA (si A2)** | Notion | Inserto editorial: el prompt "Launch v2.0 — what do we need to ship?" aislado sobre fondo limpio, estado breve de proceso y vuelta a la UI con el mapa | Inserto en DOM, con retorno por alineación de 4 vértices (Loop) |
 | **P11 · Mapa → tabla → Kanban con anclaje** | Cambio de representación con anclaje (Insights) y corte (Agent) | **No** se inventa un morph de mapa a tabla, que no existe en la app. Corte motivado, con las cuatro unidades en la misma zona del cuadro y la misma diagonal | Corte con *match* de posición; las tarjetas entran con *spring* |
 | **P12 · Calma = baja intensidad** | Final de Insights y Parallel | Plano general lento, el 60 % del cuadro vacío, un solo acento ("Launch day"). Mensaje y símbolo con alineación óptica | Una curva de cámara única de unos 5 s |
+
+### Propuestas nacidas de la evidencia directa (Stripe y Atelier)
+
+| Propuesta | Mecanismo | Escena | Técnica |
+|---|---|---|---|
+| **P13 · La pregunta como gancho** | Pensamiento del usuario en tipografía (Stripe) | El vídeo abre con la pregunta de Leo, *"launch date?"*, en tipografía cinética. **Es la pregunta que el vídeo responde** cuando la flecha de Ava la une con "Dec 12" (P5) | Revelado letra a letra con máscara y fuente variable (E8) |
+| **P14 · El texto entrega al producto** | Inclinación del texto hacia el fondo (Stripe) | Cada texto sale inclinándose hacia la profundidad, y en ese gesto entra el siguiente plano de UI. No hay cortes secos entre texto y producto | Transformación 3D del texto con desenfoque de movimiento, en el mismo fotograma que la entrada |
+| **P15 · Dos interfaces in situ** | Cambio de dato in situ (Stripe, divisas) | En el acto II, el mismo documento cambia **en el mismo sitio del cuadro**: Page → Edgeless → Page → Edgeless, con el ritmo de la música. Así se ve "dos interfaces en un mismo lugar" sin explicarlo | Capturas del editor real (D3) alineadas por 4 vértices y cambio sincronizado con los golpes |
+| **P16 · Caos con silueta** | Fragmentos suspendidos (Atelier) | Al cerrarse la línea (P5), los fragmentos de las dos mitades quedan **medio segundo suspendidos** en un racimo con silueta legible y luego encajan en la ventana única | Fragmentos en DOM o R3F con cámara de poco recorrido, luz suave, sin brillos |
+| **P17 · La calma tiene atmósfera** | Fondo pastel y reflejo (Atelier) | El cierre (mensaje y símbolo) sobre un degradado claro con un reflejo suave en el suelo: la calma también se ve en el material | Degradado y reflejo en shader o CSS; contraste AA para el texto |
 
 ---
 
