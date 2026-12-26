@@ -71,3 +71,25 @@ Hay que tomarlo como referencia **del negocio, no solo del estilo**.
 - qué se oye primero;
 - cuál es la pregunta;
 - cuándo se revela la marca o el producto.
+
+---
+
+## Referencias: del detalle a la pantalla (macro → alejamiento) (añadido 26-dic)
+
+Idea del equipo: abrir en negro con un elemento de la interfaz tan cerca que no se reconoce, y alejar la cámara hasta descubrir que es una pantalla.
+
+**Aviso: ninguno de estos enlaces está visto en movimiento.** Los describen sus propias páginas, y las de plantillas o proveedores son promocionales.
+
+| Referencia | Qué aporta | Enlace |
+|---|---|---|
+| Base44 · Studio Arva | **Visto.** Punto de luz en negro → símbolo → línea de horizonte → teléfono | https://studio-arva.com/work/base44/ |
+| Linear Insights | Lote 02 del repo: de lo enorme al detalle | https://launchscene.app/v/linear-linear-insights |
+| humans& (desglose) | Primerísimo plano de la punta de un pincel → alejamiento a la obra completa | https://animatiq.ai/launch-directory/humans |
+| Desglose de lanzamiento | Plano cercano de un log → alejamiento al dashboard | https://animatiq.ai/launch-directory/launch-503333 |
+| Powermove (desglose) | Texto que se escribe con cursor parpadeando → zoom out a la UI | https://animatiq.ai/launch-directory/powermove |
+| Motionboard (catálogo) | Recetas "macro pull-out", "zoom to cursor" y "UI inclinada con profundidad de campo" | https://motionboard.app/guides/product-launch-video-with-claude-code/ |
+| Represent Studio · Poly | Línea de texto que reconstruye la UI escena a escena | https://www.representstudio.com/blog/motion-graphics-examples |
+| *Powers of Ten* (Eames, 1977) | El clásico del cambio de escala en un solo movimiento | https://en.wikipedia.org/wiki/Powers_of_Ten_(film) |
+| *Contact* (1997), apertura | Alejamiento continuo de la Tierra al cosmos que termina en un ojo | https://en.wikipedia.org/wiki/Contact_(1997_American_film) |
+
+**Riesgo detectado:** el "fondo oscuro con UI flotante en 3D y zooms al cursor" ya es una plantilla muy repetida en vídeos SaaS (LeadWave). Nuestra diferencia tiene que estar en la ambigüedad de escala y en los agentes, no en el pulido.
