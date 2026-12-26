@@ -1,6 +1,6 @@
 # Fase 02 · Narrativa v5 · "Ideas don't come in one shape"
 
-**Fecha:** 26-dic-2026. **Estado:** **apertura (bloques 1–6) APROBADA Y CONGELADA por el equipo el 26-dic.** No se modifica sin una nueva aprobación explícita. **Bloque 7 (funciones): SELECCIÓN BASE ACEPTADA** (equipo, 26-dic, "no está mal"), pendiente de capturas. Ver §2.2. **Bloque 8 (CTA): EN ESPERA** de ideas del equipo. Lo que figura abajo es solo una referencia provisional. Sustituye la apertura de [narrativa-v4.md](narrativa-v4.md) y mantiene su bloque de valor y su CTA.
+**Fecha:** 26-dic-2026. **Estado:** **apertura (bloques 1–6) APROBADA Y CONGELADA por el equipo el 26-dic.** No se modifica sin una nueva aprobación explícita. **Bloque 7 (funciones): SELECCIÓN BASE ACEPTADA** (equipo, 26-dic, "no está mal"), pendiente de capturas. Ver §2.2. **Bloque 8 (CTA): DEFINIDO** por el equipo (26-dic): animación del logo de AFFiNE y frase de cierre, nada más. Ver §2.3. Sustituye la apertura de [narrativa-v4.md](narrativa-v4.md) y mantiene su bloque de valor y su CTA.
 
 **Referencias del equipo (vistas en grabación de pantalla, no se guardan en el repo):**
 - **Apple · "Creator Studio"** (30 s, 21 s vistos). Del vídeo de Apple tomamos tres mecanismos:
@@ -71,6 +71,23 @@ Fuente: [inventario-funciones.md](inventario-funciones.md). Mecanismo: la palabr
 **Fuera:** la IA de escritura, los incrustados con marcas de terceros y los bloques técnicos.
 
 **Condición:** capturar la IA con Cloud (A2) y los documentos sincronizados antes del storyboard. Si alguna falla, se sustituye por una candidata.
+
+## 2.3 Bloque 8 · CTA (definido por el equipo el 26-dic)
+
+**El cierre es solo dos cosas: la animación del logo de AFFiNE y la frase de cierre.** No lleva botones, ni lista de funciones, ni pantallas.
+
+**Propuesta de ejecución (por aprobar):**
+1. **Logo:**
+   - los cuatro cursores de los agentes convergen en el centro del lienzo y sus estelas trazan el símbolo de AFFiNE;
+   - el símbolo se asienta con un único golpe de música;
+   - el logotipo oficial **no se modifica**: solo se anima cómo aparece.
+2. **Frase:** aparece bajo el logo con un solo estilo (Inter, acento en el azul de marca). Cierra el círculo con la frase inicial *"Ideas don't come in one shape."*. Opciones:
+   - a) *One space for every shape of an idea.*
+   - b) *Every shape. One space.*
+   - c) *Now they live in one place.*
+3. Silencio y fundido. Después, la nota legal y la firma del portafolio en una tarjeta final aparte.
+
+**Duración:** con solo logo y frase bastan **unos 8 s**. Los 5 s sobrantes pueden pasar a las funciones (de 25 a 30 s) o recortar el total a unos 55 s.
 
 ## 3. Por qué funciona
 
