@@ -1,0 +1,83 @@
+# Fase 02 · Narrativa v4 · Tráiler: "Launch v2.0"
+
+**Fecha:** 26-dic-2026. **Estado:** propuesta para aprobar. Sustituye a [narrativa-v3.md](narrativa-v3.md), que queda como historial.
+
+**Qué cambia respecto a la v3** (según la revisión del equipo del 26-dic):
+
+1. **Coherencia problema → valor.** Cada problema que aparece al inicio tiene su respuesta, en el mismo orden, en una función diferenciadora de AFFiNE. El inicio deja de ser solo atmósfera y prepara el argumento de venta.
+2. **La parte de AFFiNE muestra su valor en el mercado y por qué elegirlo**, no un recorrido de funciones.
+3. **Cierre con un CTA potente** y una animación de logo que nace de la historia.
+4. **Se elimina el adelanto *"72 hours earlier"*:** es un recurso de tráiler de cine que aquí confundía y no aportaba al argumento.
+
+Se mantiene todo lo aprobado:
+- la idea del equipo (agentes, apps, pelea y tirón hacia AFFiNE);
+- la apertura en negro, dentro del software, con *Launch v2.0* como objeto en disputa;
+- apps arquetipo sin marcas reales (D23);
+- escenario oscuro con AFFiNE como luz;
+- el editor real controlado por código (D3).
+
+---
+
+## 1. El argumento en una línea
+
+**Una idea se rompe en cuatro herramientas. AFFiNE la junta en un solo lugar, sin que pierda ninguna de sus formas, y además es tuya.**
+
+## 2. La espina dorsal: cuatro problemas, cuatro respuestas
+
+| Agente | Problema que muestra (inicio) | Respuesta de AFFiNE (valor) | Estado de verificación |
+|---|---|---|---|
+| **Doc + Draw** | El documento dice *Dec 12* y la pizarra sigue en *Dec 5*: **el texto y lo visual viven separados y se desincronizan** | **Un mismo documento, dos vistas:** Page ↔ Edgeless. Es el diferenciador central | Verificado (v0.27.4) |
+| **Draw** | El boceto se queda en la pizarra y **no se convierte en plan** | **Mapa mental en el lienzo:** la idea se ordena donde nació | Verificado (manual). La vía con IA no (A2) |
+| **Task** | Las tareas **se copian a mano** del documento al tablero | **Base de datos dentro del documento:** Table → Kanban, y "Launch v2.0" llega a Done | Verificado (A4) |
+| **Chat** | *"Which file is the latest?"*: **nadie sabe dónde está la verdad** | **Todos en el mismo documento, en tiempo real** (cursores remotos) | Verificado (A3). Falta comprobar Page y Edgeless a la vez |
+| **El tirón** | Todo depende de apps y nubes ajenas | **Por qué elegirlo:** código abierto y local-first, tus datos son tuyos | Licencia MIT verificada. **La redacción comercial ("local-first", "your data") falta contrastarla con la web oficial** |
+
+## 3. Estructura (60 s)
+
+| Bloque | Tiempo | Imagen | Texto | Sonido |
+|---|---|---|---|---|
+| **1 · Gancho** | 0–4 s | Negro. El cursor de **Doc** escribe ***Launch v2.0*** como objeto vivo (cajas de selección). Los otros tres lo agarran: **Draw** lo convierte en un boceto de cohete, **Task** en ☐ *Launch v2.0*, **Chat** en una burbuja *"Launch v2.0?"*. **Se rompe en cuatro apps** | *Launch v2.0* | Teclas, un sonido por agente y un desgarro |
+| **2 · El problema** | 4–18 s | Cuatro golpes de unos 3 s, **uno por problema** (§2): fechas que no coinciden, el boceto atascado, tareas copiadas a mano y *"Which file is the latest?"*. Los agentes tiran de los pedazos y la tensión sube | Mínimo, solo lo que está en la UI | Cacofonía creciente |
+| **3 · El giro** | 18–24 s | La nota, estirada al límite, se suelta y sale disparada hacia la luz: AFFiNE. **Silencio.** AFFiNE atrae las apps y después a los agentes | — | Silencio, succión y golpe |
+| **4 · El valor** | 24–47 s | En AFFiNE, los cuatro pedazos **se recomponen en el título** *Launch v2.0*. Siguen las respuestas, **en el mismo orden que los problemas**: | | La música resuelve |
+| ↳ | 24–30 s | **Page ↔ Edgeless:** Doc escribe y Draw dibuja **el mismo contenido**. La fecha cambia una vez y cambia en las dos vistas | *Write it. Draw it. One doc.* | |
+| ↳ | 30–35 s | **Mapa mental:** el boceto se ordena en ramas (Product, Marketing, Demo, Launch day) | *Think it through.* | |
+| ↳ | 35–41 s | **Table → Kanban:** Task arrastra *Launch v2.0* a Done | *Plan it. Ship it.* | |
+| ↳ | 41–47 s | **Juntos:** los cuatro cursores en el mismo documento, en calma. Chat comenta en su sitio | *Together, in real time.* | Los sonidos de los agentes, a tempo |
+| **5 · Por qué AFFiNE** | 47–51 s | La cámara se aleja: todo el trabajo en un solo espacio | *Open source. Local-first. Yours.* (redacción por verificar) | Un acorde que se abre |
+| **6 · CTA y logo** | 51–60 s | **Animación de logo:** los cuatro agentes despegan y sus estelas **dibujan el símbolo de AFFiNE** (el triángulo de líneas). Aparece el logotipo, el claim y el CTA. Al final, el aviso de concepto no oficial | *One space for every shape of an idea.* · **Try AFFiNE free** | Golpe final y silencio |
+
+**Versión portafolio:** tras el CTA de producto se añade 2 s de cierre del estudio (*Concept by Morfe Maison* y *Want this for your product?*). Es el mismo juego que Studio Arva, nuestro competidor directo.
+
+## 4. El logo nace de la historia
+
+Los cuatro agentes son los que, al unirse, **forman la marca**. La animación de logo no es un añadido: es el final del arco, con cuatro herramientas convertidas en un solo símbolo.
+
+- **Técnica:** trayectorias SVG o Three.js que convergen en los trazos del símbolo, con *stroke reveal* y un brillo final en código.
+- **Marca:** el logo de AFFiNE es marca registrada y la licencia MIT no lo cubre. Es aceptable en una pieza de concepto con aviso, pero **no se modifica su forma.** La animación lo construye, no lo redibuja.
+
+## 5. Corte de 15–20 s
+
+| Tiempo | Contenido |
+|---|---|
+| 0–3 s | Gancho (*Launch v2.0* se rompe) |
+| 3–6 s | El giro (succión hacia la luz) |
+| 6–15 s | Page ↔ Edgeless y Kanban a Done |
+| 15–20 s | Logo y CTA |
+
+## 6. Decisiones para aprobar
+
+| ID | Decisión | Tipo |
+|---|---|---|
+| D28 | Espina dorsal de cuatro problemas y cuatro respuestas (§2) | Crítica |
+| D29 | Bloque "Por qué AFFiNE": código abierto y local-first, **redacción a verificar** con la web oficial antes de usarla | Importante |
+| D30 | CTA de producto (*Try AFFiNE free*) más un cierre del estudio solo en la versión portafolio | Importante |
+| D31 | Animación de logo formada por los cuatro agentes | Importante |
+| D32 | Eliminar el adelanto *"72 hours earlier"* | Exploratoria |
+| D23 | Sin marcas reales: apps arquetipo (pendiente de la v3) | Crítica |
+
+## 7. Pendiente de verificar en la app o en fuentes oficiales
+
+- Dos usuarios editando a la vez en Page y Edgeless (falta para el bloque *Together*).
+- La redacción oficial del posicionamiento (open source, local-first, privacidad) en la web de AFFiNE. No se ha consultado: su dominio no está permitido en este entorno.
+- La IA queda fuera del guion hasta confirmar A2 (requiere Cloud).

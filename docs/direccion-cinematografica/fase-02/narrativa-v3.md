@@ -1,5 +1,7 @@
 # Fase 02 · Narrativa v3 · "La idea que nadie quería soltar"
 
+> **Sustituida por [narrativa-v4.md](narrativa-v4.md) (26-dic).** Se conserva como historial.
+
 > **Apertura vigente: §4.3 "La frase disputada" (aprobada el 26-dic).** Las aperturas de §4 (laptop), §4.1 (cuenta atrás) y §4.2 (línea tensa) quedan como historial.
 
 **Fecha:** 25-dic-2026. **Estado:** propuesta. Sustituye a [narrativa-v2.md](narrativa-v2.md).
