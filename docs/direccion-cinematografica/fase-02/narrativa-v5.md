@@ -1,6 +1,6 @@
 # Fase 02 · Narrativa v5 · "Ideas don't come in one shape"
 
-**Fecha:** 26-dic-2026. **Estado:** **apertura (bloques 1–6) APROBADA Y CONGELADA por el equipo el 26-dic.** No se modifica sin una nueva aprobación explícita. Los bloques 7–8 (funciones y CTA) siguen como propuesta. Sustituye la apertura de [narrativa-v4.md](narrativa-v4.md) y mantiene su bloque de valor y su CTA.
+**Fecha:** 26-dic-2026. **Estado:** **apertura (bloques 1–6) APROBADA Y CONGELADA por el equipo el 26-dic.** No se modifica sin una nueva aprobación explícita. **Bloque 7 (funciones): EN REDEFINICIÓN** (equipo, 26-dic). **Bloque 8 (CTA): EN ESPERA** de ideas del equipo. Lo que figura abajo es solo una referencia provisional. Sustituye la apertura de [narrativa-v4.md](narrativa-v4.md) y mantiene su bloque de valor y su CTA.
 
 **Referencias del equipo (vistas en grabación de pantalla, no se guardan en el repo):**
 - **Apple · "Creator Studio"** (30 s, 21 s vistos). Del vídeo de Apple tomamos tres mecanismos:
@@ -36,6 +36,20 @@
 | **8 · CTA** | 47–60 s | Las **letras vivas vuelven**: la frase del inicio se reescribe sola con un solo estilo, el de AFFiNE. Los cuatro agentes despegan y **sus estelas construyen el símbolo de AFFiNE** (sin redibujarlo). Logo, claim y CTA. Aviso de concepto no oficial | *One space for every shape of an idea.* · **Try AFFiNE free** | Golpe final, cola y silencio |
 
 **Versión portafolio:** se añade 2 s de cierre del estudio (*Concept by Morfe Maison · Want this for your product?*).
+
+## 2.1 Pendiente de redefinir (26-dic)
+
+**Funciones (bloque 7).** El equipo pide pensarlo mejor: mostrar **las funciones relevantes que aportan valor y lo que hace cada una**. Como mínimo:
+- **la IA de AFFiNE**;
+- **el mapa mental**;
+- **los widgets**;
+- y el resto que se decida.
+
+La selección se hará más adelante. Criterios: valor para el ICP, diferenciación y verdad de producto.
+- **Ojo con la IA:** no está verificada en la versión local (A2, requiere AFFiNE Cloud). Hay que capturarla antes de guionizarla.
+- **"Widgets":** falta concretar a qué elementos se refiere el equipo.
+
+**CTA (bloque 8).** El equipo buscará ideas para el final. Se mantiene en espera.
 
 ## 3. Por qué funciona
 
