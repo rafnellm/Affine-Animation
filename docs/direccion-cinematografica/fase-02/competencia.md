@@ -30,3 +30,18 @@ Mostrar interfaces reales de la competencia (logos, nombres o la apariencia exac
 - además, choca con D23 (sin marcas reales).
 
 **Propuesta:** arquetipos reconocibles por su estructura, sin logos, sin nombres y sin la paleta exacta.
+
+## 4. Decisión del equipo (26-dic): interfaces REALES de la competencia (D44)
+
+**Las cuatro pantallas del inicio muestran las interfaces reales de la competencia**, con su fidelidad real. **No** serán esqueletos grises ni maquetas simples como las del vídeo oficial de AFFiNE. Este es uno de los puntos que nos diferencian de ese vídeo.
+
+- **Sustituye** la propuesta de arquetipos sin marcas (§3) y **modifica D23** para el bloque 2–4.
+- **Cómo:** recreación fiel en código (HTML/CSS por fotograma) a partir de capturas reales hechas por el equipo, con contenido propio de la historia (la misma idea copiada en cuatro sitios, fechas desincronizadas). Así se puede animar el caos fotograma a fotograma. Las capturas de referencia **no se suben al repo**.
+- **Apps propuestas:** Doc = Notion · Draw = Miro · Task = Jira o Linear · Chat = Slack (por confirmar).
+- **Riesgo que se mantiene (Crítico, aceptado por el equipo):**
+  - es una pieza no afiliada que muestra marcas e interfaces de terceros;
+  - mitigaciones:
+    1. representarlas con exactitud, sin denigrarlas;
+    2. no usar sus logos como protagonistas;
+    3. añadir una nota legal ("Todas las marcas pertenecen a sus propietarios. Pieza independiente, no afiliada");
+    4. que el equipo lo revise antes de publicar.
