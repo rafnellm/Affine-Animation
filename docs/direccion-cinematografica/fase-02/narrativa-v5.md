@@ -1,6 +1,6 @@
 # Fase 02 · Narrativa v5 · "Ideas don't come in one shape"
 
-**Fecha:** 26-dic-2026. **Estado:** **apertura (bloques 1–6) APROBADA Y CONGELADA por el equipo el 26-dic.** No se modifica sin una nueva aprobación explícita. **Bloque 7 (funciones): EN REDEFINICIÓN** (equipo, 26-dic). **Bloque 8 (CTA): EN ESPERA** de ideas del equipo. Lo que figura abajo es solo una referencia provisional. Sustituye la apertura de [narrativa-v4.md](narrativa-v4.md) y mantiene su bloque de valor y su CTA.
+**Fecha:** 26-dic-2026. **Estado:** **apertura (bloques 1–6) APROBADA Y CONGELADA por el equipo el 26-dic.** No se modifica sin una nueva aprobación explícita. **Bloque 7 (funciones): SELECCIÓN BASE ACEPTADA** (equipo, 26-dic, "no está mal"), pendiente de capturas. Ver §2.2. **Bloque 8 (CTA): EN ESPERA** de ideas del equipo. Lo que figura abajo es solo una referencia provisional. Sustituye la apertura de [narrativa-v4.md](narrativa-v4.md) y mantiene su bloque de valor y su CTA.
 
 **Referencias del equipo (vistas en grabación de pantalla, no se guardan en el repo):**
 - **Apple · "Creator Studio"** (30 s, 21 s vistos). Del vídeo de Apple tomamos tres mecanismos:
@@ -50,6 +50,27 @@ La selección se hará más adelante. Criterios: valor para el ICP, diferenciaci
 - **"Widgets":** falta concretar a qué elementos se refiere el equipo.
 
 **CTA (bloque 8).** El equipo buscará ideas para el final. Se mantiene en espera.
+
+## 2.2 Selección base de funciones (aceptada el 26-dic, pendiente de capturas)
+
+Fuente: [inventario-funciones.md](inventario-funciones.md). Mecanismo: la palabra se convierte en interfaz real.
+
+| # | Función | Imagen | Responde a | Duración |
+|---|---|---|---|---|
+| 1 | Page ↔ Edgeless | *Write it.* → documento; *Draw it.* → el mismo documento como pizarra | Doc contra Draw | 5 s |
+| 2 | IA → mapa mental | *Ask AI.* → el mapa mental brota en la pizarra | La idea atascada en el boceto | 5 s |
+| 3 | Base de datos → Kanban | *Plan it.* → tabla que se reorganiza en tablero; la tarjeta llega a Done | Tareas copiadas a mano | 4 s |
+| 4 | Documentos sincronizados | Un cambio en la pizarra se actualiza en vivo en la página | *"Which one is the latest?"* | 4 s |
+| 5 | Juntos en tiempo real | *Together.* → los cuatro agentes en el mismo documento | El final del arco | 4 s |
+| 6 | Por qué AFFiNE | *Open source. Local-first. Yours.* (redacción por verificar) | Por qué elegirlo | 3 s |
+
+**Candidatas:**
+- *Make it real*: solo si la captura demuestra que funciona bien.
+- Modo presentación: el vídeo oficial ya lo usó como cierre.
+
+**Fuera:** la IA de escritura, los incrustados con marcas de terceros y los bloques técnicos.
+
+**Condición:** capturar la IA con Cloud (A2) y los documentos sincronizados antes del storyboard. Si alguna falla, se sustituye por una candidata.
 
 ## 3. Por qué funciona
 
