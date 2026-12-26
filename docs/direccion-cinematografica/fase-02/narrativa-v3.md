@@ -1,5 +1,7 @@
 # Fase 02 · Narrativa v3 · "La idea que nadie quería soltar"
 
+> **Apertura vigente: §4.3 "La frase disputada" (aprobada el 26-dic).** Las aperturas de §4 (laptop), §4.1 (cuenta atrás) y §4.2 (línea tensa) quedan como historial.
+
 **Fecha:** 25-dic-2026. **Estado:** propuesta. Sustituye a [narrativa-v2.md](narrativa-v2.md).
 **Base:** la idea original del equipo (Rafnell y su socio):
 
@@ -175,7 +177,7 @@ El tirón y los agentes son **metáfora editorial**: se ve claramente que no son
 
 **Pendiente:** ver el vídeo completo (subirlo a la sesión) para no repetir ninguna de sus soluciones concretas.
 
-### Nuevo gancho (0–6 s)
+### Nuevo gancho (0–6 s) · NO APROBADO (26-dic), sustituido por §4.3
 
 | Tiempo | Imagen | Sonido |
 |---|---|---|
@@ -192,3 +194,43 @@ El tirón y los agentes son **metáfora editorial**: se ve claramente que no son
 - Presenta a los personajes sin gastar tiempo extra.
 
 **Efecto en la duración:** el antiguo acto II ("los agentes abren sus apps") se integra en el gancho y en el tira y afloja. El producto entra antes, hacia los **24 s** en la pieza de 60 s. Lo que va después (el tirón, AFFiNE, el cierre a 00:00 y el remate *"We shipped."*) no cambia.
+
+---
+
+## 4.3 Apertura v3.3: "La frase disputada" (APROBADA, 26-dic)
+
+**Origen:**
+- La idea del equipo: empezar en negro, dentro de la pantalla sin que lo parezca, jugando con la cámara.
+- La referencia del equipo: el reel "Somewhere right now", con texto que es un objeto dentro del software (ver la guía de referencias).
+- El adelanto del tirón como gancho de tráiler.
+
+**Principio:** el texto de contexto no es un rótulo. **Es el objeto en disputa**, y por eso da el contexto, presenta a los personajes y plantea el conflicto a la vez.
+
+| Tiempo | Imagen | Texto | Sonido |
+|---|---|---|---|
+| 0–2 s | **Negro.** El cursor de **Doc** escribe una frase. El texto lleva cajas de selección y tiradores, como un objeto vivo dentro del software. No se ve ningún ordenador | *Every launch starts with one idea…* | Teclas secas sobre el silencio |
+| 2–4 s | Antes de que termine, **los otros tres agentes la agarran**, cada uno con su gesto: **Draw** convierte la palabra *idea* en un trazo dibujado, **Task** convierte la frase en una casilla ☐, **Chat** la mete en una burbuja. **La frase se rompe en cuatro formatos.** Cada agarre presenta a un personaje (etiqueta mínima con su nombre) | La frase rota | Un sonido por agente (rotulador, clic, aviso) y un desgarro |
+| 4–5,5 s | **Adelanto del final:** ventanas y cursores succionados hacia un punto de luz cálida. Cámara rápida, sin explicar | — | Rugido grave de succión que crece |
+| 5,5–6,5 s | **Corte seco a negro** | *72 hours earlier.* | Silencio absoluto |
+| 6,5–10 s | Los cuatro fragmentos son ahora **cuatro apps abiertas** en la oscuridad. Aparece la nota "Launch v2.0" y el reloj arranca en una esquina (72h) | — | Tic-tac. Los cuatro sonidos de los agentes, separados |
+| 10–22 s | **Tira y afloja**, sin cambios (§4). El reloj avanza | — | Cacofonía que sube |
+| 22–28 s | **El tirón**, rodado **con el mismo encuadre que el adelanto**: ahora el espectador entiende lo que vio al principio | — | Silencio y luego succión |
+| 28 s → | **AFFiNE.** Primera imagen: **los cuatro fragmentos de la frase se recomponen enteros** en un documento Page. Siguen Write, Draw, Plan y Ship, sin cambios | *Every launch starts with one idea.* (completa) | La música resuelve |
+| 52–60 s | Cierre, reloj a 00:00, símbolo y remate *"We shipped."* (§4.1) | *One space for every shape of an idea.* | — |
+
+**Por qué funciona:**
+
+| Criterio | Cómo lo cumple |
+|---|---|
+| ¿Pregunta en 1 s? | Una frase a medio escribir en negro: ¿quién escribe? ¿qué idea? |
+| ¿Se entiende sin sonido? | La frase rompiéndose en cuatro formatos se lee sin audio |
+| ¿Sale de la historia? | La frase es la idea por la que pelean los agentes |
+| ¿Promete y cumple? | Rota al principio y **entera en AFFiNE**; el adelanto del tirón se paga a los 22 s |
+| ¿Se diferencia? | Sin rótulo fijo (el vídeo oficial usa *"One app…"*). No usamos la frase, la ola de puntos ni el código del reel de referencia |
+
+**Por decidir en el storyboard:**
+- **El texto exacto de la frase.** Alternativa: *Every big launch starts with a small idea.* Debe leerse en 1,5 s.
+- **Si el adelanto (4–5,5 s) cabe también en el corte de 15–20 s**, o si allí se abre directamente con la frase.
+- **Cómo se ve cada agarre:** cuánto tarda cada agente y cómo se mueve su cursor (§3).
+
+**Efecto en la duración:** el producto sigue entrando a los 28 s. El reparto (antiguo acto II) queda dentro de 2–4 s.
