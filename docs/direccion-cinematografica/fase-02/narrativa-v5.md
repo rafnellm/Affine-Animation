@@ -1,6 +1,6 @@
 # Fase 02 · Narrativa v5 · "Ideas don't come in one shape"
 
-**Fecha:** 26-dic-2026. **Estado:** propuesta, basada en la idea principal del equipo (26-dic). Sustituye la apertura de [narrativa-v4.md](narrativa-v4.md) y mantiene su bloque de valor y su CTA.
+**Fecha:** 26-dic-2026. **Estado:** **apertura (bloques 1–6) APROBADA Y CONGELADA por el equipo el 26-dic.** No se modifica sin una nueva aprobación explícita. Los bloques 7–8 (funciones y CTA) siguen como propuesta. Sustituye la apertura de [narrativa-v4.md](narrativa-v4.md) y mantiene su bloque de valor y su CTA.
 
 **Referencias del equipo (vistas en grabación de pantalla, no se guardan en el repo):**
 - **Apple · "Creator Studio"** (30 s, 21 s vistos). Del vídeo de Apple tomamos tres mecanismos:
@@ -26,7 +26,7 @@
 | **3 · Los agentes** | 5–8 s | En cada pantalla **aparece su agente, bien personalizado** (Doc, Draw, Task, Chat), con su gesto propio y una etiqueta mínima | *Doc · Draw · Task · Chat* | Cuatro firmas sonoras |
 | **4 · El caos** | 8–16 s | **Los agentes se pelean:** abren ventanas, arrastran contenido de una pantalla a otra, las pantallas se juntan y se separan a golpes. Cada vez que intentan unirlas, chocan. Fechas que no coinciden, tareas copiadas, *"Which one is the latest?"*: los problemas de la v4 a ritmo rápido | Solo lo que está en la UI | Cacofonía que acelera |
 | **5 · Hacia atrás** | 16–19 s | Clímax: **todo se va hacia atrás en profundidad mientras la cámara avanza** (efecto vértigo). Las pantallas y los agentes se alejan y se encogen, y el centro queda vacío. Silencio | — | Succión inversa y silencio absoluto |
-| **6 · La onda** | 19–22 s | **Desde el centro nace una onda de cubos 3D** que barre la pantalla. El negro se convierte en **la retícula viva de la pizarra de AFFiNE** (los puntos del lienzo se levantan en relieve y se asientan). **Ocurre una sola vez.** Los agentes caen sobre el lienzo, tranquilos | — | Un golpe grave con cola larga, como una ola que rompe |
+| **6 · La onda** | 19–22 s | **La onda se aplica al fondo real de la pizarra de AFFiNE** (su retícula de puntos), no a cubos añadidos. Desde el centro, el fondo se levanta en relieve como una onda expansiva, se ilumina por la pendiente y se asienta plano. El negro se convierte en el lienzo claro. **Ocurre una sola vez.** Los agentes caen sobre el lienzo, tranquilos | — | Un golpe grave con cola larga, como una ola que rompe |
 | **7 · Funciones** | 22–47 s | **Fondo vivo** (la retícula respira, sutil). Funciones rápidas con el mecanismo de Apple: **una frase corta cuya palabra clave se convierte en la UI real**. Mismo orden que los problemas: | | Música con pulso, rápida pero atmosférica |
 | ↳ | 22–28 s | *Write it.* → la palabra se vuelve un documento **Page**. *Draw it.* → **el mismo documento** se abre en **Edgeless** | *Write it. Draw it. Same doc.* | |
 | ↳ | 28–33 s | *Map it.* → la palabra se ramifica en un **mapa mental** | *Map it.* | |
@@ -55,19 +55,21 @@
 | Letras vivas | SVG o DOM en Remotion: una fuente y un tratamiento por palabra (Kalam para la mano alzada, Inter para lo tecleado, etc.), entradas escalonadas por fotograma | Bajo |
 | Cuatro pantallas y caos | Composición 2.5D en Remotion con muelles deterministas | Bajo |
 | Vértigo hacia atrás | Cámara en Three.js: avance más FOV que se abre; capas en Z | Medio |
-| **Onda de cubos** | Three.js `InstancedMesh` (miles de cubos), desplazamiento por una función de onda radial amortiguada, sombreado simple. **Sin GPU el render es lento**: hay que hacer una prueba de 3 s para medir el tiempo antes de comprometerlo | **Alto** (tiempo de render) |
+| **Onda sobre el fondo real** | La imagen del lienzo real de AFFiNE (capturada del editor, D3) como textura sobre un plano subdividido en Three.js. Los vértices se desplazan con una onda radial amortiguada y se iluminan por la normal, con lo que la retícula de puntos se levanta en relieve. Después se hace un corte invisible al editor real, que tiene el mismo fondo. Es mucho más ligero que miles de cubos. Hay que medir el render con una prueba de 3 s | Medio |
 | Retícula viva | Shader o instancias del mismo sistema, con una amplitud mínima | Medio |
 | Palabra → UI real | La palabra se transforma (escala y posición) en el bloque real del editor capturado (D3) | Medio |
 
-**Alternativa a la onda 3D** si el render no es viable: una onda 2.5D (puntos de la retícula que escalan y se sombrean por distancia al centro). Se ve parecida y es mucho más barata.
+**Aclaración del equipo (26-dic):** la referencia de los cubos se usa por su **movimiento** (onda que levanta y asienta), no por la forma. No se añaden cubos: se deforma **el fondo real de la pizarra**.
+
+**Alternativa** si el render no es viable: una onda 2.5D en la que los puntos de la retícula escalan y se sombrean según su distancia al frente de onda.
 
 ## 5. Decisiones para aprobar
 
 | ID | Decisión | Tipo |
 |---|---|---|
-| D33 | Apertura de letras vivas con *"Ideas don't come in one shape."* (o una alternativa) | Crítica |
-| D34 | Cuatro pantallas a golpe y agentes personalizados, en lugar de un muro de pantallas | Importante |
-| D35 | Hacia atrás con vértigo y la onda de cubos que revela la pizarra viva, una sola vez | Crítica |
+| D33 | **APROBADA (26-dic)** · Apertura de letras vivas con *"Ideas don't come in one shape."* (o una alternativa) | Crítica |
+| D34 | **APROBADA (26-dic)** · Cuatro pantallas a golpe y agentes personalizados, en lugar de un muro de pantallas | Importante |
+| D35 | **APROBADA (26-dic)** · Hacia atrás con vértigo y la onda sobre el fondo real de la pizarra, una sola vez | Crítica |
 | D36 | Funciones con "palabra → UI real" | Importante |
 | D37 | Prueba técnica de la onda (3 s) antes del storyboard final | Importante |
 | D28–D31 | Se mantienen de la v4: espina problema → valor, "Por qué AFFiNE", CTA y logo | — |
