@@ -116,3 +116,26 @@ Idea del equipo: abrir en negro con un elemento de la interfaz tan cerca que no 
 4. **Transición digital → real:** píxeles que se resuelven en la interfaz.
 
 **Qué no copiar:** la frase "Somewhere right now", la ola de puntos azules y las anotaciones de código en rojo.
+
+---
+
+## Referencias del equipo: Apple "Creator Studio" y la onda de cubos (26-dic)
+
+Grabaciones de pantalla. **No se guardan en el repo.**
+
+**Apple · "Creator Studio"** (30 s; vistos 21 s)
+
+| Tiempo | Qué pasa |
+|---|---|
+| 0–3 s | **Letras vivas:** el título se construye letra a letra, cada una con un diseño distinto (colores, trazos, iconos), y se asienta en el logotipo |
+| 3,5–5 s | **Muro de pantallas** a ritmo, con trabajos reales |
+| 5,5–8 s | Tipografía cinética sobre negro, palabra a palabra |
+| 8–9 s | Un dock de iconos de apps |
+| 9–12 s | *"Make a beat."*: las letras se convierten en pistas de audio que se apilan |
+| 12–13 s | *"Edit a [vídeo] video."*: el producto se **inserta dentro de la frase** |
+| 14–18 s | *"Take your design anywhere."*: el texto se convierte en un póster dentro de un dispositivo |
+| 18–21 s | *"Prompt it."* en partículas, *"Perform it."* con teclas |
+
+**Mecanismo clave:** la frase anuncia la función y la palabra **se convierte** en el producto.
+
+**Reel de cubos en onda** (Instagram; 2,3 s; "modificado por IA"): una retícula blanca se levanta en cubos 3D formando una onda radial que se expande y se aplana. Es el efecto de *cloners* y *effectors* (Cinema 4D / Unreal). Lo usamos como la aparición de la pizarra (v5, bloque 6).

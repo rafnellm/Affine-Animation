@@ -1,5 +1,7 @@
 # Fase 02 · Narrativa v4 · Tráiler: "Your idea, in one place"
 
+> **La apertura de esta versión queda sustituida por [narrativa-v5.md](narrativa-v5.md) (26-dic).** Se mantienen como base la espina problema → valor, el bloque de funciones y el CTA.
+
 **Fecha:** 26-dic-2026. **Estado:** propuesta para aprobar. Sustituye a [narrativa-v3.md](narrativa-v3.md), que queda como historial.
 
 **Boceto de la apertura:** [boceto-apertura-v4/apertura-v4.png](boceto-apertura-v4/apertura-v4.png) (SVG generado por código, sin IA).
