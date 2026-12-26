@@ -1,4 +1,4 @@
-# Fase 02 · Narrativa v4 · Tráiler: "Launch v2.0"
+# Fase 02 · Narrativa v4 · Tráiler: "Your idea, in one place"
 
 **Fecha:** 26-dic-2026. **Estado:** propuesta para aprobar. Sustituye a [narrativa-v3.md](narrativa-v3.md), que queda como historial.
 
@@ -15,7 +15,7 @@
 
 Se mantiene todo lo aprobado:
 - la idea del equipo (agentes, apps, pelea y tirón hacia AFFiNE);
-- la apertura en negro, dentro del software, con *Launch v2.0* como objeto en disputa;
+- la apertura en negro, dentro del software, con un texto vivo como objeto en disputa (ahora, la frase disputada);
 - apps arquetipo sin marcas reales (D23);
 - escenario oscuro con AFFiNE como luz;
 - el editor real controlado por código (D3).
@@ -32,7 +32,7 @@ Se mantiene todo lo aprobado:
 |---|---|---|---|
 | **Doc + Draw** | El documento dice *Dec 12* y la pizarra sigue en *Dec 5*: **el texto y lo visual viven separados y se desincronizan** | **Un mismo documento, dos vistas:** Page ↔ Edgeless. Es el diferenciador central | Verificado (v0.27.4) |
 | **Draw** | El boceto se queda en la pizarra y **no se convierte en plan** | **Mapa mental en el lienzo:** la idea se ordena donde nació | Verificado (manual). La vía con IA no (A2) |
-| **Task** | Las tareas **se copian a mano** del documento al tablero | **Base de datos dentro del documento:** Table → Kanban, y "Launch v2.0" llega a Done | Verificado (A4) |
+| **Task** | Las tareas **se copian a mano** del documento al tablero | **Base de datos dentro del documento:** Table → Kanban, y la tarjeta "Ship" llega a Done | Verificado (A4) |
 | **Chat** | *"Which file is the latest?"*: **nadie sabe dónde está la verdad** | **Todos en el mismo documento, en tiempo real** (cursores remotos) | Verificado (A3). Falta comprobar Page y Edgeless a la vez |
 | **El tirón** | Todo depende de apps y nubes ajenas | **Por qué elegirlo:** código abierto y local-first, tus datos son tuyos | Licencia MIT verificada. **La redacción comercial ("local-first", "your data") falta contrastarla con la web oficial** |
 
@@ -64,7 +64,7 @@ Los cuatro agentes son los que, al unirse, **forman la marca**. La animación de
 
 | Tiempo | Contenido |
 |---|---|
-| 0–3 s | Gancho (*Launch v2.0* se rompe) |
+| 0–3 s | Gancho (la frase disputada, versión corta) |
 | 3–6 s | El giro (succión hacia la luz) |
 | 6–15 s | Page ↔ Edgeless y Kanban a Done |
 | 15–20 s | Logo y CTA |
