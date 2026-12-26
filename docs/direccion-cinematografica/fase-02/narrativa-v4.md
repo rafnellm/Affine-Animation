@@ -4,7 +4,7 @@
 
 **Boceto de la apertura:** [boceto-apertura-v4/apertura-v4.png](boceto-apertura-v4/apertura-v4.png) (SVG generado por código, sin IA).
 
-**Ajuste del 26-dic:** el inicio deja de ser "el título se rompe en cuatro formatos", que no se entendía, y pasa a ser **"el plan se copia en cuatro apps y las copias se desincronizan"**: el problema real, visible sin explicación.
+**Ajuste 2 del 26-dic (vigente):** fuera *Launch v2.0*. El inicio se ancla al reel de referencia con **una frase cuya última palabra se disputan los cuatro agentes** y que en AFFiNE se completa entera. Sí se mantiene el problema de las copias desincronizadas (6–18 s), que ahora llevan el título genérico *The plan*. **Ajuste 1 del 26-dic (historial):** el inicio deja de ser "el título se rompe en cuatro formatos", que no se entendía, y pasa a ser **"el plan se copia en cuatro apps y las copias se desincronizan"**: el problema real, visible sin explicación.
 
 **Qué cambia respecto a la v3** (según la revisión del equipo del 26-dic):
 
@@ -40,13 +40,13 @@ Se mantiene todo lo aprobado:
 
 | Bloque | Tiempo | Imagen | Texto | Sonido |
 |---|---|---|---|---|
-| **1 · Gancho** | 0–6 s | **Una idea, copiada en cuatro apps.** Negro: un cursor parpadea y **Doc** escribe ***Launch v2.0*** (el plan del lanzamiento; no se ve ningún ordenador). Llega **Draw**, agarra el título y **arrastra una copia** a su pizarra. **Task** y **Chat** hacen lo mismo (una tarjeta ☐ y una burbuja). La cámara se aleja: **cuatro ventanas con cuatro copias del mismo plan** | *Launch v2.0* | Teclas, y un sonido por agente en cada copia |
+| **1 · Gancho** | 0–6 s | **La frase disputada** (mecanismo del reel de referencia: texto vivo que se reescribe en su sitio). Negro: **Doc** escribe ***Your idea is being written***, con caja de selección y tiradores. **Draw** selecciona *written* y lo cambia por *drawn*. **Task** por *planned*. **Chat** por *discussed*. Los cuatro cursores tiran de la misma caja, que se estira y parpadea. La frase termina sola: ***…in four places at once.*** Las cuatro palabras salen disparadas y **cada una forma su app** | *Your idea is being written / drawn / planned / discussed… in four places at once.* | Teclas y un sonido por agente en cada reescritura |
 | **2 · El problema** | 6–18 s | **Las copias se separan.** Doc cambia la fecha a *Dec 12* y las otras tres siguen en *Dec 5*, marcadas en rojo (problema 1). Task copia tareas a mano, una por una, en acelerado (problema 3). El boceto de Draw se queda aislado (problema 2). Chat pregunta *"Which one is the latest?"* (problema 4). **Cada agente intenta llevarlo todo a su app:** arrastran ventanas, chocan, se tapan | Solo el texto de la UI | Cacofonía creciente |
 | **3 · El giro** | 18–24 s | La nota, estirada al límite, se suelta y sale disparada hacia la luz: AFFiNE. **Silencio.** AFFiNE atrae las apps y después a los agentes | — | Silencio, succión y golpe |
-| **4 · El valor** | 24–47 s | En AFFiNE, los cuatro pedazos **se recomponen en el título** *Launch v2.0*. Siguen las respuestas, **en el mismo orden que los problemas**: | | La música resuelve |
+| **4 · El valor** | 24–47 s | Primera imagen en AFFiNE: **la frase del inicio se completa** con las cuatro palabras juntas: *Your idea is written, drawn, planned and discussed — in one place.* Siguen las respuestas, **en el mismo orden que los problemas**: | | La música resuelve |
 | ↳ | 24–30 s | **Page ↔ Edgeless:** Doc escribe y Draw dibuja **el mismo contenido**. La fecha cambia una vez y cambia en las dos vistas | *Write it. Draw it. One doc.* | |
 | ↳ | 30–35 s | **Mapa mental:** el boceto se ordena en ramas (Product, Marketing, Demo, Launch day) | *Think it through.* | |
-| ↳ | 35–41 s | **Table → Kanban:** Task arrastra *Launch v2.0* a Done | *Plan it. Ship it.* | |
+| ↳ | 35–41 s | **Table → Kanban:** Task arrastra la tarjeta *Ship* a Done | *Plan it. Ship it.* | |
 | ↳ | 41–47 s | **Juntos:** los cuatro cursores en el mismo documento, en calma. Chat comenta en su sitio | *Together, in real time.* | Los sonidos de los agentes, a tempo |
 | **5 · Por qué AFFiNE** | 47–51 s | La cámara se aleja: todo el trabajo en un solo espacio | *Open source. Local-first. Yours.* (redacción por verificar) | Un acorde que se abre |
 | **6 · CTA y logo** | 51–60 s | **Animación de logo:** los cuatro agentes despegan y sus estelas **dibujan el símbolo de AFFiNE** (el triángulo de líneas). Aparece el logotipo, el claim y el CTA. Al final, el aviso de concepto no oficial | *One space for every shape of an idea.* · **Try AFFiNE free** | Golpe final y silencio |
