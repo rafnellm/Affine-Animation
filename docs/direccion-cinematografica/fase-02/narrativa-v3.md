@@ -149,3 +149,46 @@ El tirón y los agentes son **metáfora editorial**: se ve claramente que no son
 | D25 | La pelea es un tira y afloja por una nota, y el tirón lo provoca la nota al escapar hacia AFFiNE | Sí |
 | D26 | Icono de AFFiNE plantado desde el principio | Sí |
 | D27 | Pieza de 60 s + corte de 30 s + corte de 15–20 s (16:9 y 9:16) | Sí |
+
+---
+
+## 4.2 Apertura v3.2: sin laptop, gancho de startup (26-dic)
+
+**Decisión del equipo:** se quita la laptop del comienzo. Hace falta un gancho más de startup, y que se diferencie del vídeo que AFFiNE ya tiene.
+
+### El vídeo oficial de AFFiNE
+
+- **Ficha:** *AFFiNE Product Hunt Video*, 48 s, julio de 2024. Motion: JS.Lyu. Sonido: ALL I AM. Datos del oEmbed público de Vimeo: https://vimeo.com/987913704
+- **Lo que he visto:** solo la miniatura (1280 × 720). No se puede descargar: Vimeo pide iniciar sesión.
+  - Lienzo claro con retícula de puntos.
+  - Apps genéricas en gris, tipo esqueleto, en los bordes.
+  - El texto centrado *"One app"*.
+- **Implicación [I]:** **su premisa es la misma que la nuestra:** muchas apps → una. Eso la valida (es el posicionamiento de AFFiNE), pero **nuestra diferencia tiene que estar en la ejecución, no en la idea.**
+
+| | Vídeo oficial (según la miniatura) | Nosotros |
+|---|---|---|
+| Las apps | Esqueletos grises, planos | Apps arquetipo **habitadas por agentes con personalidad** |
+| Conflicto | No se aprecia | **Tira y afloja** por una idea, con algo en juego (72 h) |
+| Estética | Claro, plano, centrado | **Escenario oscuro, AFFiNE como luz** (Linear × Notion) |
+| Producto | Por confirmar | **El editor real**, controlado por código |
+| Sonido | Diseño sonoro de ALL I AM (no escuchado) | Sonido narrativo: cacofonía → silencio → calma |
+
+**Pendiente:** ver el vídeo completo (subirlo a la sesión) para no repetir ninguna de sus soluciones concretas.
+
+### Nuevo gancho (0–6 s)
+
+| Tiempo | Imagen | Sonido |
+|---|---|---|
+| 0–1,5 s | **Negro. Una única línea de luz, fina, tensa, que vibra** en diagonal. No se sabe qué es | Una cuerda tensa que zumba y sube de tono |
+| 1,5–3,5 s | **La cámara se aleja de golpe:** la línea es la nota "Launch v2.0" estirada entre cuatro ventanas. En cada extremo, un cursor-agente tirando con todas sus fuerzas. **Estamos en plena pelea** | Los cuatro sonidos de los agentes entran a la vez |
+| 3,5–6 s | **Congelado.** Sobre la imagen quieta, en tipografía cinética, golpe a golpe: ***1 idea.*** · ***4 apps.*** · ***72 hours.*** Cada agente recibe su etiqueta (Doc · Draw · Task · Chat) en el mismo congelado | Un golpe seco por palabra. Silencio entre golpes |
+| 6 s → | Se descongela y el tira y afloja sigue (acto III). El reloj avanza en una esquina | Cacofonía |
+
+**Por qué es mejor gancho:**
+
+- Cumple las 5 reglas del misterio: oculta, oscuridad con una luz, sonido primero, una pregunta y una revelación de escala.
+- **Empieza en la acción**, no en un plano de situación.
+- **Las tres cifras son un dolor de startup** que se lee en 2 s.
+- Presenta a los personajes sin gastar tiempo extra.
+
+**Efecto en la duración:** el antiguo acto II ("los agentes abren sus apps") se integra en el gancho y en el tira y afloja. El producto entra antes, hacia los **24 s** en la pieza de 60 s. Lo que va después (el tirón, AFFiNE, el cierre a 00:00 y el remate *"We shipped."*) no cambia.
