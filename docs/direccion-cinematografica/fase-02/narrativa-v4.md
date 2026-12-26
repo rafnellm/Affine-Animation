@@ -2,6 +2,10 @@
 
 **Fecha:** 26-dic-2026. **Estado:** propuesta para aprobar. Sustituye a [narrativa-v3.md](narrativa-v3.md), que queda como historial.
 
+**Boceto de la apertura:** [boceto-apertura-v4/apertura-v4.png](boceto-apertura-v4/apertura-v4.png) (SVG generado por código, sin IA).
+
+**Ajuste del 26-dic:** el inicio deja de ser "el título se rompe en cuatro formatos", que no se entendía, y pasa a ser **"el plan se copia en cuatro apps y las copias se desincronizan"**: el problema real, visible sin explicación.
+
 **Qué cambia respecto a la v3** (según la revisión del equipo del 26-dic):
 
 1. **Coherencia problema → valor.** Cada problema que aparece al inicio tiene su respuesta, en el mismo orden, en una función diferenciadora de AFFiNE. El inicio deja de ser solo atmósfera y prepara el argumento de venta.
@@ -36,8 +40,8 @@ Se mantiene todo lo aprobado:
 
 | Bloque | Tiempo | Imagen | Texto | Sonido |
 |---|---|---|---|---|
-| **1 · Gancho** | 0–4 s | Negro. El cursor de **Doc** escribe ***Launch v2.0*** como objeto vivo (cajas de selección). Los otros tres lo agarran: **Draw** lo convierte en un boceto de cohete, **Task** en ☐ *Launch v2.0*, **Chat** en una burbuja *"Launch v2.0?"*. **Se rompe en cuatro apps** | *Launch v2.0* | Teclas, un sonido por agente y un desgarro |
-| **2 · El problema** | 4–18 s | Cuatro golpes de unos 3 s, **uno por problema** (§2): fechas que no coinciden, el boceto atascado, tareas copiadas a mano y *"Which file is the latest?"*. Los agentes tiran de los pedazos y la tensión sube | Mínimo, solo lo que está en la UI | Cacofonía creciente |
+| **1 · Gancho** | 0–6 s | **Una idea, copiada en cuatro apps.** Negro: un cursor parpadea y **Doc** escribe ***Launch v2.0*** (el plan del lanzamiento; no se ve ningún ordenador). Llega **Draw**, agarra el título y **arrastra una copia** a su pizarra. **Task** y **Chat** hacen lo mismo (una tarjeta ☐ y una burbuja). La cámara se aleja: **cuatro ventanas con cuatro copias del mismo plan** | *Launch v2.0* | Teclas, y un sonido por agente en cada copia |
+| **2 · El problema** | 6–18 s | **Las copias se separan.** Doc cambia la fecha a *Dec 12* y las otras tres siguen en *Dec 5*, marcadas en rojo (problema 1). Task copia tareas a mano, una por una, en acelerado (problema 3). El boceto de Draw se queda aislado (problema 2). Chat pregunta *"Which one is the latest?"* (problema 4). **Cada agente intenta llevarlo todo a su app:** arrastran ventanas, chocan, se tapan | Solo el texto de la UI | Cacofonía creciente |
 | **3 · El giro** | 18–24 s | La nota, estirada al límite, se suelta y sale disparada hacia la luz: AFFiNE. **Silencio.** AFFiNE atrae las apps y después a los agentes | — | Silencio, succión y golpe |
 | **4 · El valor** | 24–47 s | En AFFiNE, los cuatro pedazos **se recomponen en el título** *Launch v2.0*. Siguen las respuestas, **en el mismo orden que los problemas**: | | La música resuelve |
 | ↳ | 24–30 s | **Page ↔ Edgeless:** Doc escribe y Draw dibuja **el mismo contenido**. La fecha cambia una vez y cambia en las dos vistas | *Write it. Draw it. One doc.* | |
