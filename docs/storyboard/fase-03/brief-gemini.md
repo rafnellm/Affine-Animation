@@ -1,3 +1,5 @@
+> **DESCARTADO / SOLO REFERENCIA (26-dic):** el equipo decidió hacer el storyboard en bocetos, centrado en cámaras y efectos. Ver [README de fase 03](README.md).
+
 # Brief para Gemini · mejorar visualmente el storyboard de AFFiNE
 
 > **Cómo usarlo:** pega este documento en Gemini y adjunta estas imágenes:

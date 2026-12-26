@@ -1,3 +1,5 @@
+> **DESCARTADO / SOLO REFERENCIA (26-dic):** el equipo decidió hacer el storyboard en bocetos, centrado en cámaras y efectos. Ver [README de fase 03](../README.md).
+
 # Storyboard v2 · alta fidelidad (planos clave del inicio)
 
 **Fecha:** 26-dic-2026. **Estado:** para revisar.

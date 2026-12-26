@@ -1,6 +1,13 @@
-# Fase 03 · Storyboard (v1)
+# Fase 03 · Storyboard (v3: bocetos con cámara y efectos)
 
-**Fecha:** 26-dic-2026. **Estado:** primera versión para revisar.
+**Fecha:** 26-dic-2026. **Estado:** v3 para revisar.
+
+> **Decisión del equipo (26-dic):** el storyboard se hace **en bocetos**. Las imágenes generadas cuestan tiempo y a veces salen mal, y el objetivo del storyboard es ver **cómo funciona todo: efectos y cámaras**. Por eso:
+> - el v2 de alta fidelidad ([v2-alta-fidelidad/](v2-alta-fidelidad/)) queda solo como referencia de atmósfera;
+> - el [brief para Gemini](brief-gemini.md) queda descartado;
+> - el acabado visual llega en los styleframes (fase 04).
+>
+> **v3:** cada boceto lleva una capa de cámara (marco inicial discontinuo, marco final amarillo, flechas de movimiento) y etiquetas con los efectos de cada plano.
 **Se basa en:**
 - [narrativa-v5.md](../../direccion-cinematografica/fase-02/narrativa-v5.md): apertura congelada, funciones base, CTA y frase aprobados.
 - [ritmo-y-estructura.md](../../direccion-cinematografica/fase-02/ritmo-y-estructura.md) (aprobado).

@@ -40,9 +40,39 @@ const S=[
 ['19','57,0–60,0','8 Cierre',light(`<circle cx="160" cy="70" r="16" fill="none" stroke="${C.brand}" stroke-width="2"/>`+T(160,120,'One space for every shape of an idea.',12,C.ink,'Inter',650,'middle')),'Frontal, fijo','Aparece la frase de cierre (APROBADA)','Silencio','Fundido a la tarjeta final (nota legal y firma del portafolio)'],
 ];
 const fontCss=`@font-face{font-family:Inter;src:url(file://${FONTS}/inter/Inter-VariableFont_slnt,wght.ttf);font-weight:1 999}@font-face{font-family:Kalam;src:url(file://${FONTS}/kalam/Kalam-Bold.ttf)}@font-face{font-family:Serif4;src:url(file://${FONTS}/source-serif-4/SourceSerif4-SemiBold.ttf)}@font-face{font-family:Plex;src:url(file://${FONTS}/ibm-plex-mono/IBMPlexMono-Bold.ttf)}`;
-const defs=`<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#aaa"/></marker></defs>`;
+const defs=`<defs><marker id="am" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#FFD43B"/></marker><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6" fill="#aaa"/></marker></defs>`;
 const blockCol={'1':C.doc,'2':C.draw,'3':C.task,'4':C.chat,'5':'#666','6':C.brand,'7':'#7fc0ee','8':'#cfd8e3'};
-const card=s=>`<div class="c"><div class="h"><b>P${s[0]}</b><span class="tag" style="background:${blockCol[s[2][0]]}">${s[2]}</span><span>${s[1]} s</span></div><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">${defs}${s[3]}</svg><dl><dt>Cámara</dt><dd>${s[4]}</dd><dt>Acción</dt><dd>${s[5]}</dd><dt>Sonido</dt><dd>${s[6]}</dd><dt>Transición</dt><dd>${s[7]}</dd></dl></div>`;
-const page=(list,n,tot)=>`<!doctype html><meta charset="utf-8"><style>${fontCss}body{font-family:Inter;background:#0d0e12;color:#e8eaf0;margin:24px;width:1720px}h1{font-size:20px;margin:0}.k{color:#8a90a0;font-size:12px;margin:4px 0 16px}.g{display:grid;grid-template-columns:repeat(5,${W}px);gap:14px}.c{background:#15171d;border-radius:10px;padding:8px}.h{display:flex;gap:8px;align-items:center;font-size:12px;margin-bottom:6px}.h span:last-child{margin-left:auto;color:#8a90a0}.tag{color:#000;font-size:10px;font-weight:700;padding:1px 6px;border-radius:4px}svg{border-radius:5px;display:block}dl{font-size:10.5px;margin:6px 2px 0;display:grid;grid-template-columns:62px 1fr;gap:2px 6px}dt{color:#8a90a0}dd{margin:0;color:#d6d9e0}</style><h1>AFFiNE · Storyboard fase 03 · hoja ${n}/${tot}</h1><div class="k">Bocetos hechos con código: composición, cámara y tiempos, no el estilo final. Las interfaces marcadas "UI real" se recrearán fielmente a partir de capturas (D44).</div><div class="g">${list.map(card).join('')}</div>`;
+
+// ---- Capa de cámara y efectos (v3): marco inicial (discontinuo), marco final (amarillo), flechas de movimiento, etiquetas de efecto
+const Y='#FFD43B';
+const fr=(x,y,w,h,c,d)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="none" stroke="${c}" stroke-width="1.6" ${d?'stroke-dasharray="5 4"':''}/>`;
+const mv=(x1,y1,x2,y2,c=Y)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${c}" stroke-width="2" marker-end="url(#am)"/>`;
+const curve=(d,c=Y)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="2" marker-end="url(#am)"/>`;
+const lab=(x,y,t,c=Y)=>`<text x="${x}" y="${y}" font-size="8" font-weight="700" fill="${c}" font-family="Inter" paint-order="stroke" stroke="#000" stroke-width="2.5">${t}</text>`;
+const OV={
+'01':'',
+'02':fr(4,4,312,172,'#fff',1)+fr(10,8,300,164,Y)+lab(14,20,'EMPUJE 2 %')+[22,84,148,210,232].map((x,i)=>lab(x,64,'♪'+(i+1),'#fff')).join(''),
+'03':mv(60,40,30,25)+mv(260,40,290,25)+mv(60,140,30,160)+mv(260,140,290,160)+lab(120,186-8,'CAEN AL GOLPE ①②③④'),
+'04':fr(8,8,146,76,Y)+mv(160,50,175,50)+lab(12,20,'MICROZOOM 5 % → siguiente'),
+'05':mv(80,160,240,160)+lab(120,154,'PANEO RÁPIDO')+`<circle cx="160" cy="77" r="16" fill="none" stroke="${Y}" stroke-dasharray="2 2"/>`,
+'06':fr(10,25,140,120,'#fff',1)+fr(170,25,140,120,Y)+mv(150,15,170,15)+lab(120,12,'SALTO AL GOLPE'),
+'07':fr(4,4,312,172,'#fff',1)+fr(60,20,200,140,Y)+mv(30,30,60,22)+lab(14,18,'EMPUJE RÁPIDO'),
+'08':curve('M40 30 l6 6 l-6 6 l6 6')+curve('M280 30 l-6 6 l6 6 l-6 6')+lab(14,20,'TEMBLOR EN CADA CHOQUE'),
+'09':fr(100,60,120,60,Y)+fr(4,4,312,172,'#fff',1)+mv(70,90,100,90)+mv(250,90,220,90)+lab(110,55,'DOLLY-IN + FOV 35°→75°'),
+'10':curve('M160 90 m-30 0 a30 22 0 1 0 60 0')+mv(215,90,260,90)+mv(105,90,60,90)+lab(110,170,'ONDA RADIAL 3D · CENITAL 15°'),
+'11':lab(14,20,'CÁMARA VUELVE A FRONTAL','#c79400')+mv(80,30,80,55,'#c79400')+mv(230,20,230,45,'#c79400')+lab(60,28,'aterrizan','#c79400'),
+'12':mv(140,30,175,30,'#c79400')+lab(140,24,'PANEO SIGUE LA PALABRA','#c79400'),
+'13':fr(4,4,312,172,'#999',1)+fr(70,25,240,145,'#c79400')+lab(14,170,'EMPUJE LENTO','#c79400'),
+'14':mv(100,170,280,170,'#c79400')+lab(150,165,'PANEO LATERAL','#c79400'),
+'15':`<line x1="160" y1="45" x2="160" y2="165" stroke="#c79400" stroke-dasharray="3 3"/>`+lab(165,170,'PLANO PARTIDO','#c79400'),
+'16':lab(14,170,'PLANO MEDIO FIJO · 4 agentes a compás','#c79400'),
+'17':fr(4,4,312,172,'#999',1)+fr(14,10,292,160,'#c79400')+lab(14,170,'EMPUJE MÍNIMO · 3 golpes','#c79400'),
+'18':fr(60,40,200,104,'#999',1)+fr(4,4,312,172,'#c79400')+lab(14,170,'ALEJAMIENTO LENTO','#c79400'),
+'19':lab(14,170,'FIJO → FUNDIDO','#c79400'),
+};
+const FX={'01':['parpadeo'],'02':['brillo de letras','desenfoque de movimiento','grano'],'03':['luz de color por app','perspectiva 3D'],'04':['halo del agente','estela'],'05':['destello rojo'],'06':['duplicados en pila'],'07':['cascada de avisos'],'08':['temblor','desenfoque de movimiento','aberración cromática'],'09':['vértigo (dolly + FOV)','profundidad de campo','estelas de luz'],'10':['onda 3D (Three.js)','luz rasante','negro → claro'],'11':['ondas de aterrizaje','respiración del fondo'],'12':['palabra → UI','Page ↔ Edgeless'],'13':['palabra → UI','mapa mental que crece'],'14':['tabla → Kanban'],'15':['sincronía en vivo'],'16':['cursores sincronizados'],'17':['golpes de texto'],'18':['estelas → símbolo'],'19':['fundido']};
+
+const card=s=>`<div class="c"><div class="h"><b>P${s[0]}</b><span class="tag" style="background:${blockCol[s[2][0]]}">${s[2]}</span><span>${s[1]} s</span></div><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">${defs}${s[3]}${OV[s[0]]||""}</svg><div class="fx">${(FX[s[0]]||[]).map(f=>`<span>${f}</span>`).join("")}</div><dl><dt>Cámara</dt><dd>${s[4]}</dd><dt>Acción</dt><dd>${s[5]}</dd><dt>Sonido</dt><dd>${s[6]}</dd><dt>Transición</dt><dd>${s[7]}</dd></dl></div>`;
+const page=(list,n,tot)=>`<!doctype html><meta charset="utf-8"><style>${fontCss}body{font-family:Inter;background:#0d0e12;color:#e8eaf0;margin:24px;width:1720px}h1{font-size:20px;margin:0}.k{color:#8a90a0;font-size:12px;margin:4px 0 16px}.g{display:grid;grid-template-columns:repeat(5,${W}px);gap:14px}.c{background:#15171d;border-radius:10px;padding:8px}.h{display:flex;gap:8px;align-items:center;font-size:12px;margin-bottom:6px}.h span:last-child{margin-left:auto;color:#8a90a0}.tag{color:#000;font-size:10px;font-weight:700;padding:1px 6px;border-radius:4px}svg{border-radius:5px;display:block}dl{font-size:10.5px;margin:6px 2px 0;display:grid;grid-template-columns:62px 1fr;gap:2px 6px}dt{color:#8a90a0}dd{margin:0;color:#d6d9e0}.fx{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px}.fx span{font-size:9.5px;background:#2a2410;color:#FFD43B;border:1px solid #5a4a10;padding:1px 6px;border-radius:4px}.leg{font-size:12px;color:#cfd3dc;margin:-6px 0 14px}.leg b{color:#FFD43B}</style><h1>AFFiNE · Storyboard fase 03 · v3 bocetos con cámara y efectos · hoja ${n}/${tot}</h1><div class="k">Bocetos hechos con código: composición, cámara y tiempos, no el estilo final. Las interfaces marcadas "UI real" se recrearán fielmente a partir de capturas (D44).</div><div class="leg"><b>Leyenda:</b> marco discontinuo = encuadre inicial · marco amarillo = encuadre final · flecha amarilla = movimiento de cámara o de elementos · etiquetas amarillas = efectos del plano</div><div class="g">${list.map(card).join('')}</div>`;
 fs.writeFileSync('hoja-1.html',page(S.slice(0,10),1,2));fs.writeFileSync('hoja-2.html',page(S.slice(10),2,2));
 fs.writeFileSync('planos.json',JSON.stringify(S.map(s=>({plano:s[0],tiempo:s[1],bloque:s[2],camara:s[4],accion:s[5],sonido:s[6],transicion:s[7]})),null,1));
