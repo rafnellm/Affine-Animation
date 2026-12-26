@@ -60,7 +60,7 @@ El riesgo de la C era que el cambio de fondo rompiera la inmersión a mitad. **C
 
 ## 4. Tipografía
 
-**Todas las fuentes vienen con AFFiNE** (`@toeverything/theme/fonts`): Inter, Kalam, IBM Plex Mono, Source Serif 4, Space Mono y Source Code Pro. **Hay que confirmar la licencia de cada una** (en principio SIL OFL) antes de producir.
+**Todas las fuentes vienen con AFFiNE** (`@toeverything/theme/fonts`): Inter, Kalam, IBM Plex Mono, Source Serif 4, Space Mono y Source Code Pro. **Licencia confirmada: SIL OFL** (cada carpeta de fuente incluye su OFL.txt).
 
 ### 4.1 Letras vivas (bloque 1, aprobado)
 
@@ -164,4 +164,4 @@ En el caos, cada uno exagera su gesto. Tras la onda, los cuatro **sincronizan su
 | D42 | Tempo base de unos 120 BPM y mapa de golpes | Exploratoria |
 | D43 | Accesibilidad: sin destellos de más de 3 por segundo; agentes distinguibles por forma y movimiento | Crítica |
 
-**Pendiente:** confirmar las licencias de las fuentes; prueba de render de la onda (D37); CTA (en espera del equipo).
+**Pendiente:** prueba de render de la onda (D37); CTA (en espera del equipo).
