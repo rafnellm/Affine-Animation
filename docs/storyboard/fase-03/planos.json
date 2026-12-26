@@ -1,0 +1,173 @@
+[
+ {
+  "plano": "01",
+  "tiempo": "0,0–0,5",
+  "bloque": "1 Letras",
+  "camara": "Negro. Cámara fija",
+  "accion": "Solo un cursor de texto parpadea en el centro",
+  "sonido": "Tono de sala, un clic",
+  "transicion": "Corte"
+ },
+ {
+  "plano": "02",
+  "tiempo": "0,5–3,0",
+  "bloque": "1 Letras",
+  "camara": "Plano medio frontal. Empuje mínimo, del 2 %",
+  "accion": "Cada palabra entra en un golpe y con su propio estilo (APROBADO)",
+  "sonido": "5 golpes, uno por palabra; cada uno con su sonido (trazo, tecla, papel, check, notificación)",
+  "transicion": "La frase se encoge al centro"
+ },
+ {
+  "plano": "03",
+  "tiempo": "3,0–5,0",
+  "bloque": "2 Pantallas",
+  "camara": "Plano general fijo",
+  "accion": "Las 4 interfaces reales (Notion, Miro, Linear, Slack) caen en las esquinas, una por golpe",
+  "sonido": "4 golpes graves (\"taca taca\")",
+  "transicion": "Corte a tempo"
+ },
+ {
+  "plano": "04",
+  "tiempo": "5,0–8,0",
+  "bloque": "3 Agentes",
+  "camara": "Microzoom del 5 % a cada pantalla, una tras otra",
+  "accion": "Cada agente aparece en su app con su gesto (recto, en arco, a saltos, nervioso)",
+  "sonido": "4 firmas: teclas, rotulador, clic, aviso",
+  "transicion": "Corte"
+ },
+ {
+  "plano": "05",
+  "tiempo": "8,0–10,0",
+  "bloque": "4 Caos",
+  "camara": "Paneo rápido entre dos pantallas",
+  "accion": "Doc escribe una fecha y Task tiene otra: destella el desajuste en rojo",
+  "sonido": "Pulso que acelera; error seco",
+  "transicion": "Paneo"
+ },
+ {
+  "plano": "06",
+  "tiempo": "10,0–12,0",
+  "bloque": "4 Caos",
+  "camara": "Salto de cámara al golpe",
+  "accion": "Draw mueve una nota; Task la copia a mano y se apilan duplicados",
+  "sonido": "Clics repetidos, cada vez más rápidos",
+  "transicion": "Corte"
+ },
+ {
+  "plano": "07",
+  "tiempo": "12,0–14,0",
+  "bloque": "4 Caos",
+  "camara": "Empuje rápido a Slack",
+  "accion": "Cascada de avisos: \"Which one is the latest?\"",
+  "sonido": "Avisos superpuestos",
+  "transicion": "Corte"
+ },
+ {
+  "plano": "08",
+  "tiempo": "14,0–16,0",
+  "bloque": "4 Caos",
+  "camara": "Plano general con temblor en cada choque",
+  "accion": "Las cuatro pantallas se solapan y los cursores chocan en el centro",
+  "sonido": "Pico de ruido… y corte a silencio",
+  "transicion": "Corte a silencio"
+ },
+ {
+  "plano": "09",
+  "tiempo": "16,0–19,0",
+  "bloque": "5 Vértigo",
+  "camara": "VÉRTIGO: dolly-in con el FOV de 35° a 75°",
+  "accion": "Las pantallas se alejan en Z y el centro queda negro",
+  "sonido": "SILENCIO total (3 s)",
+  "transicion": "Continuo"
+ },
+ {
+  "plano": "10",
+  "tiempo": "19,0–20,5",
+  "bloque": "6 Onda",
+  "camara": "Fija, con 15° de cenital",
+  "accion": "La retícula REAL de la pizarra se levanta en relieve desde el centro y se expande (UNA sola vez)",
+  "sonido": "Golpe grave con cola: la liberación",
+  "transicion": "Continuo"
+ },
+ {
+  "plano": "11",
+  "tiempo": "20,5–22,0",
+  "bloque": "6 Onda",
+  "camara": "Vuelve a frontal",
+  "accion": "La onda se asienta: lienzo claro y vivo. Los agentes aterrizan, tranquilos",
+  "sonido": "Cola del golpe y aire",
+  "transicion": "Corte por forma"
+ },
+ {
+  "plano": "12",
+  "tiempo": "22,0–27,0",
+  "bloque": "7 Funciones",
+  "camara": "Plano cercano; paneo que sigue la palabra",
+  "accion": "La palabra se convierte en página; con \"Draw it.\" el MISMO documento pasa a pizarra (Page ↔ Edgeless)",
+  "sonido": "Golpe + pulso",
+  "transicion": "Corte por forma"
+ },
+ {
+  "plano": "13",
+  "tiempo": "27,0–32,0",
+  "bloque": "7 Funciones",
+  "camara": "Empuje lento al centro",
+  "accion": "Al escribir la idea, el mapa mental brota solo en la pizarra (IA espacial; pendiente de captura con Cloud)",
+  "sonido": "Golpe; brillo sutil en cada nodo",
+  "transicion": "Corte por forma"
+ },
+ {
+  "plano": "14",
+  "tiempo": "32,0–37,0",
+  "bloque": "7 Funciones",
+  "camara": "Plano cercano; paneo lateral",
+  "accion": "La tabla se reorganiza en Kanban y la tarjeta llega a Done",
+  "sonido": "Golpe + clic",
+  "transicion": "Corte por forma"
+ },
+ {
+  "plano": "15",
+  "tiempo": "37,0–42,0",
+  "bloque": "7 Funciones",
+  "camara": "Plano partido (página y pizarra)",
+  "accion": "Un cambio en la pizarra se actualiza en vivo dentro de la página. Responde a \"Which one is the latest?\"",
+  "sonido": "Golpe; eco del aviso de Slack, ahora resuelto",
+  "transicion": "Corte por forma"
+ },
+ {
+  "plano": "16",
+  "tiempo": "42,0–47,0",
+  "bloque": "7 Funciones",
+  "camara": "Plano medio",
+  "accion": "Los cuatro agentes trabajan a la vez en el mismo documento, a compás",
+  "sonido": "Los 4 sonidos de firma ahora en armonía",
+  "transicion": "Corte por forma"
+ },
+ {
+  "plano": "17",
+  "tiempo": "47,0–52,0",
+  "bloque": "7 Funciones",
+  "camara": "Frontal, con un empuje mínimo",
+  "accion": "Tres golpes de texto: por qué AFFiNE (redacción pendiente de verificar)",
+  "sonido": "3 golpes",
+  "transicion": "Corte por forma"
+ },
+ {
+  "plano": "18",
+  "tiempo": "52,0–57,0",
+  "bloque": "8 Cierre",
+  "camara": "Alejamiento lento al plano general",
+  "accion": "Los cuatro cursores convergen y sus estelas dibujan el símbolo de AFFiNE (el logo oficial no se modifica)",
+  "sonido": "Respiración… GOLPE FINAL",
+  "transicion": "Continuo"
+ },
+ {
+  "plano": "19",
+  "tiempo": "57,0–60,0",
+  "bloque": "8 Cierre",
+  "camara": "Frontal, fijo",
+  "accion": "Aparece la frase de cierre (APROBADA)",
+  "sonido": "Silencio",
+  "transicion": "Fundido a la tarjeta final (nota legal y firma del portafolio)"
+ }
+]
