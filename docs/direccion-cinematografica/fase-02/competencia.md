@@ -37,7 +37,7 @@ Mostrar interfaces reales de la competencia (logos, nombres o la apariencia exac
 
 - **Sustituye** la propuesta de arquetipos sin marcas (§3) y **modifica D23** para el bloque 2–4.
 - **Cómo:** recreación fiel en código (HTML/CSS por fotograma) a partir de capturas reales hechas por el equipo, con contenido propio de la historia (la misma idea copiada en cuatro sitios, fechas desincronizadas). Así se puede animar el caos fotograma a fotograma. Las capturas de referencia **no se suben al repo**.
-- **Apps propuestas:** Doc = Notion · Draw = Miro · Task = Jira o Linear · Chat = Slack (por confirmar).
+- **Apps (confirmadas el 26-dic):** Doc = Notion · Draw = Miro · Task = Jira o Linear · Chat = Slack.
 - **Riesgo que se mantiene (Crítico, aceptado por el equipo):**
   - es una pieza no afiliada que muestra marcas e interfaces de terceros;
   - mitigaciones:
