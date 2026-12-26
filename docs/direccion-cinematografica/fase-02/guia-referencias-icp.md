@@ -93,3 +93,26 @@ Idea del equipo: abrir en negro con un elemento de la interfaz tan cerca que no 
 | *Contact* (1997), apertura | Alejamiento continuo de la Tierra al cosmos que termina en un ojo | https://en.wikipedia.org/wiki/Contact_(1997_American_film) |
 
 **Riesgo detectado:** el "fondo oscuro con UI flotante en 3D y zooms al cursor" ya es una plantilla muy repetida en vídeos SaaS (LeadWave). Nuestra diferencia tiene que estar en la ambigüedad de escala y en los agentes, no en el pulido.
+
+---
+
+## Referencia del equipo: reel "Somewhere right now" (26-dic)
+
+**Fuente:** grabación de pantalla de un reel de Instagram (cuenta kirtanlb, unos 20 mil "me gusta"). **Solo se han visto los primeros 4 s.** El archivo no se guarda en el repo.
+
+| Tiempo | Qué pasa |
+|---|---|
+| 0–1 s | Negro. Una flecha de cursor y un cursor de texto escriben *"Somewhere right…"*. El texto tiene **cajas de selección, tiradores y marcas de guía**, como si estuviera dentro de una herramienta de diseño |
+| 1–1,8 s | La frase se borra y se reescribe. La flecha se mueve sobre una línea guía |
+| 1,8–2,9 s | *"Somewhere right now"*. Alrededor aparecen **fragmentos de código y anotaciones en rojo** (`document.body.style.background = "black"`, `console.log…`) |
+| 2,9–3,3 s | Solo queda la flecha, centrada, con un halo |
+| 3,3–3,7 s | **Una ola de píxeles azules** en trama de puntos barre la pantalla y forma una imagen |
+| 3,7–4,2 s | La trama se resuelve en **una interfaz real** (una app de mapas) flotando sobre nubes y montañas |
+
+**Mecanismos (no se copia el estilo):**
+1. **El texto de contexto es un objeto que se edita dentro del software**, no un rótulo. Da la sensación de "estar dentro del ordenador" sin enseñar ninguno.
+2. **Frase incompleta que se construye:** la curiosidad aguanta hasta la última palabra.
+3. **El cursor es protagonista desde el primer fotograma.**
+4. **Transición digital → real:** píxeles que se resuelven en la interfaz.
+
+**Qué no copiar:** la frase "Somewhere right now", la ola de puntos azules y las anotaciones de código en rojo.
