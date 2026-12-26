@@ -1,0 +1,7 @@
+# SPEC-006 — Generative Information Systems
+
+Versión documental 1.0. Alcance candidato. Estado creativo: PROPUESTA. Ejecución: NO INICIADA. Parámetros, ubicación, tratamiento y criterios requieren la revisión prevista en el marco.
+
+[REF-006](../../referencias/parallel-index/REF-006_generative-information-systems.md) · [DEC-005](../../02-registro-de-decisiones.md#dec-005) · [Especificación de origen y contexto completo](../../lotes/lote-01/AFFINE_Marco_Referencial_Lote_01.md#spec-local-l06--campo-de-información-y-cambio-de-densidad) · [Matriz](../../03-matriz-de-integracion.md)
+
+Usar un sistema de puntos o nodos que represente unidades de información, nunca partículas sin sentido. Cada unidad conserva ID, posición y grupo; la selección cambia contraste y escala. `DotField` determinista con seed, distribución de baja discrepancia o grilla con jitter leve; `AnchorNode` de escala superior y zona de exclusión para texto; reducir densidad cerca del foco. Probar transición a un conjunto de notas reales mediante reducción de escala y match semántico. Una textura tenue puede apoyar estética editorial solo si se aprueba; probar alternativa completamente limpia. No usar ruido parpadeante ni grano que comprometa compresión o texto. Aceptación: lectura visual del foco en <1 s como objetivo de test, sin inferir métricas; un observador entiende que los puntos son información, no confeti. Si no comunica la propuesta, descartar y ahorrar producción.

@@ -1,0 +1,7 @@
+# SPEC-003 — UI Layer Extraction
+
+Versión documental 1.0. Alcance candidato. Estado creativo: PROPUESTA. Ejecución: PENDIENTE DE VALIDACIÓN FUNCIONAL. Parámetros, ubicación, tratamiento y criterios requieren la revisión prevista en el marco.
+
+[REF-003](../../referencias/microsoft-loop/REF-003_ui-layer-extraction.md) · [DEC-003](../../02-registro-de-decisiones.md#dec-003) · [Especificación de origen y contexto completo](../../lotes/lote-01/AFFINE_Marco_Referencial_Lote_01.md#spec-local-l03--extracción-editorial-de-una-nota) · [Matriz](../../03-matriz-de-integracion.md)
+
+En estado A, el contenido permanece frontal y legible. En estado B, la nota seleccionada se duplica solo a nivel técnico y se oculta el original; capas de apoyo de bajo contraste crean un offset pequeño. En estado C, se mueve por una trayectoria continua hacia su posición real en Edgeless; la cámara acompaña y vuelve a frontal. En estado D se elimina el clon exactamente en el momento en que aparece su contraparte nativa. Para pruebas: `SharedElement` con rects A/B, `clipPath`, máscara de oclusión, matrices de proyección y sincronización por frame. Si una deformación de malla no conserva lectura, utilizar planos rígidos. Probar caída de contraste del fondo y escala del primer plano; no aplicar blur fuerte a todo el frame. Aceptación: texto invariable, sin cambio de fuente, sin salto de borde, sin duplicados visibles, sombra anclada y lectura silenciosa de qué se movió. Duración candidata 2–3,5 s dentro del beat del despliegue; confirmar al integrar con L02.

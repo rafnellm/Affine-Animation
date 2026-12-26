@@ -1,0 +1,11 @@
+{
+ "cardFound": true,
+ "doneFound": true,
+ "statusCells": [
+  "Product -> —",
+  "Marketing -> —",
+  "Launch day -> —"
+ ],
+ "toolbarTools": [],
+ "mindmapTool": 1
+}

@@ -1,0 +1,24 @@
+{
+ "rowCount": 3,
+ "dbViews": [
+  {
+   "mode": "table",
+   "name": "Table View",
+   "groupBy": null
+  },
+  {
+   "mode": "kanban",
+   "name": "Kanban View",
+   "groupBy": "{\"type\":\"groupBy\",\"columnId\":\"M828IuC4_4\",\"name\":\"select\",\"hideEmpty\":false}"
+  }
+ ],
+ "dbColumns": [
+  "select:Status:[\"Todo\",\"In Progress\",\"Done\"]"
+ ],
+ "p2HasEditor": true,
+ "p2Text": "Launch tasks\nUntitled\nTable View\nKanban View\nNew Record\nTitle\nStatus\nBeta feedback\nPricing page\nLaunch day\nNew Record\nCalculate\nCalculate\n​",
+ "p1SeesB": true,
+ "remoteCursorEls": [
+  "affine-doc-remote-selection-widget"
+ ]
+}

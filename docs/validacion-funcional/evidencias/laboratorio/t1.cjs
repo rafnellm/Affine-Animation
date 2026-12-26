@@ -1,0 +1,61 @@
+const { open } = require('./harness.cjs');
+const W = ms => new Promise(r => setTimeout(r, ms));
+(async () => {
+  const { browser, page, logs } = await open();
+  const out = {};
+  await page.goto('http://affine.local/index.html?init=empty&room=lab1');
+  await page.waitForFunction(() => window.editor && window.doc);
+  await W(2500);
+  // T01 Page: title + content typed via keyboard
+  await page.locator('doc-title').click();
+  await page.keyboard.type('Launch: Shared Inbox v2');
+  await page.keyboard.press('Enter');
+  await page.keyboard.type('Goal: help small support teams reply faster together.');
+  await page.keyboard.press('Enter');
+  await page.keyboard.type('## Plan');
+  await page.keyboard.press('Enter');
+  await page.keyboard.type('- Beta feedback');
+  await page.keyboard.press('Enter');
+  await page.keyboard.type('Pricing page update');
+  await page.keyboard.press('Enter');
+  await page.keyboard.type('Launch post + demo video');
+  await page.keyboard.press('Enter'); await page.keyboard.press('Enter');
+  await page.keyboard.type('/table view', { delay: 40 });
+  await W(800);
+  await page.screenshot({ path: 'T01b-slash.png' });
+  await page.keyboard.press('Enter');
+  await W(1500);
+  out.flavoursPage = await page.evaluate(() => window.doc.getStore ? null : [...window.doc.blocks.value ? Object.values(window.doc.blocks.value) : []].map(b => b.flavour));
+  out.blocks = await page.evaluate(() => { const r=[]; const walk=b=>{r.push(b.flavour+(b.props?.displayMode?`(${b.props.displayMode})`:''));b.children.forEach(walk)}; walk(window.doc.root); return r; });
+  out.noteIdsPage = await page.evaluate(() => window.doc.getBlocksByFlavour('affine:note').map(b => b.id));
+  await page.screenshot({ path: 'T01-page.png' });
+  // T02 switch to Edgeless
+  await page.evaluate(() => window.editor.switchEditor('edgeless'));
+  await W(2500);
+  out.modeAfter = await page.evaluate(() => window.editor.mode);
+  out.noteIdsEdgeless = await page.evaluate(() => window.doc.getBlocksByFlavour('affine:note').map(b => b.id));
+  await page.screenshot({ path: 'T02-edgeless.png' });
+  // T03 edit the same note in Edgeless (double click on note text)
+  const para = page.locator('affine-edgeless-note affine-paragraph').first();
+  const bb = await para.boundingBox(); out.paraBox = bb;
+  await page.mouse.dblclick(bb.x + bb.width - 5, bb.y + bb.height/2); await W(600);
+  await page.keyboard.press('End');
+  await page.keyboard.type(' (edited in Edgeless)');
+  await W(600);
+  await page.keyboard.press('Escape'); await page.keyboard.press('Escape');
+  await page.screenshot({ path: 'T03-edgeless-edit.png' });
+  // T04 create a new note in Edgeless with tool 'n'
+  await page.mouse.click(1350, 850); await page.keyboard.press('Escape');
+  await page.keyboard.press('n'); await W(300);
+  await page.mouse.click(1250, 700); await W(800);
+  await page.keyboard.type('Risks: support load on launch day');
+  await W(500); await page.keyboard.press('Escape'); await W(300);
+  out.notesAfterNew = await page.evaluate(() => window.doc.getBlocksByFlavour('affine:note').map(b => ({ id: b.id, mode: b.model.props.displayMode, text: b.model.children.map(c => c.props?.text?.toString?.() ?? c.flavour).join(' | ').slice(0,80) })));
+  await page.screenshot({ path: 'T04a-new-note.png' });
+  await page.evaluate(() => window.editor.switchEditor('page')); await W(2000);
+  out.pageTextAfterNewNote = await page.evaluate(() => document.querySelector('affine-page-root')?.innerText.slice(0, 600));
+  await page.screenshot({ path: 'T03-T04-page-back.png' });
+  console.log(JSON.stringify(out, null, 1));
+  console.log('LOGS', logs.filter(l => !l.includes('ERR_FAILED')).slice(0, 6).join('\n'));
+  await browser.close();
+})();

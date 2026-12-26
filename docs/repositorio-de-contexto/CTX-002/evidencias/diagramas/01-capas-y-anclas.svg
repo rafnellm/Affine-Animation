@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400">
+ <title>Capas propuestas para recrear el iris y el match de escala</title>
+ <desc>Dos diagramas propios con geometrías esquemáticas. A la izquierda, máscara y trama. A la derecha, rectángulos inicial y final con centro común.</desc>
+ <rect width="960" height="400" fill="#111929"/>
+ <g font-family="sans-serif" fill="#f3f7ff" font-size="18">
+  <text x="35" y="43">Iris de puntos · MOTION-011</text><text x="507" y="43">Match de escala · MOTION-024</text>
+  <text x="36" y="333">1. Metraje · 2. Trama · 3. Máscara · 4. Disco</text>
+  <text x="508" y="333">Rectángulo de origen y destino con centro común</text>
+  <text x="36" y="360" fill="#a6b8d4">Esquema propio · valores y proporciones ilustrativos</text>
+ </g>
+ <defs><pattern id="points" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="3.8" fill="#61d3ef"/></pattern>
+ <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#ffbd64"/></marker></defs>
+ <rect x="37" y="79" width="392" height="224" fill="url(#points)" stroke="#61d3ef"/>
+ <circle cx="233" cy="191" r="62" fill="#111929" stroke="#ffbd64" stroke-dasharray="7 5"/>
+ <circle cx="233" cy="191" r="5" fill="#ffbd64"/>
+ <path d="M58 191H157 M408 191H309" stroke="#ffbd64" stroke-width="2" marker-end="url(#arrow)"/>
+ <rect x="508" y="79" width="412" height="224" fill="none" stroke="#61d3ef"/>
+ <rect x="628" y="145" width="172" height="92" fill="#263b58" stroke="#ffbd64" stroke-width="2"/>
+ <circle cx="714" cy="191" r="5" fill="#f3f7ff"/>
+ <path d="M628 145L515 86 M800 145L913 86 M628 237L515 296 M800 237L913 296" stroke="#ffbd64" stroke-width="2" marker-end="url(#arrow)"/>
+</svg>

@@ -1,0 +1,64 @@
+{
+ "flavoursPage": [
+  "affine:page",
+  "affine:surface",
+  "affine:note",
+  "affine:paragraph",
+  "affine:paragraph",
+  "affine:paragraph",
+  "affine:list",
+  "affine:list",
+  "affine:list",
+  "affine:database",
+  "affine:paragraph",
+  "affine:paragraph",
+  "affine:paragraph"
+ ],
+ "blocks": [
+  "affine:page",
+  "affine:surface",
+  "affine:note(both)",
+  "affine:paragraph",
+  "affine:paragraph",
+  "affine:list",
+  "affine:list",
+  "affine:list",
+  "affine:database",
+  "affine:paragraph",
+  "affine:paragraph",
+  "affine:paragraph",
+  "affine:paragraph"
+ ],
+ "noteIdsPage": [
+  "n40vBQwvdR"
+ ],
+ "modeAfter": "edgeless",
+ "noteIdsEdgeless": [
+  "n40vBQwvdR"
+ ],
+ "paraBox": {
+  "x": 575,
+  "y": 488,
+  "width": 450,
+  "height": 24
+ },
+ "notesAfterNew": [
+  {
+   "id": "n40vBQwvdR",
+   "mode": "both",
+   "text": "Goal: help small support teams reply faster together. (edited in Edgeless) | Pla"
+  },
+  {
+   "id": "7cJDdbtMQG",
+   "mode": "edgeless",
+   "text": "Risks: support load on launch day"
+  }
+ ],
+ "pageTextAfterNewNote": "Goal: help small support teams reply faster together. (edited in Edgeless)\nPlan\nBeta feedback\nPricing page update\nLaunch post + demo video\nUntitled\nTable View\nNew Record\nTitle\n​\n​\n​\nNew Record\nCalculate\n​"
+}
+LOGS navigator.clipboard is not supported in current environment.
+NetworkError: A network error occurred.
+NetworkError: A network error occurred.
+NetworkError: A network error occurred.
+NetworkError: A network error occurred.
+NetworkError: A network error occurred.

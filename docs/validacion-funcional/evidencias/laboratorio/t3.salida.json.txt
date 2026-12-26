@@ -1,0 +1,51 @@
+{
+ "flagDefault": false,
+ "notesBefore": [
+  {
+   "id": "goO81d8IpX",
+   "mode": "both"
+  },
+  {
+   "id": "LZ-aKtvj5P",
+   "mode": "edgeless"
+  }
+ ],
+ "newNoteBox": {
+  "x": 1220,
+  "y": 260,
+  "width": 498,
+  "height": 92
+ },
+ "slicerVisibleDefault": 0,
+ "displayBtn": 0,
+ "displayBtnLabel": null,
+ "notesAfterToggle": [
+  {
+   "id": "goO81d8IpX",
+   "mode": "both"
+  },
+  {
+   "id": "LZ-aKtvj5P",
+   "mode": "edgeless"
+  }
+ ],
+ "pageText": "Goal: help small support teams reply faster together.\nPlan: beta feedback, pricing page, launch post.\n​",
+ "slicerVisibleAdvanced": 1,
+ "surface": {
+  "shape": "BjvJnqw78c",
+  "c1": "VdkX-XOCkC",
+  "mm": "ttnvqq6uOb",
+  "mmErr": null,
+  "types": [
+   "shape",
+   "connector",
+   "shape",
+   "shape",
+   "shape",
+   "shape",
+   "shape",
+   "mindmap"
+  ]
+ }
+}
+LOGS 
