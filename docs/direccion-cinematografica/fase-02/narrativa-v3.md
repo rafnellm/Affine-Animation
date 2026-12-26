@@ -208,14 +208,14 @@ El tirón y los agentes son **metáfora editorial**: se ve claramente que no son
 
 | Tiempo | Imagen | Texto | Sonido |
 |---|---|---|---|
-| 0–2 s | **Negro.** El cursor de **Doc** escribe una frase. El texto lleva cajas de selección y tiradores, como un objeto vivo dentro del software. No se ve ningún ordenador | *Every launch starts with one idea…* | Teclas secas sobre el silencio |
-| 2–4 s | Antes de que termine, **los otros tres agentes la agarran**, cada uno con su gesto: **Draw** convierte la palabra *idea* en un trazo dibujado, **Task** convierte la frase en una casilla ☐, **Chat** la mete en una burbuja. **La frase se rompe en cuatro formatos.** Cada agarre presenta a un personaje (etiqueta mínima con su nombre) | La frase rota | Un sonido por agente (rotulador, clic, aviso) y un desgarro |
+| 0–2 s | **Negro.** El cursor de **Doc** escribe una frase. El texto lleva cajas de selección y tiradores, como un objeto vivo dentro del software. No se ve ningún ordenador | ***Launch v2.0*** | Teclas secas sobre el silencio |
+| 2–4 s | Antes de que termine, **los otros tres agentes la agarran**, cada uno con su gesto: **Draw** convierte "2.0" en un boceto (un cohete a mano), **Task** convierte el título en una tarea (☐ Launch v2.0), **Chat** lo mete en una burbuja con duda (*"Launch v2.0?"*). **El título se rompe en cuatro formatos.** Cada agarre presenta a un personaje (etiqueta mínima con su nombre) | El título roto | Un sonido por agente (rotulador, clic, aviso) y un desgarro |
 | 4–5,5 s | **Adelanto del final:** ventanas y cursores succionados hacia un punto de luz cálida. Cámara rápida, sin explicar | — | Rugido grave de succión que crece |
 | 5,5–6,5 s | **Corte seco a negro** | *72 hours earlier.* | Silencio absoluto |
 | 6,5–10 s | Los cuatro fragmentos son ahora **cuatro apps abiertas** en la oscuridad. Aparece la nota "Launch v2.0" y el reloj arranca en una esquina (72h) | — | Tic-tac. Los cuatro sonidos de los agentes, separados |
 | 10–22 s | **Tira y afloja**, sin cambios (§4). El reloj avanza | — | Cacofonía que sube |
 | 22–28 s | **El tirón**, rodado **con el mismo encuadre que el adelanto**: ahora el espectador entiende lo que vio al principio | — | Silencio y luego succión |
-| 28 s → | **AFFiNE.** Primera imagen: **los cuatro fragmentos de la frase se recomponen enteros** en un documento Page. Siguen Write, Draw, Plan y Ship, sin cambios | *Every launch starts with one idea.* (completa) | La música resuelve |
+| 28 s → | **AFFiNE.** Primera imagen: **los cuatro fragmentos se recomponen en el título entero** de un documento Page: *Launch v2.0*. Siguen Write, Draw, Plan y Ship, sin cambios | *Launch v2.0* (entero, como título del documento) | La música resuelve |
 | 52–60 s | Cierre, reloj a 00:00, símbolo y remate *"We shipped."* (§4.1) | *One space for every shape of an idea.* | — |
 
 **Por qué funciona:**
@@ -229,7 +229,7 @@ El tirón y los agentes son **metáfora editorial**: se ve claramente que no son
 | ¿Se diferencia? | Sin rótulo fijo (el vídeo oficial usa *"One app…"*). No usamos la frase, la ola de puntos ni el código del reel de referencia |
 
 **Por decidir en el storyboard:**
-- **El texto exacto de la frase.** Alternativa: *Every big launch starts with a small idea.* Debe leerse en 1,5 s.
+- **Frase elegida (26-dic): *Launch v2.0*.** Es el título de la nota que se disputa todo el vídeo. **Importante:** el lanzamiento es del producto del equipo ficticio, **no de AFFiNE**. AFFiNE usa versiones 0.x, y "v2.0" no debe leerse como un anuncio de AFFiNE 2.0. Para evitarlo, el documento en AFFiNE lleva el nombre de un producto genérico ficticio (por definir en el storyboard).
 - **Si el adelanto (4–5,5 s) cabe también en el corte de 15–20 s**, o si allí se abre directamente con la frase.
 - **Cómo se ve cada agarre:** cuánto tarda cada agente y cómo se mueve su cursor (§3).
 
