@@ -76,18 +76,17 @@ Fuente: [inventario-funciones.md](inventario-funciones.md). Mecanismo: la palabr
 
 **El cierre es solo dos cosas: la animación del logo de AFFiNE y la frase de cierre.** No lleva botones, ni lista de funciones, ni pantallas.
 
-**Propuesta de ejecución (por aprobar):**
+**Ejecución:**
 1. **Logo:**
    - los cuatro cursores de los agentes convergen en el centro del lienzo y sus estelas trazan el símbolo de AFFiNE;
    - el símbolo se asienta con un único golpe de música;
    - el logotipo oficial **no se modifica**: solo se anima cómo aparece.
-2. **Frase:** aparece bajo el logo con un solo estilo (Inter, acento en el azul de marca). Cierra el círculo con la frase inicial *"Ideas don't come in one shape."*. Opciones:
-   - a) *One space for every shape of an idea.*
-   - b) *Every shape. One space.*
+2. **Frase:** aparece bajo el logo con un solo estilo (Inter, acento en el azul de marca). Cierra el círculo con la frase inicial *"Ideas don't come in one shape."*. **Frase aprobada (26-dic): *One space for every shape of an idea.*** Opciones que se descartaron:
+      - b) *Every shape. One space.*
    - c) *Now they live in one place.*
 3. Silencio y fundido. Después, la nota legal y la firma del portafolio en una tarjeta final aparte.
 
-**Duración:** con solo logo y frase bastan **unos 8 s**. Los 5 s sobrantes pueden pasar a las funciones (de 25 a 30 s) o recortar el total a unos 55 s.
+**Duración: 8 s (52–60 s).** Los 5 s sobrantes pasan a las funciones, que duran 30 s (22–52 s), según [ritmo-y-estructura.md](ritmo-y-estructura.md).
 
 ## 3. Por qué funciona
 

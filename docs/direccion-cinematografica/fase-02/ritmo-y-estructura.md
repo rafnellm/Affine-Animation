@@ -1,6 +1,6 @@
 # Fase 02 · Ritmo y estructura: dinámico y cinematográfico (Apple × Linear × Notion)
 
-**Fecha:** 26-dic-2026. **Estado:** propuesta. **Mapa visual:** [boceto-ritmo/ritmo.png](boceto-ritmo/ritmo.png).
+**Fecha:** 26-dic-2026. **Estado:** APROBADO por el equipo (26-dic). **Mapa visual:** [boceto-ritmo/ritmo.png](boceto-ritmo/ritmo.png).
 
 ## Principio: golpe y respiración
 
