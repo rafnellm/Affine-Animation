@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#1a1a1a;font-family:Inter,sans-serif;overflow:hidden}
+#t{position:absolute;width:100%;text-align:center;top:300px;color:#fff;font-size:64px}#s{position:absolute;width:100%;text-align:center;top:400px;color:#fff;font-size:64px}
+.c{position:absolute;top:520px;width:260px;height:90px;background:#3a7bd5;border-radius:4px}</style>
+<div id=t>Plan your work</div><div id=s>Ship faster</div><div class=c id=c1 style="left:250px"></div><div class=c id=c2 style="left:510px"></div><div class=c id=c3 style="left:770px"></div>
+<script>
+const lin=(f,a,b)=>Math.min(1,Math.max(0,(f-a)/(b-a)));
+window.seek=f=>{const p=lin(f,0,60);for(const id of['t','s'])document.getElementById(id).style.opacity=p;
+['c1','c2','c3'].forEach(id=>{const e=document.getElementById(id);e.style.opacity=p;e.style.transform=`translateY(${(1-p)*80}px) rotate(${f*6}deg)`});};
+</script>

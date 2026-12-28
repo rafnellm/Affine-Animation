@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><style>html,body{height:100%;margin:0;background:#0d0e12;display:grid;place-items:center;font-family:Inter,sans-serif}
+#b{position:relative;padding:22px 44px;border-radius:14px;background:#1E96EB;color:#fff;font-size:28px;font-weight:600;overflow:hidden}
+#r{position:absolute;left:50%;top:50%;width:20px;height:20px;margin:-10px;border-radius:50%;background:#fff}
+#ok{position:absolute;inset:0;display:grid;place-items:center;opacity:0}</style>
+<div id=b><span id=l>Save</span><div id=r></div><div id=ok>✓ Saved</div></div>
+<script>
+// XS: pulsación → confirmación. Anticipación (compresión), feedback (onda), cambio de estado con asentamiento.
+const cl=x=>Math.min(1,Math.max(0,x)),eo=x=>1-Math.pow(1-x,3),at=(f,a,d)=>cl((f-a)/d);
+const spring=(t)=>1-Math.exp(-6*t)*Math.cos(9*t); // amortiguado: asentamiento corto
+window.seek=f=>{
+ const press=at(f,4,3), release=at(f,7,8);              // 100 ms comprimir, ~270 ms recuperar con rebote leve
+ const s=1-0.06*press+0.06*(release>0?spring(release*1.2):0);
+ b.style.transform=`scale(${Math.min(s,1.02)})`;
+ const w=eo(at(f,7,12)); r.style.transform=`scale(${w*16})`; r.style.opacity=0.35*(1-w);
+ const o=at(f,11,4), c=eo(at(f,14,7)); l.style.opacity=1-o; l.style.transform=`translateY(${-o*8}px)`; ok.style.opacity=c; ok.style.transform=`translateY(${(1-c)*8}px)`;
+};
+</script>
