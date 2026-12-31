@@ -16,7 +16,7 @@ Guía para dibujar el storyboard fuera del repositorio. Recoge lo aprobado (narr
 
 | Momento | Emoción | Lo que piensa |
 |---|---|---|
-| 0–5 s | Curiosidad tranquila | "¿Qué hay dentro de esa pantalla?" |
+| 0–8 s | Curiosidad tranquila | "¿Qué hay dentro de esa pantalla?" |
 | 3–8 s | Reconocimiento | "Ese es mi día: cuatro apps" |
 | 8–16 s | Fricción, agobio | "Sí, esto me pasa" |
 | 16–19 s | Suspensión | "¿Y ahora?" |
@@ -52,7 +52,7 @@ Guía para dibujar el storyboard fuera del repositorio. Recoge lo aprobado (narr
 
 | Acto | Tiempo | Planos | Idea |
 |---|---|---|---|
-| I · La ventana | 0–5 s | P01–P02 | Del escritorio al espacio: la pantalla es una ventana |
+| I · La ventana | 0–8 s | P01–P03 | Del escritorio a las cuatro interfaces, una a una |
 | II · La constelación | 5–16 s | P04–P08 | Cuatro apps, cuatro agentes, el caos |
 | III · La liberación | 16–22 s | P09–P11 | Vértigo, silencio, la onda revela el lienzo |
 | IV · Las funciones | 22–52 s | P12–P17 | La palabra se vuelve producto real |
@@ -64,19 +64,19 @@ Guía para dibujar el storyboard fuera del repositorio. Recoge lo aprobado (narr
 
 Qué dibujar en cada panel: el encuadre inicial y el final si la cámara se mueve, las flechas de movimiento, las capas (primer término, medio y fondo) y una línea de intención.
 
-### Acto I · La ventana (0–5 s)
+### Acto I · La ventana (0–8 s)
 
-> **Actualizado 31-dic.** La frase *Ideas don't come in one shape.* sale de la apertura y se reserva para el final. La apertura es un solo plano cinematográfico, no dinámico. El detalle fotograma a fotograma está en [`apertura/`](apertura/README.md).
+> **Actualizado 31-dic (v3).** Sin frase. Usa tres referencias medidas: el zoom-in de ElevenLabs, la apertura del recuadro de Flows Agent y las interfaces una a una de Apple. El detalle está en [`apertura/`](apertura/README.md).
 
-**P01–P02 · Del escritorio al espacio (0–5 s, plano continuo)**
+**P01–P03 · Del escritorio a las cuatro interfaces (0–8 s, sin cortes)**
 
-- **Acción:**
-  - escritorio en calma con luz de mañana; el monitor está encendido y oscuro, y dentro se intuyen cuatro brillos a distintas profundidades;
-  - la cámara se acerca y atraviesa el cristal en 3,5 s;
-  - dentro, en el negro atmosférico, Notion, Miro, Linear y Slack se encienden con suavidad entre 3,6 y 4,55 s.
-- **Cámara:** dolly de 35 mm a velocidad percibida constante, arco suave que se centra y rack focus al entrar.
-- **Sonido:** tono de sala → un grave que crece → cambio de aire al entrar → cuatro tonos suaves. Sin golpes.
-- **Intención:** curiosidad tranquila. La pantalla no es una superficie, es una ventana.
+- **Escritorio (0–2,4 s):** quietud con una deriva mínima. Después, un zoom-in que acelera de forma progresiva y atraviesa la pantalla.
+- **Interfaces (2,65–7 s):** en el negro atmosférico nace una línea del color de su agente y se abre en la interfaz (ease-out, ~1 s). La cámara está cerca de cada una y viaja en profundidad a la siguiente.
+  - Orden: Notion → Miro → Linear → Slack.
+  - Cada apertura es más rápida que la anterior.
+- **Alejamiento (7–8 s):** se ven las cuatro juntas.
+- **Intención:** curiosidad tranquila → reconocer cada app → comprender que son cuatro lugares separados.
+- **Pendiente:** los cursores entran durante esta apertura (opción A) o después (opción B). Ver `apertura/README.md` §5.
 
 ### Acto II · La constelación (5–16 s)
 
@@ -185,7 +185,8 @@ ID y tiempo · panel(es) · acción principal y secundaria · cámara (encuadre,
 
 | Tema | Estado |
 |---|---|
-| Apertura v2: escritorio y ventana, sin frase (P01–P02) | ⚠ Propuesta en bocetos |
+| Apertura v3: escritorio → zoom-in → interfaces una a una → alejamiento (0–8 s) | ⚠ Propuesta en bocetos |
+| Cursores durante la apertura (A) o después (B) | Por decidir |
 | Cómo vuelve *Ideas don't come in one shape.* al final | Por decidir |
 | "La constelación" y sus 2 ajustes (vértigo desde 85 mm; P04 con foco) | ⚠ Propuesta |
 | Frase de P15 *Always the latest.* | ⚠ Propuesta |
