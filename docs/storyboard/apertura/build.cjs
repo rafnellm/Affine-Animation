@@ -93,7 +93,43 @@ function scene(){const L=[];const add=(p,f,ex)=>L.push([p,f,ex]);
  L.push(...box(-0.78,0.752,-0.05,-0.62,0.77,0.08,C.coral,C.coral));L.push(...box(-0.71,0.77,0.0,-0.68,1.40,0.03,C.coral,C.coral));L.push(...box(-0.71,1.37,0.0,-0.40,1.40,0.15,C.coral,C.coral));L.push(...box(-0.50,1.30,0.08,-0.34,1.40,0.22,'#f4f1ee','#e8e4df'));
  L.push(...box(-1.15,0.45,0.55,-0.55,1.05,0.95,'#f2f2f2','#e7e7e7'));return L}
 let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;const DUST=[...Array(40)].map(()=>[-0.9+1.8*rnd(),0.85+0.9*rnd(),-0.4+2.4*rnd(),rnd()]);
-function frame(t){fid=0;const cm=mk(camAt(t));let s='';
+
+// ---------- C13 · Texto en primer plano (R5 · Grok) ----------
+// Medido en la referencia: corte seco del UI a un primer plano extremo de la frase (letras cortadas por los bordes,
+// ~40 % del alto de cuadro), deriva lenta lateral (~0,25 anchos de cuadro/s), un deslizamiento rápido a las palabras
+// siguientes y un alejamiento que revela que la frase es el mensaje dentro de la interfaz.
+// (El alejamiento de Grok queda tapado por la pausa del reproductor en la grabación: su curva es una propuesta.)
+const TT=8.6, TALL=10.2;
+const MSG='Which one is the latest?', FS=13;               // ⚠ frase y tipografía provisionales
+const cw=ch=>' iljt.,!?\''.includes(ch)?0.29:('mwMW'.includes(ch)?0.84:(ch===ch.toUpperCase()&&ch.trim()?0.68:0.56));
+const tW=str=>[...str].reduce((a,ch)=>a+cw(ch)*FS,0);
+const PAN={x:150,y:60,w:340,h:240};
+const BW=tW(MSG)+34, BX=PAN.x+PAN.w-18-BW, BY=PAN.y+PAN.h-58, BH=26, TX0=BX+11, TY0=BY+17.5;
+const at=i=>TX0+tW(MSG.slice(0,i));                       // x del carácter i
+const wc=(a,b)=>(at(MSG.indexOf(a))+at(MSG.indexOf(b)+b.length))/2;
+const SCLOSE=13;
+function textCam(t){const yc=TY0-FS*0.36;
+ const x1=wc('one','is'), x2=x1+0.16*W/SCLOSE, x3=wc('latest?','latest?')-0.10*W/SCLOSE, x4=x3+0.06*W/SCLOSE;
+ if(t<9.25)return{S:SCLOSE,cx:x1+(x2-x1)*(t-TT)/(9.25-TT),cy:yc,m:0};               // deriva lenta
+ if(t<9.5){const k=ease((t-9.25)/0.25);return{S:SCLOSE,cx:x2+(x3-x2)*k,cy:yc,m:0}}  // deslizamiento a "latest?"
+ if(t<9.75)return{S:SCLOSE,cx:x3+(x4-x3)*(t-9.5)/0.25,cy:yc,m:0};                   // se asienta
+ const k=ease(Math.min(1,(t-9.75)/0.4));                                            // alejamiento 0,4 s
+ const S=Math.exp(Math.log(SCLOSE)*(1-k)), dx=(x4-(PAN.x+PAN.w/2))*k, dy=(yc-(PAN.y+PAN.h/2))*k; // la frase viaja en línea recta en pantalla hasta su sitio
+ return{S,cx:x4-dx/S,cy:yc-dy/S,m:k}}
+const mixc=(a,b,k)=>'#'+[0,1,2].map(i=>Math.round(parseInt(a.substr(1+2*i,2),16)*(1-k)+parseInt(b.substr(1+2*i,2),16)*k).toString(16).padStart(2,'0')).join('');
+function textScene(t){const v=textCam(t),m=v.m;const T=`translate(${W/2} ${H/2}) scale(${v.S}) translate(${-v.cx} ${-v.cy})`;
+ const ln=(x,y,w,c)=>`<rect x="${x}" y="${y}" width="${w}" height="4" rx="2" fill="${c}"/>`;
+ let g=`<rect x="${PAN.x}" y="${PAN.y}" width="${PAN.w}" height="${PAN.h}" rx="6" fill="#FFF4F8" stroke="${C.chat}" stroke-width="${1.2}" />`+
+  `<rect x="${PAN.x}" y="${PAN.y}" width="${PAN.w}" height="20" rx="6" fill="#f4f1ef"/>`+
+  `<text x="${PAN.x+2}" y="${PAN.y-7}" font-size="11" font-weight="600" fill="${C.chat}">Slack</text>`+
+  ln(PAN.x+18,PAN.y+40,150,C.chat)+ln(PAN.x+18,PAN.y+60,90,'#e4e0dc')+ln(PAN.x+18,PAN.y+80,120,'#e4e0dc')+ln(PAN.x+18,PAN.y+100,70,'#e4e0dc')+
+  `<rect x="${BX}" y="${BY}" width="${BW}" height="${BH}" rx="13" fill="${C.chat}" opacity="${m}"/>`+
+  `<text x="${TX0}" y="${TY0}" font-size="${FS}" font-weight="500" fill="${mixc(C.chat,'#ffffff',m)}">${MSG}</text>`;
+ return innerBg+`<g opacity="${m}"><rect x="${W/2-PAN.w/2*v.S}" y="${H/2-PAN.h/2*v.S}" width="${PAN.w*v.S}" height="${PAN.h*v.S}" fill="${C.chat}" opacity=".0"/></g>`+
+  `<g transform="${T}" ${m>0.02?`filter="url(#${PFX}gl)"`:''}>${g}</g>`+
+  `<defs><filter id="${PFX}gl" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="${6/v.S}" result="b"/><feFlood flood-color="${C.chat}" flood-opacity="${0.55*m}"/><feComposite in2="b" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>`+
+  `<rect width="${W}" height="${H}" filter="url(#grain)" opacity=".08"/><rect width="${W}" height="${H}" fill="url(#vig)" opacity="${m}"/>`}
+function frame(t){if(t>=TT)return textScene(t);fid=0;const cm=mk(camAt(t));let s='';
  if(t<TX){const items=[];let scr=null;for(const [p,f,ex] of scene()){const q=poly(cm,p,f,ex||'');if(!q)continue;if(ex&&ex.includes('data-screen'))scr=q;items.push(q)}
   items.sort((a,b)=>b.z-a.z);s+=`<rect width="${W}" height="${H}" fill="#ECE8E3"/>`;
   for(const it of items){s+=blurWrap(cm,it);if(it===scr)s+=`<defs><clipPath id="${PFX}win"><polygon points="${pts2(scr.q)}"/></clipPath></defs><g clip-path="url(#${PFX}win)">${innerBg}</g>`}
@@ -114,8 +150,13 @@ const KF=[
  {t:5.85,id:'C9',ver:'Linear se abre de frente, más rápido (0,75 s).',int:'El ritmo se acelera poco a poco: prepara el caos.'},
  {t:6.85,id:'C10',ver:'Slack abierta (0,6 s, la más rápida).',int:'La cuarta llega antes de que acabe de asentarse la tercera.'},
  {t:7.45,id:'C11',ver:'Las cuatro giran en perspectiva mientras la cámara retrocede. El giro se queda así: no llegan a formar la pila.',int:'Las piezas sueltas se inclinan: anuncian que hay algo más grande.'},
- {t:8.4, id:'C12',ver:'Las cuatro vuelven de la perspectiva al frente y quedan juntas en 2×2, todas a la vista (Apple). Solo nuestras cuatro interfaces.',int:'Ver el conjunto, en general: cuatro lugares separados. Aquí entran los cursores.'}];
-function card(k){PFX=k.id;const c=camAt(k.t);const info=k.t<TX?`a ${deskDist(k.t).toFixed(2)} m del cristal · velocidad ${deskRate(k.t).toFixed(2)}/s`:`dentro · foco ${c.focus.toFixed(2)} m`;
+ {t:8.4, id:'C12',ver:'Las cuatro vuelven de la perspectiva al frente y quedan juntas en 2×2, todas a la vista (Apple). Solo nuestras cuatro interfaces.',int:'Ver el conjunto, en general: cuatro lugares separados. Aquí entran los cursores.'},
+ {t:8.62,id:'C13a',ver:'CORTE SECO (Grok). Primer plano extremo de la frase: "…one is", letras cortadas por los bordes, rosa de Slack sobre su fondo claro.',int:'Leer de cerca, casi demasiado cerca: la frase importa.'},
+ {t:9.2, id:'C13b',ver:'Deriva lateral lenta sobre las palabras (≈0,25 anchos de cuadro por segundo).',int:'El ojo lee al ritmo de la cámara.'},
+ {t:9.55,id:'C13c',ver:'Tras un deslizamiento rápido (0,25 s), la cámara se asienta en "latest?".',int:'La palabra clave queda sola en cuadro.'},
+ {t:9.9, id:'C13d',ver:'Alejamiento (0,4 s): la frase encoge y su fondo se convierte en el panel de Slack; aparece la burbuja.',int:'Entender de dónde viene la frase.'},
+ {t:10.2,id:'C13e',ver:'Revelado: la frase es un mensaje dentro de Slack.',int:'La pregunta vive en una de las cuatro apps.'}];
+function card(k){PFX=k.id;const c=camAt(k.t);const info=k.t>=TT?`inserto · texto ×${textCam(k.t).S.toFixed(1)}`:k.t<TX?`a ${deskDist(k.t).toFixed(2)} m del cristal · velocidad ${deskRate(k.t).toFixed(2)}/s`:`dentro · foco ${c.focus.toFixed(2)} m`;
  return `<div class="c"><div class="h"><b>${k.id}</b><span>${k.t.toFixed(2)} s · f${Math.round(k.t*30)}</span></div><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">${defs}${frame(k.t)}</svg><div class="l">35 mm · ${info}</div><dl><dt>Mostramos</dt><dd>${k.ver}</dd><dt>Intención</dt><dd>${k.int}</dd></dl></div>`}
 // ---------- Gráficos: referencia medida frente a propuesta ----------
 const REF_ZOOM=[[1.617,23],[1.634,25],[1.667,25],[1.701,27],[1.734,30],[1.768,35],[1.801,41],[1.834,49],[1.868,59],[1.901,77],[1.934,117],[1.968,164],[2.001,210]];
@@ -132,12 +173,12 @@ const g1=chart('Zoom-in: R1 medido (puntos) frente a la propuesta',[-0.2,0.8],[0
 const refC=REF_CARD.map(([t,w])=>[t-3.30,w/552]);const oc=[];for(let u=0;u<=1;u+=0.02)oc.push([u*1.08,lerpTab(OPEN,u)]);
 const g2=chart('Apertura de la interfaz: R2 medido (puntos) frente a la propuesta',[0,1.35],[0,1.05],[['R2 · Flows Agent, ancho del recuadro (medido)',refC,'#7fd1ff',true],['Propuesta · Notion (1,08 s; luego 0,9 / 0,75 / 0,6 s)',oc,'#FFD43B']],[0,0.25,0.5,0.75,1,1.25],[0,0.25,0.5,0.75,1],'s desde que la línea empieza a abrirse · eje Y: ancho normalizado');
 // línea de tiempo
-const tl=(()=>{const GW=1960,GH=110,gx=t=>20+t/TEND*(GW-40);let s=`<svg width="${GW}" height="${GH}" font-family="Inter"><rect width="${GW}" height="${GH}" fill="#15171d" rx="10"/>`;
+const tl=(()=>{const GW=1960,GH=110,gx=t=>20+t/TALL*(GW-40);let s=`<svg width="${GW}" height="${GH}" font-family="Inter"><rect width="${GW}" height="${GH}" fill="#15171d" rx="10"/>`;
  const seg=(a,b,y,col,txt)=>s+=`<rect x="${gx(a)}" y="${y}" width="${gx(b)-gx(a)}" height="22" rx="4" fill="${col}" opacity=".85"/><text x="${gx(a)+6}" y="${y+15}" font-size="11" fill="#0d0e12" font-weight="700">${txt}</text>`;
- seg(0,TA,12,'#cfc6bc','Escritorio · quietud con deriva');seg(TA,TX,12,'#FFD43B','Zoom-in (R1)');seg(TX,TEND,12,'#2a2e38','');s+=`<text x="${gx(TX)+6}" y="27" font-size="11" fill="#aaa">Dentro · negro atmosférico</text>`;
- for(const p of N){seg(p.t0,p.t0+0.17+p.dur,44,p.col,p.n);}seg(7.0,TW,44,'#e8eaf0','Giro');seg(TW,TEND,44,'#bfc5d2','De frente, todas (Apple)');
- for(let t=0;t<=TEND;t++)s+=`<line x1="${gx(t)}" x2="${gx(t)}" y1="74" y2="82" stroke="#666"/><text x="${gx(t)}" y="96" font-size="10" fill="#888" text-anchor="middle">${t}s</text>`;
+ seg(0,TA,12,'#cfc6bc','Escritorio · quietud con deriva');seg(TA,TX,12,'#FFD43B','Zoom-in (R1)');seg(TX,TALL,12,'#2a2e38','');s+=`<text x="${gx(TX)+6}" y="27" font-size="11" fill="#aaa">Dentro · negro atmosférico</text>`;
+ for(const p of N){seg(p.t0,p.t0+0.17+p.dur,44,p.col,p.n);}seg(7.0,TW,44,'#e8eaf0','Giro');seg(TW,TEND,44,'#bfc5d2','De frente (Apple)');seg(TT,TALL,44,C.chat,'Texto (Grok)');
+ for(let t=0;t<=TALL;t++)s+=`<line x1="${gx(t)}" x2="${gx(t)}" y1="74" y2="82" stroke="#666"/><text x="${gx(t)}" y="96" font-size="10" fill="#888" text-anchor="middle">${t}s</text>`;
  KF.forEach(k=>s+=`<circle cx="${gx(k.t)}" cy="78" r="3" fill="#FFD43B"/><text x="${gx(k.t)}" y="72" font-size="9" fill="#FFD43B" text-anchor="middle">${k.id}</text>`);return s+'</svg>'})();
 const css=`body{font-family:Inter,sans-serif;background:#0d0e12;color:#e8eaf0;margin:24px;width:${W*3+64}px}h1{font-size:20px;margin:0}.k{color:#8a90a0;font-size:12px;margin:4px 0 14px}.g{display:grid;grid-template-columns:repeat(3,${W}px);gap:16px}.c{background:#15171d;border-radius:10px;padding:8px}.h{display:flex;font-size:12px;margin-bottom:6px}.h span{margin-left:auto;color:#8a90a0}svg{display:block;border-radius:5px}.l{font-size:11px;color:#FFD43B;margin:6px 2px 0}dl{display:grid;grid-template-columns:70px 1fr;gap:3px 8px;font-size:11px;margin:5px 2px 0}dt{color:#8a90a0}dd{margin:0}.tl{grid-column:span 3}`;
-fs.writeFileSync('apertura-bocetos.html',`<!doctype html><meta charset="utf-8"><style>${css}</style><h1>Apertura v4.1 · 0–8,6 s · escritorio → zoom-in → interfaces una a una → giro en perspectiva → las cuatro de frente (Apple)</h1><div class="k">Propuesta en bocetos. Movimientos calcados de las referencias medidas (R1 ElevenLabs zoom-in, R2 apertura del recuadro, R3 una a una, R4 Apple, todas a la vista). Escritorio e interfaces esquemáticos. Paramos antes de los cursores.</div><div class="g"><div class="tl">${tl}</div>${KF.map(card).join('')}<div class="c">${g1}</div><div class="c">${g2}</div></div>`);
+fs.writeFileSync('apertura-bocetos.html',`<!doctype html><meta charset="utf-8"><style>${css}</style><h1>Apertura v4.2 · 0–10,2 s · escritorio → zoom-in → interfaces una a una → giro en perspectiva → las cuatro de frente (Apple) → texto en primer plano (Grok)</h1><div class="k">Propuesta en bocetos. Movimientos calcados de las referencias medidas (R1 ElevenLabs zoom-in, R2 apertura del recuadro, R3 una a una, R4 Apple, todas a la vista, R5 texto de Grok). Escritorio e interfaces esquemáticos. Paramos antes de los cursores.</div><div class="g"><div class="tl">${tl}</div>${KF.map(card).join('')}<div class="c">${g1}</div><div class="c">${g2}</div></div>`);
 console.log('KA',KA.toFixed(1),'rate fin',deskRate(TX).toFixed(1),'d(1.6)',deskDist(1.6).toFixed(2),'d(2.2)',deskDist(2.2).toFixed(2),'d(2.42)',deskDist(2.42).toFixed(3));
