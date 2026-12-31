@@ -15,6 +15,7 @@ const deskRate=t=>t<=TA?R0:R0+KA*(t-TA);
 // Orden de construcción de atrás hacia delante: cada interfaz nueva se abre DELANTE de la anterior, así la activa nunca queda tapada.
 // Combinación v3 + v3.1 (decisión 31-dic): cada interfaz se abre DE FRENTE y repartida en el espacio (v3);
 // en el alejamiento final las cuatro giran y se ordenan en una pila en perspectiva, una detrás de otra (estilo Linear).
+const ease=u=>u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;
 const RY=25*Math.PI/180, RX=-10*Math.PI/180;
 const rotA=([u,v,w],ry,rx)=>{const y1=v*Math.cos(rx)-w*Math.sin(rx),z1=v*Math.sin(rx)+w*Math.cos(rx);return[u*Math.cos(ry)+z1*Math.sin(ry),y1,-u*Math.sin(ry)+z1*Math.cos(ry)]};
 const STEP=[0.30,-0.07,0.62], BACK=[-0.61,1.43,SZ-6.0]; // la pila queda MÁS ALLÁ de Slack: el alejamiento nunca atraviesa una interfaz
@@ -22,18 +23,15 @@ const FRONT=[[-0.50,1.30,SZ-1.8],[0.75,1.55,SZ-2.6],[0.05,0.80,SZ-3.4],[1.10,0.9
 const PANELS=[['Notion',C.doc,'#ffffff',2.65,1.08],['Miro',C.draw,'#f3f1ee',4.10,0.90],['Linear',C.task,'#141518',5.30,0.75],['Slack',C.chat,'#ffffff',6.30,0.60]]
  .map(([n,col,bg,t0,dur],i)=>({n,col,bg,t0,dur,w:0.86,h:0.54,cF:FRONT[i],cS:BACK.map((v,k)=>v+STEP[k]*i),c:FRONT[i].slice(),ry:0,rx:0}));
 const MORPH=[[6.55,7.6],[6.7,7.75],[6.95,7.9],[7.1,8.0]]; // reordenación: Notion y Miro (que quedan detrás de la cámara) salen antes y pasan de largo por los lados
-function setPoses(t){PANELS.forEach((p,i)=>{const [a,b]=MORPH[i];let u=Math.min(1,Math.max(0,(Math.min(t,TW)-a)/(b-a))); // el giro se congela en TW: se queda como en C11u=u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2;
- p.c=p.cF.map((v,k)=>v+(p.cS[k]-v)*u);p.ry=RY*u;p.rx=RX*u;p.m=u});
- WALL.forEach(w=>{let k=Math.min(1,Math.max(0,(t-w.ts)/BURST));k=1-Math.pow(1-k,3); // ease-out: irrumpe rápido y se asienta
-  w.c=w.from.map((v,i)=>v+(w.to[i]-v)*k); w.ry=w.ry0; w.rx=RX*0.5; w.vis=t>=w.ts})}
-// R4 · Apple (muro de interfaces): tras C11 irrumpe desde el fondo un muro de muchas pantallas de las cuatro apps,
-// a distintas profundidades, y la cámara deriva despacio (medido: ráfaga ~0,2 s + asentamiento ~0,3 s; aquí 0,5 s en total).
-const TW=7.5, BURST=0.5, TEND=10.0;
-let wseed=11;const wr=()=>(wseed=(wseed*16807)%2147483647)/2147483647;
-const APPS=[[C.doc,'#ffffff'],[C.draw,'#f3f1ee'],[C.task,'#141518'],[C.chat,'#ffffff']];
-const WALL=[];for(let i=0;i<30;i++){const [col,bg]=APPS[i%4];const z=SZ-(4.6+wr()*4.4),x=-2.9+wr()*5.6,y=0.0+wr()*2.7,sc=0.6+wr()*0.45;
- if(Math.abs(x+0.1)<1.0&&Math.abs(y-1.25)<0.6&&z>SZ-6.2)continue; // deja aire alrededor de las cuatro principales
- WALL.push({n:'',col,bg,t0:-99,dur:1,w:0.86*sc,h:0.54*sc,to:[x,y,z],from:[x*0.08,1.3+(y-1.3)*0.08,SZ-16],ts:TW+wr()*0.15,ry0:RY*(0.2+wr()*0.3),rx:0,c:[0,0,-99],vis:false})}
+// Tras el giro de C11, las MISMAS cuatro interfaces vuelven a quedar de frente y se ven todas a la vez, en general (R4 · Apple).
+// Sin pantallas extra: solo Notion, Miro, Linear y Slack.
+const TW=7.5, TF=8.3, TEND=8.6;   // giro hasta 7,5 s · paso a frente 7,5–8,3 s · respiro hasta 8,6 s
+const FINAL=[[-0.48,1.60,SZ-5.00],[0.47,1.63,SZ-5.15],[-0.45,0.97,SZ-4.90],[0.50,0.99,SZ-5.05]]; // 2×2 con ligeras diferencias de profundidad
+function morphAt(p,i,t){const [a,b]=MORPH[i];let u=Math.min(1,Math.max(0,(Math.min(t,TW)-a)/(b-a)));u=ease(u);
+ return{c:p.cF.map((v,k)=>v+(p.cS[k]-v)*u),ry:RY*u,rx:RX*u}}
+function setPoses(t){PANELS.forEach((p,i)=>{const m=morphAt(p,i,t);
+ const k=ease(Math.min(1,Math.max(0,(t-TW-i*0.05)/(TF-TW-0.15))));   // escalonado 0,05 s: Notion primero
+ p.c=m.c.map((v,j)=>v+(FINAL[i][j]-v)*k);p.ry=m.ry*(1-k);p.rx=m.rx*(1-k)})}
 const PP=(p,u,v,off=0)=>{const r=rotA([u,v,off],p.ry,p.rx);return[p.c[0]+r[0],p.c[1]+r[1],p.c[2]+r[2]]};
 const quad=(p,u0,v0,u1,v1,off=0)=>[PP(p,u0,v0,off),PP(p,u1,v0,off),PP(p,u1,v1,off),PP(p,u0,v1,off)];
 // curva de apertura medida en R2 (ancho normalizado frente a tiempo normalizado)
@@ -51,11 +49,13 @@ const KEYS=[ // t, cámara. Entre claves: ease in-out (fluido, sin arranques sec
  [4.35,close(N[1],1.25,-0.05)],[5.2,close(N[1],1.05)],
  [5.55,close(N[2],1.25,-0.05)],[6.2,close(N[2],1.05)],
  [6.5,close(N[3],1.2,-0.05)], [7.0,close(N[3],1.05)],
- [8.0, {pos:[-0.30,1.80,SZ-2.40],tgt:[-0.08,1.30,SZ-5.15]}],   // mismo alejamiento que v3.2: C11 no cambia
- [TEND,{pos:[0.05,1.86,SZ-1.95],tgt:[0.05,1.30,SZ-5.4]}]];   // deriva lenta sobre el muro (Apple)   // deriva lenta sobre el muro (Apple)  // algo de lado (≈30° de la normal): las capas se abren como en el hero de Linear   // alejamiento: se ven las cuatro
-const ease=u=>u<.5?4*u*u*u:1-Math.pow(-2*u+2,3)/2, mix=(a,b,k)=>a.map((v,i)=>v+(b[i]-v)*k);
-function insideCam(t){for(let i=1;i<KEYS.length;i++)if(t<=KEYS[i][0]){const[ta,a]=KEYS[i-1],[tb,b]=KEYS[i];const k=ease((t-ta)/(tb-ta));return{pos:mix(a.pos,b.pos,k),tgt:mix(a.tgt,b.tgt,k)}}return KEYS[KEYS.length-1][1]}
-const FOCUS=[[3.95,N[0]],[5.2,N[1]],[6.2,N[2]],[7.0,N[3]],[99,{c:[0,1.3,SZ-4.6]}]];
+ [8.0, {pos:[-0.30,1.80,SZ-2.40],tgt:[-0.08,1.30,SZ-5.15]}]];   // mismo alejamiento que v3.2: C11 no cambia
+// Al girar a frente, la cámara se funde (sin parar) hacia un encuadre frontal de las cuatro
+const FRONTCAM=t=>{const d=Math.min(1,Math.max(0,(t-TF)/(TEND-TF)));return{pos:[0.02+0.03*d,1.30,SZ-2.55+0.08*d],tgt:[0.01,1.30,SZ-5.02]}};   // deriva lenta sobre el muro (Apple)   // deriva lenta sobre el muro (Apple)  // algo de lado (≈30° de la normal): las capas se abren como en el hero de Linear   // alejamiento: se ven las cuatro
+const mix=(a,b,k)=>a.map((v,i)=>v+(b[i]-v)*k);
+function insideCam(t){const o=insideCamOld(t);if(t<=TW)return o;const w=ease(Math.min(1,(t-TW)/(TF-TW))),f=FRONTCAM(t);return{pos:mix(o.pos,f.pos,w),tgt:mix(o.tgt,f.tgt,w)}}
+function insideCamOld(t){for(let i=1;i<KEYS.length;i++)if(t<=KEYS[i][0]){const[ta,a]=KEYS[i-1],[tb,b]=KEYS[i];const k=ease((t-ta)/(tb-ta));return{pos:mix(a.pos,b.pos,k),tgt:mix(a.tgt,b.tgt,k)}}return KEYS[KEYS.length-1][1]}
+const FOCUS=[[3.95,N[0]],[5.2,N[1]],[6.2,N[2]],[7.0,N[3]],[99,{c:[0,1.3,SZ-5.0]}]];
 function focusIn(t,cam){ // el foco sigue al panel activo y cambia cuando empieza el viaje al siguiente
  const best=FOCUS.find(([tt])=>t<tt)[1];
  return Math.hypot(...best.c.map((v,i)=>v-cam.pos[i]))}
@@ -79,7 +79,7 @@ function panelSVG(cm,p,t){const st=openState(p,t);if(!st)return null;const{col,b
  if(cont>0){ln(-w/2,h/2-0.06,w/2,h/2,bg==='#141518'?'#1f2126':'#ebe8e4');for(let i=0;i<4;i++)ln(-w/2+0.07,h/2-0.13-i*0.08,-w/2+0.07+w*(0.55-((i*3)%4)*0.09),h/2-0.15-i*0.08,i==0?col:ink);
   const lab=cm.P(PP(p,-w/2,h/2+0.035));if(lab)s+=`<text x="${lab[0]}" y="${lab[1]}" font-size="${Math.max(6,0.05*K/lab[2]).toFixed(1)}" font-family="Inter" font-weight="700" fill="${col}" opacity="${cont.toFixed(2)}">${p.n}</text>`}
  return{z:q.z,s}}
-function inner(cm,t){const out=[];for(const p of [...N,...WALL.filter(w=>w.vis)]){const r=panelSVG(cm,p,t);if(r)out.push(r)}out.sort((a,b)=>b.z-a.z);return out.map(it=>blurWrap(cm,it)).join('')}
+function inner(cm,t){const out=[];for(const p of N){const r=panelSVG(cm,p,t);if(r)out.push(r)}out.sort((a,b)=>b.z-a.z);return out.map(it=>blurWrap(cm,it)).join('')}
 const innerBg=`<rect width="${W}" height="${H}" fill="#07080B"/><rect width="${W}" height="${H}" fill="url(#haze)"/>`;
 // ---------- Escritorio ----------
 function scene(){const L=[];const add=(p,f,ex)=>L.push([p,f,ex]);
@@ -114,9 +114,7 @@ const KF=[
  {t:5.85,id:'C9',ver:'Linear se abre de frente, más rápido (0,75 s).',int:'El ritmo se acelera poco a poco: prepara el caos.'},
  {t:6.85,id:'C10',ver:'Slack abierta (0,6 s, la más rápida).',int:'La cuarta llega antes de que acabe de asentarse la tercera.'},
  {t:7.45,id:'C11',ver:'Las cuatro giran en perspectiva mientras la cámara retrocede. El giro se queda así: no llegan a formar la pila.',int:'Las piezas sueltas se inclinan: anuncian que hay algo más grande.'},
- {t:7.74,id:'C12',ver:'Ráfaga (Apple): un muro de pantallas de las cuatro apps irrumpe desde el fondo y se abre hacia la cámara.',int:'Escala: no son cuatro pantallas, es todo un mundo de pantallas.'},
- {t:8.1, id:'C13',ver:'El muro asentado: decenas de interfaces a distintas profundidades; las cuatro principales en el centro.',int:'Ver el conjunto, en general (Apple).'},
- {t:9.8, id:'C14',ver:'Deriva lenta hacia la derecha y hacia atrás; el parallax entre capas da volumen.',int:'Respirar dentro del muro. Aquí entran los cursores.'}];
+ {t:8.4, id:'C12',ver:'Las cuatro vuelven de la perspectiva al frente y quedan juntas en 2×2, todas a la vista (Apple). Solo nuestras cuatro interfaces.',int:'Ver el conjunto, en general: cuatro lugares separados. Aquí entran los cursores.'}];
 function card(k){PFX=k.id;const c=camAt(k.t);const info=k.t<TX?`a ${deskDist(k.t).toFixed(2)} m del cristal · velocidad ${deskRate(k.t).toFixed(2)}/s`:`dentro · foco ${c.focus.toFixed(2)} m`;
  return `<div class="c"><div class="h"><b>${k.id}</b><span>${k.t.toFixed(2)} s · f${Math.round(k.t*30)}</span></div><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">${defs}${frame(k.t)}</svg><div class="l">35 mm · ${info}</div><dl><dt>Mostramos</dt><dd>${k.ver}</dd><dt>Intención</dt><dd>${k.int}</dd></dl></div>`}
 // ---------- Gráficos: referencia medida frente a propuesta ----------
@@ -137,9 +135,9 @@ const g2=chart('Apertura de la interfaz: R2 medido (puntos) frente a la propuest
 const tl=(()=>{const GW=1960,GH=110,gx=t=>20+t/TEND*(GW-40);let s=`<svg width="${GW}" height="${GH}" font-family="Inter"><rect width="${GW}" height="${GH}" fill="#15171d" rx="10"/>`;
  const seg=(a,b,y,col,txt)=>s+=`<rect x="${gx(a)}" y="${y}" width="${gx(b)-gx(a)}" height="22" rx="4" fill="${col}" opacity=".85"/><text x="${gx(a)+6}" y="${y+15}" font-size="11" fill="#0d0e12" font-weight="700">${txt}</text>`;
  seg(0,TA,12,'#cfc6bc','Escritorio · quietud con deriva');seg(TA,TX,12,'#FFD43B','Zoom-in (R1)');seg(TX,TEND,12,'#2a2e38','');s+=`<text x="${gx(TX)+6}" y="27" font-size="11" fill="#aaa">Dentro · negro atmosférico</text>`;
- for(const p of N){seg(p.t0,p.t0+0.17+p.dur,44,p.col,p.n);}seg(7.0,TW,44,'#e8eaf0','Giro');seg(TW,TEND,44,'#bfc5d2','Muro de interfaces · deriva (Apple)');
+ for(const p of N){seg(p.t0,p.t0+0.17+p.dur,44,p.col,p.n);}seg(7.0,TW,44,'#e8eaf0','Giro');seg(TW,TEND,44,'#bfc5d2','De frente, todas (Apple)');
  for(let t=0;t<=TEND;t++)s+=`<line x1="${gx(t)}" x2="${gx(t)}" y1="74" y2="82" stroke="#666"/><text x="${gx(t)}" y="96" font-size="10" fill="#888" text-anchor="middle">${t}s</text>`;
  KF.forEach(k=>s+=`<circle cx="${gx(k.t)}" cy="78" r="3" fill="#FFD43B"/><text x="${gx(k.t)}" y="72" font-size="9" fill="#FFD43B" text-anchor="middle">${k.id}</text>`);return s+'</svg>'})();
 const css=`body{font-family:Inter,sans-serif;background:#0d0e12;color:#e8eaf0;margin:24px;width:${W*3+64}px}h1{font-size:20px;margin:0}.k{color:#8a90a0;font-size:12px;margin:4px 0 14px}.g{display:grid;grid-template-columns:repeat(3,${W}px);gap:16px}.c{background:#15171d;border-radius:10px;padding:8px}.h{display:flex;font-size:12px;margin-bottom:6px}.h span{margin-left:auto;color:#8a90a0}svg{display:block;border-radius:5px}.l{font-size:11px;color:#FFD43B;margin:6px 2px 0}dl{display:grid;grid-template-columns:70px 1fr;gap:3px 8px;font-size:11px;margin:5px 2px 0}dt{color:#8a90a0}dd{margin:0}.tl{grid-column:span 3}`;
-fs.writeFileSync('apertura-bocetos.html',`<!doctype html><meta charset="utf-8"><style>${css}</style><h1>Apertura v4 · 0–10 s · escritorio → zoom-in → interfaces una a una → giro → muro de interfaces (Apple)</h1><div class="k">Propuesta en bocetos. Movimientos calcados de las referencias medidas (R1 ElevenLabs zoom-in, R2 apertura del recuadro, R3 una a una, R4 muro de Apple). Escritorio e interfaces esquemáticos. Paramos antes de los cursores.</div><div class="g"><div class="tl">${tl}</div>${KF.map(card).join('')}<div class="c">${g1}</div><div class="c">${g2}</div></div>`);
+fs.writeFileSync('apertura-bocetos.html',`<!doctype html><meta charset="utf-8"><style>${css}</style><h1>Apertura v4.1 · 0–8,6 s · escritorio → zoom-in → interfaces una a una → giro en perspectiva → las cuatro de frente (Apple)</h1><div class="k">Propuesta en bocetos. Movimientos calcados de las referencias medidas (R1 ElevenLabs zoom-in, R2 apertura del recuadro, R3 una a una, R4 Apple, todas a la vista). Escritorio e interfaces esquemáticos. Paramos antes de los cursores.</div><div class="g"><div class="tl">${tl}</div>${KF.map(card).join('')}<div class="c">${g1}</div><div class="c">${g2}</div></div>`);
 console.log('KA',KA.toFixed(1),'rate fin',deskRate(TX).toFixed(1),'d(1.6)',deskDist(1.6).toFixed(2),'d(2.2)',deskDist(2.2).toFixed(2),'d(2.42)',deskDist(2.42).toFixed(3));
