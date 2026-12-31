@@ -52,7 +52,7 @@ Guía para dibujar el storyboard fuera del repositorio. Recoge lo aprobado (narr
 
 | Acto | Tiempo | Planos | Idea |
 |---|---|---|---|
-| I · La ventana | 0–8 s | P01–P03 | Del escritorio a las cuatro interfaces, una a una |
+| I · La ventana | 0–10 s | P01–P03 | Del escritorio a las interfaces, una a una, y al muro |
 | II · La constelación | 5–16 s | P04–P08 | Cuatro apps, cuatro agentes, el caos |
 | III · La liberación | 16–22 s | P09–P11 | Vértigo, silencio, la onda revela el lienzo |
 | IV · Las funciones | 22–52 s | P12–P17 | La palabra se vuelve producto real |
@@ -64,7 +64,7 @@ Guía para dibujar el storyboard fuera del repositorio. Recoge lo aprobado (narr
 
 Qué dibujar en cada panel: el encuadre inicial y el final si la cámara se mueve, las flechas de movimiento, las capas (primer término, medio y fondo) y una línea de intención.
 
-### Acto I · La ventana (0–8 s)
+### Acto I · La ventana (0–10 s)
 
 > **Actualizado 31-dic (v3).** Sin frase. Usa tres referencias medidas: el zoom-in de ElevenLabs, la apertura del recuadro de Flows Agent y las interfaces una a una de Apple. El detalle está en [`apertura/`](apertura/README.md).
 
@@ -74,7 +74,8 @@ Qué dibujar en cada panel: el encuadre inicial y el final si la cámara se muev
 - **Interfaces (2,65–7 s):** en el negro atmosférico nace una línea del color de su agente y se abre en la interfaz (ease-out, ~1 s). La cámara está cerca de cada una y viaja en profundidad a la siguiente.
   - Orden: Notion → Miro → Linear → Slack.
   - Cada apertura es más rápida que la anterior.
-- **Alejamiento y reordenación (6,55–8 s):** cada interfaz se abrió de frente. Ahora las cuatro giran y se ordenan en una pila en perspectiva, una detrás de otra (estilo Linear): Notion al fondo, Slack delante.
+- **Giro (6,55–7,5 s):** mientras la cámara retrocede, las cuatro giran en perspectiva (estilo Linear) y se quedan así.
+- **Muro de interfaces (7,5–10 s, referencia Apple):** decenas de pantallas de las cuatro apps irrumpen desde el fondo (0,5 s) y la cámara deriva despacio. Se ve todo en general. Aquí entran los cursores.
 - **Intención:** curiosidad tranquila → reconocer cada app → comprender que son cuatro lugares separados.
 - **Pendiente:** los cursores entran durante esta apertura (opción A) o después (opción B). Ver `apertura/README.md` §5.
 

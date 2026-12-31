@@ -1,4 +1,4 @@
-# Apertura v3.2 · 0–8 s · bocetos con intención
+# Apertura v4 · 0–10 s · bocetos con intención
 
 **Estado:** ⚠ PROPUESTA en fase de bocetos. No es la escena definitiva ni un animatic.
 
@@ -6,6 +6,7 @@
 - **31-dic:** la frase *Ideas don't come in one shape.* sale de la apertura; la apertura es cinematográfica, no dinámica.
 - **31-dic:** se aportan tres referencias de movimiento (ver §2).
 - **31-dic:** las interfaces van **en perspectiva, una detrás de otra**, como en el hero de Linear (ver §3.1).
+- **31-dic:** se quita la pila final (antigua C12). Tras el giro de C11 viene **el muro de interfaces de Apple**: se ven todas en general (ver §3.2).
 
 **Alcance:** desde el escritorio hasta que se ven las cuatro interfaces juntas. **Paramos antes de los cursores.**
 
@@ -78,6 +79,22 @@ Esta versión combina v3 (interfaces repartidas y de frente) con v3.1 (pila en p
 - **Vista final:** unos 30° respecto a la normal de las interfaces, para que las capas se abran en abanico. Una vista de 55° se probó y se descartó: Slack quedaba de canto y Notion se salía del cuadro.
 - **Intención:** las piezas sueltas se ordenan. El espectador ya ha reconocido cada app de frente y ahora ve el conjunto con el lenguaje de Linear.
 
+## 3.2 Muro de interfaces (R4 · Apple), 7,5–10 s
+
+**Lo que medí en la referencia de Apple:**
+- Tras el título, a negro, aparece un racimo pequeño de pantallas en el centro.
+- Ese racimo **irrumpe hacia la cámara** y llena el cuadro en unos 0,2 s, y se asienta en otros ~0,3 s. Queda un muro de decenas de interfaces a distintas profundidades.
+- La cámara deriva muy despacio durante ~2 s.
+- Para salir, las pantallas se apartan.
+
+**Aplicación:**
+- **El giro se congela.** En C11 las cuatro principales están girando en perspectiva; el giro se detiene ahí (7,5 s) y no llegan a formar la pila.
+- **La ráfaga (7,5–8 s):** unas 30 pantallas de las cuatro apps (Notion, Miro, Linear y Slack, con su color) salen de un racimo lejano y se abren hacia la cámara con ease-out, escalonadas hasta 0,15 s.
+  - Dura **0,5 s en total**, frente a los ~0,5 s de ráfaga y asentamiento de Apple.
+  - Se deja aire alrededor de las cuatro principales, que quedan en el centro.
+- **La deriva (8–10 s):** la cámara se desplaza muy despacio hacia la derecha, arriba y atrás. El parallax entre capas da volumen.
+- **Intención:** la escala. No son cuatro pantallas: es todo un mundo de pantallas. Es el problema en general, justo antes de que entren los cursores.
+
 ## 4. Fotograma a fotograma
 
 | ID | Tiempo | Qué vemos | Intención |
@@ -92,17 +109,19 @@ Esta versión combina v3 (interfaces repartidas y de frente) con v3.1 (pila en p
 | C8 | 4,6 s | Viaje en profundidad; Miro se abre de frente | Fluidez sin cortes |
 | C9 | 5,85 s | Linear abriéndose, más rápido | El ritmo crece |
 | C10 | 6,85 s | Slack abierta | La cuarta llega antes de que se asiente la tercera |
-| C11 | 7,45 s | Las interfaces giran y viajan a la pila mientras la cámara retrocede | Las piezas sueltas se ordenan |
-| C12 | 8,0 s | Las cuatro en perspectiva, una detrás de otra | "Cuatro lugares separados." Entran los cursores |
+| C11 | 7,45 s | Las cuatro giran en perspectiva mientras la cámara retrocede; el giro se congela | Se inclinan: anuncian algo más grande |
+| C12 | 7,74 s | Ráfaga: el muro irrumpe desde el fondo | La escala del problema |
+| C13 | 8,1 s | El muro asentado: decenas de interfaces en profundidad | Ver el conjunto (Apple) |
+| C14 | 9,8 s | Deriva lenta, parallax entre capas | Respirar dentro del muro. Entran los cursores |
 
 ## 5. Efecto en la película
 
-La apertura pasa de 5 s a **8 s** y absorbe P03 y el arranque de P04.
+La apertura pasa de 5 s a **10 s** y absorbe P03, P04 y el arranque del caos (P05).
 
 | Opción | Cómo queda | Coste |
 |---|---|---|
-| **A (recomendada)** | Los cursores aparecen **durante** los primeros planos de cada interfaz, cuando definamos su comportamiento. El caos sigue empezando en el segundo 8 y el resto de la película no cambia | Hay que integrar los cursores en esta apertura |
-| B | Los cursores van después del segundo 8 | Habría que recortar 3 s del caos o de las funciones |
+| **A (recomendada)** | Los cursores entran **en el muro** (8–10 s) y el muro ya es el escenario del caos. El caos de P05–P08 se comprime de 8 s a 6 s (10–16 s) y el vértigo sigue en 16 s, así que el resto de la película no cambia | El caos va más apretado, aunque el muro ya muestra la sobrecarga |
+| B | Los cursores entran después del segundo 10 y todo se desplaza 2 s | Habría que recortar 2 s de las funciones (de 30 s a 28 s) |
 
 ## 6. Sonido (guía)
 
@@ -112,7 +131,9 @@ La apertura pasa de 5 s a **8 s** y absorbe P03 y el arranque de P04.
 | 1,75–2,4 s | Un grave que sube con la aceleración |
 | 2,4 s | Cambio de aire: de habitación a espacio |
 | Cada apertura | Un tono suave que se abre con la línea, en la "voz" de su agente |
-| 7–8 s | Los cuatro tonos se sostienen juntos |
+| 7–7,5 s | Los cuatro tonos se sostienen juntos |
+| 7,5 s | La ráfaga del muro: un soplo grave que se abre |
+| 8–10 s | Un colchón denso y bajo, con muchas capas |
 
 ## 7. Limitaciones
 
