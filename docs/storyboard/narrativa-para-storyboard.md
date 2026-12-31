@@ -52,7 +52,7 @@ Guía para dibujar el storyboard fuera del repositorio. Recoge lo aprobado (narr
 
 | Acto | Tiempo | Planos | Idea |
 |---|---|---|---|
-| I · La ventana | 0–10,2 s | P01–P04 | Del escritorio a las cuatro interfaces, todas de frente, y la frase en primer plano |
+| I · La ventana | 0–10 s | P01–P04 | Del escritorio a las cuatro interfaces, todas de frente, y la frase en primer plano |
 | II · La constelación | 5–16 s | P04–P08 | Cuatro apps, cuatro agentes, el caos |
 | III · La liberación | 16–22 s | P09–P11 | Vértigo, silencio, la onda revela el lienzo |
 | IV · Las funciones | 22–52 s | P12–P17 | La palabra se vuelve producto real |
@@ -64,7 +64,7 @@ Guía para dibujar el storyboard fuera del repositorio. Recoge lo aprobado (narr
 
 Qué dibujar en cada panel: el encuadre inicial y el final si la cámara se mueve, las flechas de movimiento, las capas (primer término, medio y fondo) y una línea de intención.
 
-### Acto I · La ventana (0–10,2 s)
+### Acto I · La ventana (0–10 s)
 
 > **Actualizado 31-dic (v3).** Sin frase. Usa tres referencias medidas: el zoom-in de ElevenLabs, la apertura del recuadro de Flows Agent y las interfaces una a una de Apple. El detalle está en [`apertura/`](apertura/README.md).
 
@@ -76,7 +76,7 @@ Qué dibujar en cada panel: el encuadre inicial y el final si la cámara se muev
   - Cada apertura es más rápida que la anterior.
 - **Giro (6,55–7,5 s):** mientras la cámara retrocede, las cuatro giran en perspectiva (estilo Linear) y se quedan así.
 - **De frente, todas (7,5–8,6 s, referencia Apple):** desde esa perspectiva, las mismas cuatro interfaces vuelven al frente y quedan juntas en 2×2, todas a la vista. No hay pantallas extra.
-- **C13 · Texto en primer plano (8,6–10,2 s, referencia Grok):** corte seco a una frase en primer plano extremo, con las letras cortadas por los bordes. Deriva lenta, un deslizamiento rápido a la palabra clave y un alejamiento que revela que es un mensaje dentro de Slack. ⚠ La frase (*Which one is the latest?*, provisional) y la tipografía están por decidir.
+- **C13 · Texto en primer plano (8,6–10 s, referencia Grok):** corte seco a una frase en primer plano extremo, con las letras cortadas por los bordes. Deriva lenta, un deslizamiento rápido a la palabra clave y un alejamiento; el plano termina durante el alejamiento, sin revelado. ⚠ La frase (*Which one is the latest?*, provisional) y la tipografía están por decidir.
 - **Intención:** curiosidad tranquila → reconocer cada app → comprender que son cuatro lugares separados.
 - **Pendiente:** los cursores entran durante esta apertura (opción A) o después (opción B). Ver `apertura/README.md` §5.
 

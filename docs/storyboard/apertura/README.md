@@ -1,4 +1,4 @@
-# Apertura v4.2 · 0–10,2 s · bocetos con intención
+# Apertura v4.3 · 0–10 s · bocetos con intención
 
 **Estado:** ⚠ PROPUESTA en fase de bocetos. No es la escena definitiva ni un animatic.
 
@@ -92,7 +92,7 @@ Esta versión combina v3 (interfaces repartidas y de frente) con v3.1 (pila en p
 - **Cámara:** se funde sin detenerse desde el alejamiento de C11 hasta un encuadre frontal del grupo. Después respira con una deriva mínima hasta 8,6 s.
 - **Intención:** verlas todas a la vez, de frente: "cuatro lugares separados". Es el punto de partida limpio para los cursores.
 
-## 3.3 C13 · Texto en primer plano (R5 · Grok), 8,6–10,2 s
+## 3.3 C13 · Texto en primer plano (R5 · Grok), 8,6–10 s
 
 **Lo que medí en la referencia de Grok** (grabación de 6,5 s; el texto va de 3,4 s a 4,7 s):
 - **Corte seco** desde el UI a un primer plano extremo de la frase. Las letras quedan cortadas por los bordes y ocupan ~40 % del alto del cuadro. El color es el de la marca sobre un fondo claro teñido.
@@ -104,11 +104,11 @@ Esta versión combina v3 (interfaces repartidas y de frente) con v3.1 (pila en p
 - **8,6–9,25 s:** deriva lenta (≈0,25 anchos de cuadro por segundo) sobre "…one is th…".
 - **9,25–9,5 s:** deslizamiento rápido con ease in-out hasta "latest?". Se asienta hasta 9,75 s.
 - **9,75–10,15 s, alejamiento:** la escala baja con curva logarítmica (velocidad de zoom constante a la vista) y la frase viaja en línea recta en pantalla hasta su sitio. El fondo claro se convierte en el panel de Slack, la burbuja se rellena y el texto pasa de rosa a blanco.
-- **10,2 s:** revelado. La frase es un mensaje dentro de Slack.
+- **Sin revelado (31-dic):** se quitó C13e. El plano termina durante el alejamiento (C13d, ~10 s), sin llegar al panel de Slack.
 - **⚠ Por decidir:**
   - **La frase.** Uso *Which one is the latest?* (P07, ya en el guion) como provisional.
   - **La tipografía.** Inter, provisional.
-  - **El final del alejamiento:** termina en Slack, o sigue hasta las cuatro.
+  - **Qué viene después del alejamiento.**
 
 ## 4. Fotograma a fotograma
 
@@ -130,16 +130,15 @@ Esta versión combina v3 (interfaces repartidas y de frente) con v3.1 (pila en p
 | C13b | 9,2 s | Deriva lateral lenta sobre las palabras | Leer al ritmo de la cámara |
 | C13c | 9,55 s | Tras el deslizamiento rápido, "latest?" | La palabra clave sola |
 | C13d | 9,9 s | Alejamiento; aparece la burbuja | De dónde viene la frase |
-| C13e | 10,2 s | La frase es un mensaje en Slack | La pregunta vive en una app |
 
 ## 5. Efecto en la película
 
-La apertura pasa de 5 s a **10,2 s** y absorbe P03 y P04. Con la frase provisional, C13 adelanta la pregunta de P07.
+La apertura pasa de 5 s a **10 s** y absorbe P03 y P04. Con la frase provisional, C13 adelanta la pregunta de P07.
 
 | Opción | Cómo queda | Coste |
 |---|---|---|
-| **A (recomendada)** | El caos (P05–P08) se comprime de 8 s a ~5,8 s (10,2–16 s) y el vértigo sigue en 16 s, así que el resto de la película no cambia | El caos va más apretado. Si la frase es la de P07, ese plano ya no repite la pregunta |
-| B | Todo se desplaza 2,2 s | Habría que recortar 2,2 s de las funciones |
+| **A (recomendada)** | El caos (P05–P08) se comprime de 8 s a ~6 s (10–16 s) y el vértigo sigue en 16 s, así que el resto de la película no cambia | El caos va más apretado. Si la frase es la de P07, ese plano ya no repite la pregunta |
+| B | Todo se desplaza 2 s | Habría que recortar 2 s de las funciones |
 
 ## 6. Sonido (guía)
 
@@ -153,7 +152,7 @@ La apertura pasa de 5 s a **10,2 s** y absorbe P03 y P04. Con la frase provision
 | 7,5–8,3 s | Un barrido suave mientras giran al frente; los cuatro tonos se juntan en un acorde |
 | 8,6 s | Corte seco a silencio casi total; solo un tono de sala |
 | 9,25 s | Un soplo corto acompaña el deslizamiento |
-| 9,75–10,2 s | Al alejarse, el aviso de mensaje de Slack (propio, no el original) |
+| 9,75–10 s | Al alejarse, el aviso de mensaje de Slack (propio, no el original) |
 
 ## 7. Limitaciones
 

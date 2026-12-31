@@ -99,7 +99,7 @@ let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;const DUST=[.
 // ~40 % del alto de cuadro), deriva lenta lateral (~0,25 anchos de cuadro/s), un deslizamiento rápido a las palabras
 // siguientes y un alejamiento que revela que la frase es el mensaje dentro de la interfaz.
 // (El alejamiento de Grok queda tapado por la pausa del reproductor en la grabación: su curva es una propuesta.)
-const TT=8.6, TALL=10.2;
+const TT=8.6, TALL=10.0;   // C13 termina durante el alejamiento (sin revelado en Slack)
 const MSG='Which one is the latest?', FS=13;               // ⚠ frase y tipografía provisionales
 const cw=ch=>' iljt.,!?\''.includes(ch)?0.29:('mwMW'.includes(ch)?0.84:(ch===ch.toUpperCase()&&ch.trim()?0.68:0.56));
 const tW=str=>[...str].reduce((a,ch)=>a+cw(ch)*FS,0);
@@ -154,8 +154,7 @@ const KF=[
  {t:8.62,id:'C13a',ver:'CORTE SECO (Grok). Primer plano extremo de la frase: "…one is", letras cortadas por los bordes, rosa de Slack sobre su fondo claro.',int:'Leer de cerca, casi demasiado cerca: la frase importa.'},
  {t:9.2, id:'C13b',ver:'Deriva lateral lenta sobre las palabras (≈0,25 anchos de cuadro por segundo).',int:'El ojo lee al ritmo de la cámara.'},
  {t:9.55,id:'C13c',ver:'Tras un deslizamiento rápido (0,25 s), la cámara se asienta en "latest?".',int:'La palabra clave queda sola en cuadro.'},
- {t:9.9, id:'C13d',ver:'Alejamiento (0,4 s): la frase encoge y su fondo se convierte en el panel de Slack; aparece la burbuja.',int:'Entender de dónde viene la frase.'},
- {t:10.2,id:'C13e',ver:'Revelado: la frase es un mensaje dentro de Slack.',int:'La pregunta vive en una de las cuatro apps.'}];
+ {t:9.9, id:'C13d',ver:'Alejamiento (0,4 s): la frase encoge y su fondo se convierte en el panel de Slack; aparece la burbuja.',int:'Entender de dónde viene la frase.'}];
 function card(k){PFX=k.id;const c=camAt(k.t);const info=k.t>=TT?`inserto · texto ×${textCam(k.t).S.toFixed(1)}`:k.t<TX?`a ${deskDist(k.t).toFixed(2)} m del cristal · velocidad ${deskRate(k.t).toFixed(2)}/s`:`dentro · foco ${c.focus.toFixed(2)} m`;
  return `<div class="c"><div class="h"><b>${k.id}</b><span>${k.t.toFixed(2)} s · f${Math.round(k.t*30)}</span></div><svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}">${defs}${frame(k.t)}</svg><div class="l">35 mm · ${info}</div><dl><dt>Mostramos</dt><dd>${k.ver}</dd><dt>Intención</dt><dd>${k.int}</dd></dl></div>`}
 // ---------- Gráficos: referencia medida frente a propuesta ----------
@@ -180,5 +179,5 @@ const tl=(()=>{const GW=1960,GH=110,gx=t=>20+t/TALL*(GW-40);let s=`<svg width="$
  for(let t=0;t<=TALL;t++)s+=`<line x1="${gx(t)}" x2="${gx(t)}" y1="74" y2="82" stroke="#666"/><text x="${gx(t)}" y="96" font-size="10" fill="#888" text-anchor="middle">${t}s</text>`;
  KF.forEach(k=>s+=`<circle cx="${gx(k.t)}" cy="78" r="3" fill="#FFD43B"/><text x="${gx(k.t)}" y="72" font-size="9" fill="#FFD43B" text-anchor="middle">${k.id}</text>`);return s+'</svg>'})();
 const css=`body{font-family:Inter,sans-serif;background:#0d0e12;color:#e8eaf0;margin:24px;width:${W*3+64}px}h1{font-size:20px;margin:0}.k{color:#8a90a0;font-size:12px;margin:4px 0 14px}.g{display:grid;grid-template-columns:repeat(3,${W}px);gap:16px}.c{background:#15171d;border-radius:10px;padding:8px}.h{display:flex;font-size:12px;margin-bottom:6px}.h span{margin-left:auto;color:#8a90a0}svg{display:block;border-radius:5px}.l{font-size:11px;color:#FFD43B;margin:6px 2px 0}dl{display:grid;grid-template-columns:70px 1fr;gap:3px 8px;font-size:11px;margin:5px 2px 0}dt{color:#8a90a0}dd{margin:0}.tl{grid-column:span 3}`;
-fs.writeFileSync('apertura-bocetos.html',`<!doctype html><meta charset="utf-8"><style>${css}</style><h1>Apertura v4.2 · 0–10,2 s · escritorio → zoom-in → interfaces una a una → giro en perspectiva → las cuatro de frente (Apple) → texto en primer plano (Grok)</h1><div class="k">Propuesta en bocetos. Movimientos calcados de las referencias medidas (R1 ElevenLabs zoom-in, R2 apertura del recuadro, R3 una a una, R4 Apple, todas a la vista, R5 texto de Grok). Escritorio e interfaces esquemáticos. Paramos antes de los cursores.</div><div class="g"><div class="tl">${tl}</div>${KF.map(card).join('')}<div class="c">${g1}</div><div class="c">${g2}</div></div>`);
+fs.writeFileSync('apertura-bocetos.html',`<!doctype html><meta charset="utf-8"><style>${css}</style><h1>Apertura v4.3 · 0–10 s · escritorio → zoom-in → interfaces una a una → giro en perspectiva → las cuatro de frente (Apple) → texto en primer plano (Grok)</h1><div class="k">Propuesta en bocetos. Movimientos calcados de las referencias medidas (R1 ElevenLabs zoom-in, R2 apertura del recuadro, R3 una a una, R4 Apple, todas a la vista, R5 texto de Grok). Escritorio e interfaces esquemáticos. Paramos antes de los cursores.</div><div class="g"><div class="tl">${tl}</div>${KF.map(card).join('')}<div class="c">${g1}</div><div class="c">${g2}</div></div>`);
 console.log('KA',KA.toFixed(1),'rate fin',deskRate(TX).toFixed(1),'d(1.6)',deskDist(1.6).toFixed(2),'d(2.2)',deskDist(2.2).toFixed(2),'d(2.42)',deskDist(2.42).toFixed(3));
