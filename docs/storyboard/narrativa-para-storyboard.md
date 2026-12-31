@@ -74,7 +74,8 @@ Qué dibujar en cada panel: el encuadre inicial y el final si la cámara se muev
 - **Interfaces (2,65–7 s):** en el negro atmosférico nace una línea del color de su agente y se abre en la interfaz (ease-out, ~1 s). La cámara está cerca de cada una y viaja en profundidad a la siguiente.
   - Orden: Notion → Miro → Linear → Slack.
   - Cada apertura es más rápida que la anterior.
-- **Alejamiento (7–8 s):** se ven las cuatro juntas.
+- **Disposición (estilo Linear):** las interfaces van en perspectiva, una detrás de otra, en una pila diagonal. Cada nueva se abre delante de la anterior: Notion al fondo, Slack delante.
+- **Alejamiento (7–8 s):** se ve la pila entera en perspectiva.
 - **Intención:** curiosidad tranquila → reconocer cada app → comprender que son cuatro lugares separados.
 - **Pendiente:** los cursores entran durante esta apertura (opción A) o después (opción B). Ver `apertura/README.md` §5.
 

@@ -1,10 +1,11 @@
-# Apertura v3 · 0–8 s · bocetos con intención
+# Apertura v3.1 · 0–8 s · bocetos con intención
 
 **Estado:** ⚠ PROPUESTA en fase de bocetos. No es la escena definitiva ni un animatic.
 
 **Decisiones del equipo:**
 - **31-dic:** la frase *Ideas don't come in one shape.* sale de la apertura; la apertura es cinematográfica, no dinámica.
 - **31-dic:** se aportan tres referencias de movimiento (ver §2).
+- **31-dic:** las interfaces van **en perspectiva, una detrás de otra**, como en el hero de Linear (ver §3.1).
 
 **Alcance:** desde el escritorio hasta que se ven las cuatro interfaces juntas. **Paramos antes de los cursores.**
 
@@ -64,7 +65,18 @@ Los dos vídeos son grabaciones de pantalla del móvil. Medí cada fotograma: el
 3. **Cada línea nace en el color de su agente:** morado, naranja, verde y rosa. Es la primera aparición del color de cada uno.
 4. **Viajes entre interfaces de 0,3 a 0,4 s,** con ease in-out. La interfaz anterior queda atrás desenfocada: se nota la profundidad y se mantiene la continuidad.
 5. **El foco sigue a la interfaz activa** y cambia justo cuando empieza el viaje a la siguiente.
-6. **Distancias:** al final, Notion queda cerca, Miro arriba a la derecha, Linear abajo y Slack al fondo. La disposición en profundidad es la base de "La constelación".
+6. **Disposición:** pila en perspectiva, de Notion al fondo a Slack delante. Ver §3.1.
+
+## 3.1 Disposición en perspectiva (estilo Linear)
+
+- **Orientación:** las cuatro interfaces tienen la misma inclinación: giradas 25° en el eje vertical y 10° hacia atrás. Se ven siempre en perspectiva, nunca de frente plano.
+- **Pila:** están apiladas **una detrás de otra** en diagonal, con 0,62 m de profundidad entre capas. Cada una asoma por encima y a la izquierda de la que tiene delante.
+- **Orden de construcción, de atrás hacia delante:** Notion se abre al fondo, y cada interfaz nueva se abre **delante** de la anterior. Así la interfaz activa nunca queda tapada y las anteriores quedan detrás, desenfocadas.
+- **Cámara:**
+  - Tras el zoom-in sigue avanzando hasta Notion, la más profunda. Es la inercia de la entrada.
+  - Después retrocede un paso con cada interfaz nueva. El alejamiento final es la culminación de ese retroceso.
+  - En los planos cercanos mira con un ligero ángulo, para que se note la perspectiva.
+- **Vista final:** desde unos 30° respecto a la normal de las interfaces, para que la pila se abra en abanico y se lean las cuatro capas. Una vista de 55° se probó y se descartó: Slack quedaba de canto y Notion se salía del cuadro.
 
 ## 4. Fotograma a fotograma
 
@@ -77,11 +89,11 @@ Los dos vídeos son grabaciones de pantalla del móvil. Medí cada fotograma: el
 | C5 | 2,75 s | Nace una línea morada en el negro | Una sola señal de vida |
 | C6 | 3,3 s | La línea se abre a lo ancho | La interfaz se abre, no aparece de golpe |
 | C7 | 3,85 s | Notion abierta, de cerca | Reconocer: una sola cosa a la vez |
-| C8 | 4,6 s | Viaje: Notion queda atrás y Miro se abre | Fluidez sin cortes |
+| C8 | 4,6 s | La cámara retrocede; Miro se abre delante de Notion | Fluidez sin cortes; empieza la pila |
 | C9 | 5,85 s | Linear abriéndose, más rápido | El ritmo crece |
 | C10 | 6,85 s | Slack abierta | La cuarta llega antes de que se asiente la tercera |
 | C11 | 7,45 s | Alejamiento | Revelación del conjunto |
-| C12 | 8,0 s | Las cuatro juntas en profundidad | "Cuatro lugares separados." Entran los cursores |
+| C12 | 8,0 s | Las cuatro en perspectiva, una detrás de otra | "Cuatro lugares separados." Entran los cursores |
 
 ## 5. Efecto en la película
 
