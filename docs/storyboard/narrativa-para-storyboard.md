@@ -16,7 +16,7 @@ Guía para dibujar el storyboard fuera del repositorio. Recoge lo aprobado (narr
 
 | Momento | Emoción | Lo que piensa |
 |---|---|---|
-| 0–3 s | Curiosidad | "¿Qué es esto?" |
+| 0–5 s | Curiosidad tranquila | "¿Qué hay dentro de esa pantalla?" |
 | 3–8 s | Reconocimiento | "Ese es mi día: cuatro apps" |
 | 8–16 s | Fricción, agobio | "Sí, esto me pasa" |
 | 16–19 s | Suspensión | "¿Y ahora?" |
@@ -25,7 +25,7 @@ Guía para dibujar el storyboard fuera del repositorio. Recoge lo aprobado (narr
 | 52–60 s | Resolución | "One space for every shape of an idea." |
 
 **Tres hilos que atraviesan toda la película:**
-1. **El mecanismo de Apple:** la palabra se convierte en interfaz. Aparece tres veces: en las letras vivas, en las funciones y en el cierre.
+1. **El mecanismo de Apple:** la palabra se convierte en interfaz. Aparece en las funciones y en el cierre (la frase inicial salió de la apertura el 31-dic).
 2. **La luz cuenta la historia:** oscuro (problema) → vacío (silencio) → lienzo claro (solución).
 3. **Los agentes:** se pelean → colaboran → dibujan el logo.
 
@@ -52,8 +52,8 @@ Guía para dibujar el storyboard fuera del repositorio. Recoge lo aprobado (narr
 
 | Acto | Tiempo | Planos | Idea |
 |---|---|---|---|
-| I · La frase | 0–3 s | P01–P02 | Una frase viva: cada palabra es una forma de trabajar |
-| II · La constelación | 3–16 s | P03–P08 | Cuatro apps, cuatro agentes, el caos |
+| I · La ventana | 0–5 s | P01–P02 | Del escritorio al espacio: la pantalla es una ventana |
+| II · La constelación | 5–16 s | P04–P08 | Cuatro apps, cuatro agentes, el caos |
 | III · La liberación | 16–22 s | P09–P11 | Vértigo, silencio, la onda revela el lienzo |
 | IV · Las funciones | 22–52 s | P12–P17 | La palabra se vuelve producto real |
 | V · El cierre | 52–60 s | P18–P19 | Las estelas dibujan el logo y aparece la frase |
@@ -64,48 +64,25 @@ Guía para dibujar el storyboard fuera del repositorio. Recoge lo aprobado (narr
 
 Qué dibujar en cada panel: el encuadre inicial y el final si la cámara se mueve, las flechas de movimiento, las capas (primer término, medio y fondo) y una línea de intención.
 
-### Acto I · La frase (0–3 s)
+### Acto I · La ventana (0–5 s)
 
-**P01 · El caret (0–0,5 s)**
+> **Actualizado 31-dic.** La frase *Ideas don't come in one shape.* sale de la apertura y se reserva para el final. La apertura es un solo plano cinematográfico, no dinámico. El detalle fotograma a fotograma está en [`apertura/`](apertura/README.md).
 
-- **⚠ PROPUESTA (laptop como umbral, estilo Linear):** oscuridad casi total. Primer plano muy cerrado del borde de la pantalla de una laptop, con un rim light fino. El caret parpadea en la pantalla desde el fotograma 0. No hay mesa, ni plano general, ni luz de mañana.
-- **Versión aprobada:** negro con el caret en el centro.
-- **Cámara:** fija.
-- **Sonido:** tono de sala y un clic.
-- **Intención:** gancho inmediato, con contenido en pantalla desde el primer fotograma.
+**P01–P02 · Del escritorio al espacio (0–5 s, plano continuo)**
 
-**P02 · Las letras vivas (0,5–3 s)** — aprobado
+- **Acción:**
+  - escritorio en calma con luz de mañana; el monitor está encendido y oscuro, y dentro se intuyen cuatro brillos a distintas profundidades;
+  - la cámara se acerca y atraviesa el cristal en 3,5 s;
+  - dentro, en el negro atmosférico, Notion, Miro, Linear y Slack se encienden con suavidad entre 3,6 y 4,55 s.
+- **Cámara:** dolly de 35 mm a velocidad percibida constante, arco suave que se centra y rack focus al entrar.
+- **Sonido:** tono de sala → un grave que crece → cambio de aire al entrar → cuatro tonos suaves. Sin golpes.
+- **Intención:** curiosidad tranquila. La pantalla no es una superficie, es una ventana.
 
-- **Acción:** *Ideas don't come in one shape.* entra palabra a palabra, cada una con su estilo:
-
-  | Palabra | Estilo | Tipografía |
-  |---|---|---|
-  | *Ideas* | Rotulador a mano | Kalam |
-  | *don't* | Tecleada, con caret | Inter |
-  | *come* | Sobre una nota adhesiva | Source Serif |
-  | *in one* | Con una casilla que se marca | IBM Plex Mono |
-  | *shape.* | Dentro de una burbuja de chat | Inter |
-
-- **Cámara:** empuje mínimo.
-  - ⚠ Con laptop, las letras nacen **en la pantalla** y el empuje es lento y constante.
-- **Sonido:** 5 golpes, cada uno con el sonido de su estilo.
-- **Intención:** "cada palabra es una forma de trabajar".
-- **Prepara:** la entrada al espacio.
-
-### Acto II · La constelación (3–16 s)
+### Acto II · La constelación (5–16 s)
 
 > ⚠ PROPUESTA en revisión: "La constelación" (`fase-03/constelacion/`) sustituye la cuadrícula plana del storyboard v3. Las apps son paneles grandes que flotan en un volumen oscuro, a distintas profundidades. Úsala como base de la cámara de estos planos. Mira allí la planta, el corte y los fotogramas K1–K9.
 
-**P03 · Revelación (3–5 s)**
-
-- **Acción:** la cámara atraviesa la frase y entra en un espacio oscuro.
-  - ⚠ Con laptop, atraviesa **el cristal de la pantalla**.
-- **Cámara:** gran angular (24 mm).
-- **Capas:**
-  - primer término: letras que se abren hacia los bordes;
-  - medio y fondo: Notion, Miro, Linear y Slack se encienden escalonados en profundidad, uno por golpe.
-- **Sonido:** 4 golpes graves.
-- **Intención:** comprender el espacio, cuatro lugares distintos y separados.
+**P03 · Revelación:** queda absorbido por el plano continuo de la apertura (3,5–5 s). Ya no hay corte entre P02 y P03.
 
 **P04 · Presentación (5–8 s)**
 
@@ -208,7 +185,8 @@ ID y tiempo · panel(es) · acción principal y secundaria · cámara (encuadre,
 
 | Tema | Estado |
 |---|---|
-| Laptop como umbral (P01–P03 y cierre en espejo opcional) | ⚠ Propuesta |
+| Apertura v2: escritorio y ventana, sin frase (P01–P02) | ⚠ Propuesta en bocetos |
+| Cómo vuelve *Ideas don't come in one shape.* al final | Por decidir |
 | "La constelación" y sus 2 ajustes (vértigo desde 85 mm; P04 con foco) | ⚠ Propuesta |
 | Frase de P15 *Always the latest.* | ⚠ Propuesta |
 | Redacción de P17 ("Local-first") | Por verificar |
