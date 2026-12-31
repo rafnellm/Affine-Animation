@@ -1,4 +1,4 @@
-# Apertura v3.1 · 0–8 s · bocetos con intención
+# Apertura v3.2 · 0–8 s · bocetos con intención
 
 **Estado:** ⚠ PROPUESTA en fase de bocetos. No es la escena definitiva ni un animatic.
 
@@ -67,16 +67,16 @@ Los dos vídeos son grabaciones de pantalla del móvil. Medí cada fotograma: el
 5. **El foco sigue a la interfaz activa** y cambia justo cuando empieza el viaje a la siguiente.
 6. **Disposición:** pila en perspectiva, de Notion al fondo a Slack delante. Ver §3.1.
 
-## 3.1 Disposición en perspectiva (estilo Linear)
+## 3.1 Combinación: de frente y, al final, pila en perspectiva (decisión 31-dic)
 
-- **Orientación:** las cuatro interfaces tienen la misma inclinación: giradas 25° en el eje vertical y 10° hacia atrás. Se ven siempre en perspectiva, nunca de frente plano.
-- **Pila:** están apiladas **una detrás de otra** en diagonal, con 0,62 m de profundidad entre capas. Cada una asoma por encima y a la izquierda de la que tiene delante.
-- **Orden de construcción, de atrás hacia delante:** Notion se abre al fondo, y cada interfaz nueva se abre **delante** de la anterior. Así la interfaz activa nunca queda tapada y las anteriores quedan detrás, desenfocadas.
-- **Cámara:**
-  - Tras el zoom-in sigue avanzando hasta Notion, la más profunda. Es la inercia de la entrada.
-  - Después retrocede un paso con cada interfaz nueva. El alejamiento final es la culminación de ese retroceso.
-  - En los planos cercanos mira con un ligero ángulo, para que se note la perspectiva.
-- **Vista final:** desde unos 30° respecto a la normal de las interfaces, para que la pila se abra en abanico y se lean las cuatro capas. Una vista de 55° se probó y se descartó: Slack quedaba de canto y Notion se salía del cuadro.
+Esta versión combina v3 (interfaces repartidas y de frente) con v3.1 (pila en perspectiva, estilo Linear).
+
+- **2,65–7 s · una a una, de frente:** cada interfaz se abre de frente y de cerca, repartida en el espacio, como en v3. Así la lectura es máxima: "esto es Notion", "esto es Miro"…
+- **6,55–8 s · reordenación en pila:** las cuatro giran (25° en el eje vertical y 10° hacia atrás) y viajan a su sitio en una pila diagonal, una detrás de otra. Notion queda al fondo y Slack delante. Lo hacen de forma escalonada, con ease in-out, mientras la cámara retrocede.
+  - **Orden y por qué:** Notion y Miro, que quedaron detrás de la cámara, salen primero y pasan de largo por los lados, desenfocadas. Linear y Slack lo hacen después. Slack apenas se mueve, porque la pila se construye a su alrededor.
+  - **La pila está más allá de Slack.** Así el alejamiento nunca atraviesa una interfaz. Se probó con la pila delante y Notion pasaba por encima de la cámara y tapaba el cuadro: descartado.
+- **Vista final:** unos 30° respecto a la normal de las interfaces, para que las capas se abran en abanico. Una vista de 55° se probó y se descartó: Slack quedaba de canto y Notion se salía del cuadro.
+- **Intención:** las piezas sueltas se ordenan. El espectador ya ha reconocido cada app de frente y ahora ve el conjunto con el lenguaje de Linear.
 
 ## 4. Fotograma a fotograma
 
@@ -89,10 +89,10 @@ Los dos vídeos son grabaciones de pantalla del móvil. Medí cada fotograma: el
 | C5 | 2,75 s | Nace una línea morada en el negro | Una sola señal de vida |
 | C6 | 3,3 s | La línea se abre a lo ancho | La interfaz se abre, no aparece de golpe |
 | C7 | 3,85 s | Notion abierta, de cerca | Reconocer: una sola cosa a la vez |
-| C8 | 4,6 s | La cámara retrocede; Miro se abre delante de Notion | Fluidez sin cortes; empieza la pila |
+| C8 | 4,6 s | Viaje en profundidad; Miro se abre de frente | Fluidez sin cortes |
 | C9 | 5,85 s | Linear abriéndose, más rápido | El ritmo crece |
 | C10 | 6,85 s | Slack abierta | La cuarta llega antes de que se asiente la tercera |
-| C11 | 7,45 s | Alejamiento | Revelación del conjunto |
+| C11 | 7,45 s | Las interfaces giran y viajan a la pila mientras la cámara retrocede | Las piezas sueltas se ordenan |
 | C12 | 8,0 s | Las cuatro en perspectiva, una detrás de otra | "Cuatro lugares separados." Entran los cursores |
 
 ## 5. Efecto en la película
